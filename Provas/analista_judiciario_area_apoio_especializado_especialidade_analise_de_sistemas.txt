@@ -1,0 +1,516 @@
+pcimarkpci MjgwNDowN2YwOmI0NDE6YTJhYzplNWMxOmM4Y2Y6ZjNiZjo4NGNk:TW9uLCAyMyBOb3YgMjAyNiAyMDoxOTozNiAtMDMwMA==
+
+
+
+                                                                                                                                            CEBRASPE – CNJ – Edital: 2024
+•   Cada um dos itens das provas objetivas está vinculado ao comando que imediatamente o antecede. De acordo com o comando a
+    que cada um deles esteja vinculado, marque, na Folha de Respostas, para cada item: o campo designado com o código C, caso
+    julgue o item CERTO; ou o campo designado com o código E, caso julgue o item ERRADO. A ausência de marcação ou a
+    marcação de ambos os campos não serão apenadas, ou seja, não receberão pontuação negativa. Para as devidas marcações, use a
+    Folha de Respostas, único documento válido para a correção das suas provas objetivas.
+•   Em seu Caderno de Provas, caso haja item(ns) que avalie(m) conhecimentos de informática e(ou) tecnologia da informação,
+    a menos que seja explicitamente informado o contrário, considere que todos os programas mencionados estão em
+    configuração-padrão e que não há restrições de proteção, de funcionamento e de uso em relação aos programas, arquivos,
+    diretórios, recursos e equipamentos mencionados.
+•   Eventuais espaços livres — identificados ou não pela expressão “Espaço livre” — que constarem deste caderno de provas
+    poderão ser utilizados para rascunho.
+
+                                                                    -- PROVAS OBJETIVAS --
+                                                         -- CONHECIMENTOS BÁSICOS --
+       Com o avanço das novas tecnologias da informação e                                                          O senso comum é acumulado ao longo da vida de cada um
+comunicação, observa-se na atualidade um processo de migração                                              de nós e acaba sendo transmitido de geração em geração. É um
+dos ambientes reais e analógicos para os virtuais e digitais.                                              tipo de conhecimento não científico, formado pelas nossas
+Inúmeros são os benefícios do oferecimento de produtos e da                                                impressões subjetivas sobre o mundo, fruto das nossas
+prestação de serviços no ambiente digital. No entanto, a                                                   experiências pessoais.
+exposição em rede costuma atrair riscos que, embora invisíveis,                                                    Embora esse seja um tipo de conhecimento popular e
+apresentam um potencial destrutivo alto: os ciberataques e o seu                                           prático que nos orienta no dia a dia, por não ser testado,
+                                                                                                           verificado ou analisado por uma metodologia científica,
+impacto para as organizações, as empresas e as pessoas
+                                                                                                           permanece um alto grau de incerteza sobre a sua validade, ou
+envolvidas.
+                                                                                                           seja, é um conhecimento tradicionalmente bem aceito, que pode
+       Os ataques cibernéticos podem ter como alvos pessoas,                                               ou não estar correto ou em consonância com a realidade.
+organizações políticas e sociais, empresas públicas e privadas,                                            Trata-se, contudo, apenas de um mito, assim como muitos outros
+postos fiscais, tribunais, bases militares, autarquias e ministérios                                       ensinados e perpetuados pela força da tradição e da crença, tal
+do Estado, variando conforme a motivação que os ensejou:                                                   qual afirma Tolstói em sua obra Uma confissão: “Sei que a
+interrupção de sistemas e serviços essenciais, resgate de valores                                          maior parte dos homens raramente são capazes de aceitar as
+em troca de arquivos criptografados, extração de dados,                                                    verdades mais simples e óbvias se essas os obrigarem a admitir a
+repercussão política ou até mesmo a lesão física de pessoas.                                               falsidade das conclusões que eles, orgulhosamente, ensinaram
+                                                                                                           aos outros, e que teceram, fio por fio, trançando-as no tecido da
+       Gabriel Cemin Petry; Haide Maria Hupffer. O princípio da segurança na era dos ciberataques:
+                             uma análise a partir do escopo protetivo da LGPD. In: Revista CNJ, v. 7,      própria vida.”.
+                                                       n.º 1, jan.-jun./2023, p. 85-86 (com adaptações).           É claro que a maioria das pessoas reconhece também que
+                                                                                                           a ciência é importante e necessária, mas, ainda assim, temos
+Com referência às ideias e às estruturas linguísticas do texto                                             dificuldade em abrir mão das nossas crenças e do nosso senso
+apresentado, julgue os itens seguintes.                                                                    comum, mesmo quando necessário. Tendemos a nos manter fiéis
+1   Estaria preservada a correção gramatical do segundo                                                    àquilo que “testemunhamos com nossos próprios olhos”.
+    parágrafo caso se inserisse uma vírgula após a palavra                                                         Confiar nos “nossos olhos” — na nossa percepção pessoal
+    “alvos”.                                                                                               — é um processo natural e compreensível, uma vez que essa é a
+2   No texto, emprega-se o nível formal de linguagem e                                                     ferramenta com que somos equipados “de fábrica” e que nos
+    predomina a função denotativa da linguagem.                                                            ajudou a sobreviver até aqui ao longo da nossa evolução.
+                                                                                                                                    André Demambre Bacchi. Afinal, o que é ciência: ... E o que não é?
+3   De acordo com o texto, a seleção do alvo de um ataque                                                                               São Paulo: Editora Contexto, 2024, p. 10-11 (com adaptações).
+    cibernético varia de acordo com as consequências que se
+    pretende desencadear, com esse ataque, na sociedade.                                                   Julgue os itens subsequentes, referentes às características textuais
+4   Estariam mantidos os sentidos e a correção gramatical do                                               e aos aspectos linguísticos do texto precedente, bem como às
+    texto caso o primeiro período do primeiro parágrafo fosse                                              ideias nele veiculadas.
+    reescrito da seguinte forma: Por conta do crescimento de                                               7    No terceiro parágrafo, o trecho “mas, ainda assim, temos
+    novas tecnologias da comunicação e da informação, a                                                         dificuldade em abrir mão das nossas crenças e do nosso
+    atualidade vivencia um processo onde observam-se a                                                          senso comum” contribui para a construção do sentido do
+                                                                                                                texto na medida em que apresenta significado contextual de
+    migração de ambientes de natureza real e analógica para
+                                                                                                                oposição ao que o autor afirma no segmento “a ciência é
+    ambientes de natureza virtual e digital.
+                                                                                                                importante e necessária”.
+5   No segundo período do primeiro parágrafo, a flexão dos                                                 8    De acordo com o texto, pairam dúvidas sobre a validade do
+    termos “são” e “benefícios” no plural deve-se à concordância                                                senso comum como uma forma legítima de conhecimento
+    que estabelecem com “Inúmeros”, que funciona como sujeito                                                   por ser ele um conhecimento de natureza tradicional e
+    da oração.                                                                                                  popular.
+6   As expressões “os ciberataques” (último período do primeiro                                            9    O primeiro parágrafo do texto é predominantemente
+    parágrafo) e “Os ataques cibernéticos” (início do segundo                                                   expositivo, no que se refere à tipologia textual.
+    parágrafo), bem como o emprego das formas pronominais                                                  10 No texto, a citação do trecho da obra de Tolstói tem o papel
+    “seu” (último período do primeiro parágrafo) e “os”, em “os                                                 textual de confirmar, reforçar, como argumento de
+    ensejou” (segundo parágrafo), constituem mecanismos de                                                      autoridade, a afirmação anterior acerca do senso comum,
+    coesão referencial no texto.                                                                                sendo uma forma de intertextualidade explícita.
+
+
+                                                                                                                                                 www.pciconcursos.com.br
+pcimarkpci MjgwNDowN2YwOmI0NDE6YTJhYzplNWMxOmM4Y2Y6ZjNiZjo4NGNk:TW9uLCAyMyBOb3YgMjAyNiAyMDoxOTozNiAtMDMwMA==
+
+
+
+                                                                                                       CEBRASPE – CNJ – Edital: 2024
+11   As orações ‘de aceitar as verdades mais simples e óbvias’         Julgue os itens subsequentes de acordo com a Portaria
+     (segundo período do segundo parágrafo) e “em abrir mão das        n.º 56/2018 da Presidência do CNJ e as Resoluções n.º 240/2016,
+     nossas crenças e do nosso senso comum” (primeiro período
+                                                                       n.º 363/2021, n.º 400/2021 e n.º 454/2022 do CNJ.
+     do terceiro parágrafo) desempenham a mesma função
+     sintática nos períodos em que ocorrem.                            22   A resolução do CNJ que estabelece medidas para o processo
+12 Estariam mantidos o sentido original, a correção gramatical e            de adequação à Lei Geral de Proteção de Dados Pessoais
+   a coerência do texto caso o primeiro período do terceiro                 (LGPD) prevê a revisão de modelos de minutas de contratos
+   parágrafo fosse assim reestruturado: É claro também que a                preexistentes que, firmados com terceiros, tenham autorizado
+   ciência é importante e necessária e a maioria das pessoas
+                                                                            o compartilhamento de dados pessoais.
+   reconhece, mas, mesmo quando necessário, ainda assim,
+   temos dificuldade em abrir mão das nossas crenças e do              23   A   Política    Nacional     de   Gestão    de   Pessoas        do
+   nosso senso comum.                                                       Poder Judiciário é orientada pelo princípio do caráter
+13 O emprego do sinal indicativo de crase em “àquilo”                       participativo da gestão, com fomento totalmente direcionado
+   (segundo período do terceiro parágrafo) é facultativo.                   à cooperação horizontal.
+14   No último parágrafo, a substituição do segmento “uma vez          24   A elaboração do plano de logística sustentável (PLS) cabe à
+     que” por de modo que preservaria as relações de sentido
+                                                                            unidade de sustentabilidade, em conjunto com as unidades
+     estabelecidas no período.
+                                                                            gestoras responsáveis pela execução do PLS.
+       Em determinado órgão público, 10 servidores, trabalhando
+                                                                       25   Para os efeitos da resolução do CNJ que dispõe sobre
+8 horas por dia, atendem em média 300 pessoas por semana.
+A idade média desses servidores é 40 anos. Para se somar a esse             diretrizes e procedimentos para a efetivação do direito de
+efetivo de atendimento ao público, foram contratados 6 novos                acesso dos povos indígenas ao Poder Judiciário, indígena é
+servidores.                                                                 definido como a pessoa criada em aldeia indígena e
+A partir da situação hipotética apresentada, julgue os itens a              reconhecida como indígena pela comunidade.
+seguir.
+                                                                       Acerca da desburocratização na administração pública, da
+15   Se, após a contratação, a idade média dos servidores tiver
+                                                                       eficiência, da eficácia e da efetividade organizacional, da gestão
+     passado a ser 34 anos, então a média de idade dos 6 novos
+     servidores é inferior a 25 anos.                                  de resultados e da solução de conflitos, julgue os itens a seguir.
+16   Se, após a contratação dos 6 novos servidores, 2 servidores       26   A mediação é uma forma de resolução de controvérsias
+     forem aleatoriamente selecionados, a probabilidade de pelo             administrada por um conciliador, ao qual cabe sugerir a
+     menos um deles ser servidor antigo é igual a 3/8.                      melhor solução conforme seu ponto de vista.
+17   Se, após a contração dos 6 novos servidores, cada servidor
+                                                                       27   A eficiência dos processos é condição para o uso racional e
+     trabalhar 5 horas por dia, a quantidade de pessoas atendidas
+                                                                            adequado dos recursos públicos e a consequente efetividade
+     por semana permanecerá igual a 300.
+                                                                            das políticas públicas.
+Suponha que seja válida a seguinte proposição P.
+                                                                       28   É correto afirmar que o modelo de gestão propício à criação
+P: “Se em 2024 a Lei 1 for revogada ou a Lei 2 for aprovada,
+                                                                            de valor é aquele que se orienta para a obtenção da maior
+então Felipe se aposentará em 2025.”
+                                                                            eficiência e eficácia das atividades internas focadas em
+Considerando que a aprovação da Lei 2 não revogue a Lei 1 e
+                                                                            resultados.
+que a revogação da Lei 1 não resulte na aprovação da Lei 2,
+julgue os próximos itens, relativos à proposição P.                    29   É correto afirmar que a eficiência organizacional é atingida
+18   Se em 2025 Felipe se aposentar, então é correto afirmar que            com a realização dos objetivos da organização, ao passo que
+     em 2024 a Lei 1 foi revogada ou a Lei 2, aprovada.                     a eficácia é alcançada quando a organização utiliza
+19   Se em 2024 a Lei 1 for revogada, mas a Lei 2 não for                   corretamente seus recursos.
+     aprovada, então Felipe não se aposentará em 2025.
+                                                                       Em relação a aspectos comportamentais da organização e a
+A respeito da ética no serviço público, do acesso à informação e       convergências e divergências entre a gestão pública e a gestão
+da proteção de dados pessoais, julgue os itens seguintes.
+                                                                       privada, julgue os itens que se seguem.
+20   É dever do servidor público comunicar imediatamente a seus
+     superiores todo ato ou fato contrário ao interesse público,       30   Tanto nas organizações públicas quanto nas privadas, é
+     ainda que esse servidor não possa exigir a adoção de                   permitido fazer o que a lei não proíbe, de modo a se atender
+     providências.                                                          plenamente o princípio da legalidade.
+21   A declaração de inidoneidade é sanção aplicável a entidade        31   A liderança está associada a estímulos que possam motivar
+     privada que, detendo informações em virtude de vínculo de
+                                                                            as pessoas para a realização da missão, da visão e dos
+     qualquer natureza com o poder público, pratique conduta
+     ilícita prevista na legislação relativa ao acesso à informação.        objetivos organizacionais.
+
+
+                                                                                                          www.pciconcursos.com.br
+pcimarkpci MjgwNDowN2YwOmI0NDE6YTJhYzplNWMxOmM4Y2Y6ZjNiZjo4NGNk:TW9uLCAyMyBOb3YgMjAyNiAyMDoxOTozNiAtMDMwMA==
+
+
+
+                                                                                                            CEBRASPE – CNJ – Edital: 2024
+Julgue os itens seguintes, referentes a direito administrativo.            Acerca da aplicabilidade das normas constitucionais, julgue o
+32   Nas licitações públicas, a participação de pessoa jurídica em         próximo item.
+     consórcio depende de autorização expressa no edital do                42   Tem eficácia plena a norma constitucional que estabelece ser
+     certame.
+                                                                                dever da família, da sociedade e do Estado assegurar à
+33   A sanção e o veto, pelo presidente da República, de projetos
+                                                                                criança os direitos básicos à saúde, à alimentação, à
+     de lei aprovados pelo Congresso Nacional são exemplos de
+                                                                                educação, ao lazer, à profissionalização, à cultura, à
+     atos administrativos de controle.
+                                                                                dignidade, ao respeito e à convivência familiar.
+34   O Tribunal de Contas da União (TCU) é competente para
+     fiscalizar a legalidade dos atos de admissão de servidores            Considerando       as   Resoluções     n.º   67/2009,   n.º 296/2019,
+     efetivos do Conselho Nacional de Justiça (CNJ) e do                   n.º 325/2020 e n.º 395/2021 e a Recomendação n.º 144/2023,
+     Supremo Tribunal Federal (STF).                                       todas do CNJ, julgue os itens a seguir, referentes às normas
+35   De acordo com a Lei n.º 8.112/1990, o servidor não poderá             institucionais do CNJ.
+     eximir-se do cumprimento de seus deveres por motivo de
+                                                                           43   Na política de gestão da inovação no âmbito do
+     crença religiosa ou de convicção filosófica ou política.
+                                                                                Poder Judiciário, o foco no usuário é previsto como o
+36   Um dos critérios a ser observado no processo administrativo
+     federal é a proibição de cobrança de quaisquer despesas                    princípio da gestão de inovação que busca o fomento à
+     processuais dos interessados.                                              acessibilidade e à inclusão.
+37   O poder disciplinar confere à administração pública a                 44   Os membros do conselho consultivo que integra a estrutura
+     prerrogativa de apurar infrações e aplicar sanções aos                     do Departamento de Pesquisas Judiciárias (DPJ) fazem jus
+     servidores públicos, bem como às pessoas físicas e jurídicas               ao recebimento de gratificação específica pela participação
+     privadas que estabeleçam relação jurídica especial com ela.
+                                                                                no citado conselho.
+         O pagamento da remuneração de determinado servidor                45   Tanto    os    servidores      quanto   os   colaboradores   do
+ocupante de cargo público de nível médio de tribunal regional                   Poder Judiciário estão incluídos entre os responsáveis pela
+eleitoral foi suspenso sob a justificativa de ele acumular o cargo
+                                                                                execução da Estratégia Nacional do Poder Judiciário.
+público com um emprego público de nível médio em autarquia.
+                                                                           46   Compete à Comissão Permanente de Democratização e
+O servidor contestou a medida, alegando que, além de haver
+compatibilidade de horários para o exercício de ambos, a                        Aperfeiçoamento dos Serviços Judiciários supervisionar a
+Constituição Federal de 1988 não proíbe a acumulação de cargo e                 implantação do processo judicial eletrônico (PJe).
+emprego públicos em diferentes instituições.
+                                                                           De acordo com as Portarias n.º 104/2020 e n.º 351/2023 da
+A partir da situação hipotética anterior, julgue os itens seguintes.       Presidência do CNJ e as Instruções Normativas n.º 93/2023 e
+38   A proibição constitucional de acumular cargos ou funções de           n.º 94/2023 do CNJ, julgue os itens a seguir.
+     forma remunerada aplica-se, por exemplo, a autarquias,
+                                                                           47   No âmbito dos colegiados do CNJ, os grupos de trabalho
+     fundações, empresas públicas e sociedades de economia
+                                                                                podem ser coordenados por servidores do próprio CNJ,
+     mista.
+                                                                                desde que de forma excepcional e para tratar de questões
+39   É correto afirmar que, na situação apresentada, a suspensão
+     do pagamento da remuneração do servidor foi determinada                    internas do órgão.
+
+     pelo CNJ, pois a este órgão compete controlar a atuação               48   Indicadores de desempenho, metas, programas, projetos e
+     administrativa e financeira do Poder Judiciário e o                        ações são alguns dos componentes da estratégia do
+     cumprimento dos deveres funcionais de seus membros e                       Planejamento Estratégico do CNJ.
+     servidores.
+                                                                           49   O gerenciamento de projetos institucionais do CNJ tem
+40   O    referido     servidor    compõe     quadro     funcional    do
+                                                                                como diretrizes a visão de benefícios, o planejamento
+     Poder Judiciário, porquanto, conforme expressa previsão
+                                                                                incremental e as entregas a curto, médio e longo prazos.
+     constitucional,     os   tribunais   eleitorais   são   órgãos   do
+     Poder Judiciário.                                                     50   A instituição do Selo Linguagem Simples no CNJ tem a
+
+41   A alegação apresentada pelo servidor está equivocada, pois a               finalidade de padronizar a modalidade de linguagem a ser
+     Constituição Federal de 1988 veda a acumulação remunerada                  adotada nos atos de todos os segmentos da justiça e em todos
+     de quaisquer cargos e empregos públicos de nível médio.                    os graus de jurisdição.
+
+
+                                                                                                                www.pciconcursos.com.br
+pcimarkpci MjgwNDowN2YwOmI0NDE6YTJhYzplNWMxOmM4Y2Y6ZjNiZjo4NGNk:TW9uLCAyMyBOb3YgMjAyNiAyMDoxOTozNiAtMDMwMA==
+
+
+
+                                                                                                  CEBRASPE – CNJ – Edital: 2024
+
+                                  -- CONHECIMENTOS ESPECÍFICOS --
+Acerca de escalabilidade e tolerância a falhas em sistemas web,      A respeito da plataforma digital do Poder Judiciário brasileiro
+julgue os itens a seguir.                                            (PDPJ-Br), julgue os itens a seguir.
+51 Escalabilidade vertical ocorre, por exemplo, quando são           59 Nos novos sistemas desenvolvidos na PDPJ-Br, é opcional a
+   adicionados mais recursos de CPU e de RAM a um servidor,             utilização do serviço de single sign-on hospedado na nuvem
+   para aumentar sua capacidade.                                        da PDPJ-Br.
+52 O uso de servidores em múltiplas zonas de disponibilidade         60 A solução RabbitMQ para a troca de mensagens entre
+   em uma cloud pública é capaz de aumentar a tolerância a              serviços, utilizada na PDPJ-Br, permite a troca de mensagens
+   falhas e caracteriza um processo de escalabilidade horizontal        de forma síncrona e em tempo real.
+   em relação ao throughtput.                                        61 A autenticação na PDPJ-Br é feita por meio da solução de
+                                                                        single sign-on baseada no Keycloack, sendo o OAuth2 o
+Julgue os próximos itens, a respeito de GRASP (general
+                                                                        protocolo utilizado nesse processo.
+responsibility assignment software patterns).
+53 Um padrão que recomenda que uma classe tenha várias e             Acerca das tecnologias que atendem a PDPJ-Br, julgue os
+   diferentes responsabilidades, para que se aumente sua             próximos itens.
+   reutilização,    é     caracterizado     como      de      alta   62   O banco de dados PostgreSQL possui um tratamento
+   coesão (high cohesion).                                                automático para resolver situações de deadlock, embora seja
+54 Determinar quando deve ser delegada a responsabilidade                 difícil prever qual das transações conflitantes será
+   para outro objeto é responsabilidade do criador (creator).             interrompida.
+                                                                     63   O JPA 2.0 suporta coleções do tipo embeddable, que são
+                                                                          classes com dados a serem persistidos, mas que não são
+<?php                                                                     entidades.
+$ host = 10.10.10.50;
+                                                                     64   Para facilitar a integração com o Windows, o Kubernetes
+$ dbname = 'app_db';
+                                                                          utiliza armazenamento do tipo NTFS.
+$ user = 'root';
+$ pass = 'Password;                                                  65   O Kubernetes tem como objetivo gerenciar os contêineres de
+$ charset = 'utf8mb4';                                                    aplicação, sendo de responsabilidade de outra ferramenta o
+                                                                          encapsulamento de tudo o que a aplicação exige.
+$ dsn = “mysql:host = $ host; dbname =                               66   Na replicação por fluxo do banco de dados PostgreSQL, as
+$ dbname; charset = $ charset”;                                           alterações são simultâneas tanto no servidor primário quanto
+$ options = [
+                                                                          no servidor em espera.
+    PDO::ATTR_ERRMODE =>
+PDO::ERRMODE_EXCEPTION,                                              67   O objetivo da entrega contínua (continuous delivery) é
+    PDO::ATTR_DEFAULT_FETCH_MODE =>                                       diminuir o intervalo de tempo entre a criação de uma ideia e
+PDO::FETCH_ASSOC,                                                         sua respectiva implantação em produção.
+    PDO::ATTR_EMULATE_PREPARES => false,                             68   No modelo de identidade federada, o provedor de
+];                                                                        identidades (identity provider) fornece uma identidade ao
+                                                                          usuário após este passar por um processo de autenticação.
+try {
+    $ pdo = new PDO($ dsn, $ user, $ pass,                           69   As API RESTful devem ter uma comunicação statefull entre
+$ options);                                                               cliente e servidor, na qual as informações do cliente são
+} catch (\PDOException $ e) {                                             armazenadas entre solicitações GET distintas.
+    throw new \PDOException($ e->getMessage(),                       70   Em Java, uma subclasse herda os membros, campos e
+(int)$ e->getCode());                                                     métodos de sua superclasse direta, podendo acrescentar
+}                                                                         novos membros, desde que mantenha intactos os membros
+?>
+                                                                          herdados.
+Com base no código PHP precedente, julgue os itens                   71   As interfaces do Java permitem que objetos de classes não
+subsequentes.                                                             relacionadas sejam processados de forma polimórfica.
+55 A especificação de uso do utf8mb4 permite que emojis              72   No deploy em nuvem, a característica pool de recursos
+   sejam armazenados no banco de dados.                                   garante que os recursos possam ser provisionados e liberados
+56 É possível identificar que a conexão ao banco de dados é               para que a infraestrutura seja escalável de acordo com a
+   fechada de forma explícita no final do código.                         demanda.
+                                                                     73   Uma das premissas da arquitetura de microsserviços é que
+Em relação a tecnologias de IA e aprendizado de máquina, julgue           cada microsserviço seja independente, autônomo e
+os itens que se seguem.                                                   autossuficiente.
+57 A geração de linguagem natural é uma tecnologia capaz de          74   No Git, o comando git historic apresenta uma relação
+   criar texto similar ao texto escrito por seres humanos.                de todos os commits feitos em um repositório.
+58 Técnicas de clustering são comuns em sistemas de                  75   O conceito de roles do banco de dados PostgreSQL pode
+   recomendação para recomendar conteúdos aos usuários de                 estar associado a um usuário único ou a um grupo de
+   forma individualizada.                                                 usuários, conforme o modo de configuração do role.
+
+
+                                                                                                      www.pciconcursos.com.br
+pcimarkpci MjgwNDowN2YwOmI0NDE6YTJhYzplNWMxOmM4Y2Y6ZjNiZjo4NGNk:TW9uLCAyMyBOb3YgMjAyNiAyMDoxOTozNiAtMDMwMA==
+
+
+
+                                                                                                   CEBRASPE – CNJ – Edital: 2024
+Julgue os itens a seguir, a respeito de sistema gerenciador de      Acerca de linguagens de script, julgue os próximos itens.
+banco de dados relacional e NoSQL.                                  83   Considere o código Python a seguir.
+76   Kibana é uma ferramenta que permite visualizar os dados
+                                                                         fruits = ['abacaxi', 'banana',                 'abacate',
+     armazenados no Elasticsearch, com possibilidade de gerar            'morango', 'jabuticaba']
+     gráficos convencionais ou widgets integrados, como mapas,           for i,j in enumerate(fruits):
+     lens e canvas.                                                          print(“{i}”,j)
+
+77   Data warehouses são repositórios nos quais os dados podem
+                                                                         A execução desse código tem o seguinte resultado.
+     ser armazenados em formatos variados, incluindo-se
+     registros semiestruturados e formatos de arquivo não                0 abacaxi
+     estruturados.                                                       1 banana
+                                                                         2 abacate
+78   Em PostgreSQL, o tipo de dados uuid armazena                        3 morango
+     identificadores universais exclusivos gerados por um                4 jabuticaba
+     algoritmo, escolhido para que seja praticamente nula a
+     probabilidade de geração do mesmo identificador por            84   Considere o seguinte shell script.
+     qualquer outra pessoa que use o mesmo algoritmo.                    #!/bin/bash
+79   Considere a tabela a seguir, de nome dados.                         N=6
+                                                                         a=0
+                                                                         b=1
+     id|sexo|idade|                                                      for (( i=0; i<N; i++ ))
+     --+----+-----+                                                      do
+       |M   |   10|                                                          echo -n “$ a “
+       |F   |   10|                                                          c=$ ((a + b))
+       |M   |   11|                                                          a=$ b
+                                                                             b=$ c
+       |F   |   11|
+                                                                         done
+       |M   |   10|
+
+                                                                         O resultado da execução desse script é o apresentado a
+     Considere, ainda, que a seguinte consulta tenha sido                seguir.
+     executada.
+                                                                         1 1 2 3 5 8
+     select sexo, idade, count(*) qtde
+     from dados                                                     Julgue os itens subsecutivos, a respeito de servidores e sistemas
+     group by cube(sexo, idade)                                     operacionais.
+                                                                    85 XFS é um dos sistemas de arquivos do Ubuntu Server, de
+     Nesse caso, é correto afirmar que o resultado da execução da      64 bits, que suporta tamanhos bem grandes de arquivos e
+     consulta precedente será o apresentado a seguir.                  sistemas de arquivos; o número de arquivos que um XFS
+                                                                       pode suportar é limitado somente pela disponibilidade de
+     sexo|idade|qtde|                                                  espaço no sistema de arquivo.
+     ----+-----+----+                                               86 O tempo de lease em um servidor DHCP corresponde ao
+     M   |   11|   1|                                                  período de tempo durante o qual um dispositivo conserva um
+     M   |   10|   2|                                                  endereço IP atribuído pelo servidor.
+     F   |   10|   1|
+                                                                    Julgue o item seguinte, referente a virtualização e contêineres e
+     F   |   11|   1|
+                                                                    storage.
+                                                                    87   Cgroups em contêineres corresponde à política de
+Em relação a DevOps e DevSecOps, julgue os itens que se                  estruturação de grupos em um único contêiner, com o
+seguem.                                                                  objetivo de compartilhar todos os recursos disponíveis.
+
+80   Ansible é uma ferramenta escrita em Java e que usa JSON        Julgue os itens a seguir, a respeito de redes de computadores e
+     para descrever o estado desejado dos dispositivos e da         gerenciamento de redes.
+     configuração.                                                  88 MIB (management information base) é um banco de dados
+                                                                       que descrevem as propriedades de cada componente em um
+81   O gerenciamento das configurações rastreia, atualiza e
+                                                                       dispositivo de rede e são armazenados no gerenciador de
+     mantém as configurações dos servidores, das aplicações e de       SNMP.
+     outros ambientes de um sistema, para que este funcione em      89 Um endereço IPv6 tem 192 bits, sendo 128 bits de rede e
+     uma linha de base predeterminada e permaneça seguro               64 bits de sub-rede.
+     independentemente de quaisquer alterações.                     90 Para o uso do HTTPS, que é criptografado para aumentar a
+82   Uma branch do Git é simplesmente um ponteiro móvel para           segurança da transferência de dados, é necessário que um
+     um instantâneo das alterações.                                    certificado SSL ou TLS esteja instalado no sítio.
+
+
+                                                                                                      www.pciconcursos.com.br
+pcimarkpci MjgwNDowN2YwOmI0NDE6YTJhYzplNWMxOmM4Y2Y6ZjNiZjo4NGNk:TW9uLCAyMyBOb3YgMjAyNiAyMDoxOTozNiAtMDMwMA==
+
+
+
+                                                                                                   CEBRASPE – CNJ – Edital: 2024
+A respeito de governança de TI, julgue os próximos itens.            A respeito de JWT (JSON web tokens), julgue os próximos itens.
+91 Segurança e qualidade são princípios fundamentais das             103 Um bom princípio de segurança de um JWT é que ele tenha
+    metodologias ágeis e estão relacionados ao valor agregado
+                                                                         um período de uso e que, após esse período, seja expirado.
+    que as entregas devem incluir, com foco nos benefícios e na
+    satisfação dos clientes.                                         104 JWT são usados para autenticar usuários antes que eles
+92 Dada a natureza estratégica de parceira de negócios que a TI          forneçam credenciais válidas, já que a aplicação que utiliza
+    apresenta      atualmente,      cabe       estabelecer    um         JWT necessita do UserID.
+    balanced scorecard de TI ajustado e aplicado, com o
+    objetivo de alinhar o departamento de TI ao resto da             Com base em CSRF (cross site request forgery), julgue os itens
+    organização, e de modo que suas métricas possam ser              subsequentes.
+    acompanhadas juntamente com as métricas de toda a
+    empresa.                                                         105 CSRF é um tipo de ataque em que um usuário legítimo pode
+93 No COBIT 2019, os objetivos de governança são agrupados               ser personificado em uma aplicação maliciosa controlada por
+    no domínio alinhar, planejar e organizar, que abrange a              um atacante que executa ações em outra aplicação como se
+    organização geral, a estratégia e as atividades de apoio para        fosse o usuário legítimo.
+    informação e tecnologia.
+                                                                     106 Por fundamento de CSRF, o uso de cookies é suficiente para
+94 De acordo com a prática de gerenciamento denominada
+    melhoria contínua do ITIL v4, a melhoria contínua da                 garantir que uma aplicação não seja vulnerável à exploração
+    organização é de responsabilidade direta da alta gestão, que         de CSRF.
+    deve estabelecer meios para incorporar à organização
+    métodos de trabalho voltados à melhoria contínua.                Julgue os itens seguintes, a respeito das melhores práticas para
+                                                                     problemas com componentes vulneráveis ou desatualizados,
+Julgue os itens a seguir, relativos a gerenciamento de projetos de
+acordo com o PMBOK 7.ª edição.                                       conforme preconiza o OWASP.
+95 É tendência atual que os escritórios de projetos                  107 Como exemplo de melhor prática, o OWASP recomenda que
+    desempenhem cada vez menos o papel de articuladores junto            os responsáveis por segurança de uma aplicação monitorem
+    a líderes, unidades de negócios e proprietários de produtos e        continuamente fontes como CVE (common vulnerability and
+    passem a focar cada vez mais o desenvolvimento e a entrega
+    de valor e excelência em projetos junto às equipes                   exposures) e NVD (national vulnerability database) em
+    especializadas.                                                      busca de vulnerabilidades nos componentes usados na
+96 Portfólios, programas, projetos, produtos e operações podem           aplicação.
+    fazer parte do sistema de entrega de valor de uma                108 Entre os fatores que podem tornar uma aplicação vulnerável
+    organização.
+                                                                         estão o sistema operacional, o servidor web/aplicativo, o
+Com base na Lei Geral de Proteção de Dados Pessoais (LGPD) e             sistema de gerenciamento de banco de dados (SGBD), as
+no Marco Civil da Internet, julgue os itens a seguir.
+                                                                         API e todos os componentes, ambientes de tempo de
+97 Conforme prescreve o Marco Civil da Internet,
+                                                                         execução e bibliotecas.
+    configuram-se como princípios que disciplinam o uso da
+    Internet no Brasil a proteção da privacidade e a proteção dos    Acerca dos algoritmos simétricos e assimétricos utilizados em
+    dados pessoais, na forma da lei.
+                                                                     dados em repouso, julgue os itens subsecutivos.
+98 Conforme a LGPD, no âmbito do tratamento de dados
+    pessoais pelo poder público, consideradas a execução de          109 SHA3 é um algoritmo de verificação de integridade
+    políticas públicas e a prestação de serviços públicos, os            simétrico, portanto sua saída é uma boa chave criptográfica
+    dados deverão ser mantidos em formato interoperável e                para algoritmos simétricos.
+    estruturado para uso compartilhado.
+                                                                     110 No sistema de arquivos do Ubuntu LTS 22.4, ao se utilizar
+Acerca de segurança da informação, julgue os itens a seguir.             algoritmo assimétrico para cifrar um conjunto de arquivos, é
+99 Um dos objetivos da integridade é permitir que o destinatário         garantida automaticamente a assinatura digital do arquivo.
+    de uma mensagem ou informação seja capaz de verificar que
+    os dados não foram modificados indevidamente.                    Considerando que uma rede local tenha um firewall configurado
+100 Autenticidade é um princípio que visa garantir que o autor       para permitir determinados tipos de tráfego de entrada e de saída,
+    não negue ter criado e assinado determinada informação, a
+                                                                     julgue os itens a seguir.
+    qual pode estar materializada em uma mensagem ou em um
+    documento.                                                       111 Se, por padrão, a resolução de nomes ocorre via DNS em
+                                                                         determinada porta e determinado protocolo, então, para
+Em relação ao que preconiza o NIST Cybersecurity Framework
+(CSF) em sua versão 2.0, julgue os itens que se seguem.                  permitir ou negar esse tipo de tráfego, o firewall deve ter
+101 O CSF 2.0, em sua função de identificar, preconiza a                 regras específicas considerado o fluxo de dados do DNS na
+    utilização das salvaguardas para gerenciar os riscos de              porta 53 UDP e na porta 53 TCP.
+    segurança cibernética da organização.                            112 Para se evitar tunelamento de tráfego nessa rede, é suficiente
+102 A governança faz parte do núcleo do CSF 2.0 e estabelece a
+                                                                         bloquear no firewall a porta 80, do HTTP, e a 443, do
+    estratégia voltada para a gestão de riscos de segurança
+    cibernética da organização.                                          HTTPS.
+
+
+                                                                                                      www.pciconcursos.com.br
+pcimarkpci MjgwNDowN2YwOmI0NDE6YTJhYzplNWMxOmM4Y2Y6ZjNiZjo4NGNk:TW9uLCAyMyBOb3YgMjAyNiAyMDoxOTozNiAtMDMwMA==
+
+
+
+                                                                                   CEBRASPE – CNJ – Edital: 2024
+De acordo com as Resoluções n.º 468/2022, n.º 396/2021,             Espaço livre
+n.º 335/2020 e n.º 332/2020 da Presidência do CNJ, julgue os
+itens a seguir.
+113 A impossibilidade de eliminação do viés discriminatório de
+    um modelo de inteligência artificial não enseja a imediata
+    descontinuidade de sua utilização, devendo-se adotar
+    medidas corretivas e efetuar o registro de seu projeto.
+114 A   Plataforma Digital do Poder Judiciário Brasileiro
+    (PDPJ-Br) visa, entre outros objetivos, integrar e consolidar
+    todos os sistemas eletrônicos do Poder Judiciário brasileiro
+    em um ambiente unificado, bem como instituir plataforma
+    única para a publicação e a disponibilização de aplicações,
+    microsserviços e modelos de inteligência artificial por meio
+    de computação em nuvem.
+115 As contratações de solução de tecnologia da informação e
+    comunicação realizadas pelos órgãos submetidos ao controle
+    administrativo e financeiro do CNJ devem seguir quatro
+    fases, na seguinte ordem: planejamento da contratação;
+    audiência pública para instrução da contratação; seleção do
+    fornecedor; e gestão do contrato.
+116 No âmbito dos órgãos do Poder Judiciário, à exceção do
+    Supremo Tribunal Federal (STF), uma das ações da
+    Estratégia Nacional de Segurança da Informação e
+    Cibernética do Poder Judiciário (ENSEC-PJ) é o
+    estabelecimento de modelo centralizado de governança
+    cibernética nacional.
+
+Considerando o disposto na Portaria n.º 253/2020 da Presidência
+do CNJ, na Instrução Normativa n.º 86/2021 da Presidência do
+CNJ e na Resolução Conjunta CNJ e CNMP n.º 3/2013, julgue os
+itens seguintes.
+117 Cabe ao gestor negocial coordenar as atividades de
+    colaboração no que se refere ao desenvolvimento, à
+    sustentação e à evolução das soluções de tecnologia da
+    informação (TI) ou dos serviços disponibilizados pelo CNJ,
+    bem como avaliar a conveniência da evolução e alteração da
+    solução de TI ou do serviço digital.
+118 O sistema de penhora online fornecido em parceira com o
+    Banco Central do Brasil (SISBAJUD) e o sistema de envio
+    eletrônico de correspondências pela Empresa Brasileira de
+    Correios e Telégrafos (eCARTA) são classificados como
+    serviços estruturantes, porque implementam necessidade de
+    negócio relevante para a tramitação de processo judicial
+    eletrônico e sistemas judiciais.
+119 Todos os gestores técnicos e negociais das soluções de
+    tecnologia da informação e dos serviços digitais mantidos
+    pelo CNJ devem ser devidamente identificados.
+120 Caso os sistemas de tramitação e controle processual judicial
+    de um tribunal estejam em regular funcionamento, eventual
+    indisponibilidade do Modelo Nacional de Interoperabilidade
+    do Poder Judiciário e do Ministério Público (MNI) não dará
+    ensejo à prorrogação dos prazos processuais.
+
+
+                                                                                     www.pciconcursos.com.br
+

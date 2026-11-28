@@ -1,0 +1,1186 @@
+pcimarkpci MjgwNDowN2YwOmI0NDE6YTJhYzplNWMxOmM4Y2Y6ZjNiZjo4NGNk:TW9uLCAyMyBOb3YgMjAyNiAyMDoyMTo1NSAtMDMwMA==
+
+
+
+
+                                                            CONCURSO PÚBLICO PARA O TRIBUNAL DE CONTAS
+                                                                      DO ESTADO DE RORAIMA
+                                                                           EDITAL Nº 001/2024
+
+
+                                                                   PROVA OBJETIVA – MANHÃ
+                                                                                        ANALISTA ADMINISTRATIVO
+                            TECNOLOGIA COM ESPECIALIDADE EM
+                               DESENVOLVIMENTO DE SISTEMAS
+                                                                         NÍVEL SUPERIOR TIPO 1 – BRANCA
+
+              SUA PROVA                                                     INFORMAÇÕES GERAIS
+
+
+        •   Além deste caderno contendo 80 (oitenta) questões        •   Verifique se seu caderno de questões está completo,
+            objetivas, você receberá do fiscal de prova o cartão         sem repetição de questões ou falhas. Caso contrário,
+            de respostas.                                                notifique imediatamente o fiscal da sala, para que sejam
+        •   As questões objetivas têm 5 (cinco) opções de                tomadas as devidas providências.
+            resposta (A, B, C, D e E) e somente uma delas está
+                                                                     •   Confira seus dados pessoais, especialmente nome,
+            correta.                                                     número de inscrição e documento de identidade e leia
+                                                                         atentamente as instruções para preencher o cartão de
+    •
+                                                                         respostas.
+                                                                     •   Para o preenchimento do cartão de respostas, use
+              TEMPO                                                      somente caneta esferográfica, fabricada em material
+                                                                         transparente, com tinta preta ou azul.
+        •   Você dispõe de 4 (quatro) horas para a realização        •   Assine seu nome apenas no(s) espaço(s) reservado(s) no
+            da prova, já incluído o tempo para a marcação do             cartão de respostas.
+            cartão de respostas.
+                                                                     •   Confira seu cargo, cor e tipo do caderno de questões.
+        •   2 (duas) horas e 30 (tinta) minutos após o início da         Caso tenha recebido caderno de cargo ou cor ou tipo
+            prova, é possível retirar-se da sala, sem levar o            diferente do impresso em seu cartão de respostas, o
+            caderno de questões.                                         fiscal deve ser obrigatoriamente informado para o
+                                                                         devido registro na ata da sala.
+        •   A partir dos 30 (trinta) minutos anteriores ao
+            término da prova é possível retirar-se da sala           •   Reserve tempo suficiente para o preenchimento do seu
+            levando o caderno de questões.                               cartão de respostas. O preenchimento é de sua
+                                                                         responsabilidade e não será permitida a troca do cartão
+                                                                         de respostas em caso de erro cometido pelo candidato.
+                                                                     •   Para fins de avaliação, serão levadas em consideração
+              NÃO SERÁ PERMITIDO                                         apenas as marcações realizadas no cartão de respostas.
+                                                                     •   A FGV coletará as impressões digitais dos candidatos na
+        •   Qualquer tipo de comunicação entre os candidatos             lista de presença.
+            durante a aplicação da prova.                            •   Os candidatos serão submetidos ao sistema de detecção
+        •   Anotar informações relativas às respostas em                 de metais quando do ingresso e da saída de sanitários
+            qualquer outro meio que não seja o caderno de                durante a realização das provas.
+            questões.                                                •   Boa sorte!
+        •   Levantar da cadeira sem autorização.
+        •   Usar o sanitário ao término da prova.
+
+
+
+
+                                                                                                  www.pciconcursos.com.br
+pcimarkpci MjgwNDowN2YwOmI0NDE6YTJhYzplNWMxOmM4Y2Y6ZjNiZjo4NGNk:TW9uLCAyMyBOb3YgMjAyNiAyMDoyMTo1NSAtMDMwMA==
+
+
+
+  TCERR – TRIBUNAL DE CONTAS DO ESTADO DE RORAIMA                                                                 FGV CONHECIMENTO
+
+
+                                                                    6
+  MÓDULO I - CONHECIMENTO GERAIS
+                                                                    Observe o seguinte texto:
+  Língua Portuguesa                                                 É necessária a criação de novas leis, como, por exemplo, uma que
+                                                                    permita a mudança do nome próprio, pois, às vezes, as pessoas
+  1                                                                 carregam nomes que se tornaram esquisitos, nomes dados por pais
+                                                                    idiotas porque as leis não lhes permitem o direito de escolha.
+  Uma fábrica de tênis anunciou uma nova criação com preço
+  bastante reduzido; o anúncio vinha acompanhado com uma bela       O termo sublinhado no texto acima que não estabelece coesão
+  foto de um par do tênis e com promessas de grande elegância.      com algum termo anterior, é
+  Sobre a mensagem do anúncio, assinale a afirmativa inadequada.    (A) uma.
+                                                                    (B) que.
+  (A) O emissor da mensagem, nesse caso, não é um indivíduo, mas
+      uma empresa.                                                  (C) nomes.
+  (B) Para convencer o cliente a comprar um par de tênis, o texto   (D) lhes.
+      apela também para a vaidade do comprador.                     (E) escolha.
+  (C) O código empregado na veiculação da mensagem envolve          7
+      palavras e imagens.
+  (D) O produto anunciado traz, implicitamente a mensagem de que    As frases abaixo mostram uma nova forma de escritura que evita
+      o comprador potencial é o jovem urbano.                       a presença de um pronome relativo.
+  (E) Um dos elementos utilizados pelo anunciante destaca o         Assinale a frase em que essa nova forma se mostra inadequada.
+      interesse do comprador: a redução do preço do produto.        (A) Santos Dumont, que criou o avião, é brasileiro / Santos
+                                                                        Dumont, criador do avião, é brasileiro.
+  2                                                                 (B) Guimarães Rosa, que escreveu esse romance, é mineiro /
+  Um dos problemas da comunicação entre as pessoas é a                  Guimarães Rosa, autor desse romance, é mineiro.
+  possibilidade de ambiguidade da mensagem.                         (C) O político, que perturbou o debate, foi advertido / O político,
+  Assinale a frase em que há essa possibilidade de ambiguidade.         destruidor do debate, foi advertido.
+  (A) O secretário e a gerente da loja vão casar-se.                (D) Aquele aluno, que observe bem os fatos, se destaca na turma
+  (B) O ciclista percorreu 120 km em pouco tempo.                       / Aquele aluno, bom observador dos fatos, se destaca na
+                                                                        turma.
+  (C) Ayrton Senna foi nosso melhor piloto de Fórmula 1.
+                                                                    (E) Os professores, que teceram elogios a Churchill, se
+  (D) Os celulares fazem parte do mundo moderno.
+                                                                        arrependeram / Os professores, admiradores de Churchill, se
+  (E) Os dentistas trabalham em nossa boca.
+                                                                        arrependeram.
+  3
+                                                                    8
+  Um turista brasileiro, que viveu 50 anos nos Estados Unidos, ao
+                                                                    As frases abaixo foram modificadas da forma de voz passiva com o
+  chegar ao Rio não pôde compreender uma manchete de um jornal
+                                                                    verbo ser para a forma de voz passiva com o pronome se.
+  carioca.
+                                                                    Assinale a frase em que a modificação foi feita de forma correta.
+  Nessa circunstância comunicativa, o fracasso da comunicação se
+  deve à(ao)                                                        (A) Este ano será editada uma nova Constituição / se editará.
+                                                                    (B) O limão é usado como desinfetante / usou-se.
+  (A) falta de clareza na linguagem empregada.
+                                                                    (C) A parede é demolida por risco de desabar / demoliu-se.
+  (B) desconhecimento do código pelo receptor.
+                                                                    (D) Os pássaros foram assustados pelo ruído / assustou-se.
+  (C) canal inadequado de comunicação.
+                                                                    (E) Os crimes foram esclarecidos / Esclareceu-se.
+  (D) formulação inadequada da mensagem.
+  (E) deficiência na linguagem empregada pelo jornal.               9
+  4                                                                 Assinale a frase em que a expressão sublinhada está bem
+                                                                    empregada.
+  Assinale a frase em que a forma do gerúndio está mal-empregada
+  pelo fato de as ações expressas não poderem ser simultâneas.      (A) O ciclista perdeu o controle e foi ao encontro do muro.
+                                                                    (B) O jornalista não estava ao par do tema.
+  (A) Entrou no recinto cantando o hino nacional.
+                                                                    (C) Era iminente a chegada do temporal.
+  (B) Encontrei Pedro passeando pelo parque.
+                                                                    (D) Os jogadores não eram boas companias.
+  (C) Tendo sido advertido, passou a obedecer.
+                                                                    (E) Derrepente começou a chorar.
+  (D) Chovendo muito, não sairia de casa.
+  (E) Acordou, escrevendo uma reclamação para a empresa.            10
+  5                                                                 Assinale a frase em que houve troca indevida entre A, À ou HÁ.
+  Assinale a frase abaixo que está corretamente pontuada.           (A) Estou a duas horas de casa.
+                                                                    (B) Há cinco semanas te espero.
+  (A) A Internet é uma solução, à procura de um problema.
+                                                                    (C) Fica a dois dias de viagem.
+  (B) Vencer é 90% suor e 40%, técnica.
+                                                                    (D) Não o vajo à luz do dia.
+  (C) Os tempos futuros trarão, muitíssimos, outros inventos.
+                                                                    (E) À quanto está a dúzia da laranja?
+  (D) Cheguei atrasado e ela, adiantada.
+  (E) Os erros, mais curtos, são os melhores.
+
+
+
+
+      TECNOLOGIA COM ESPECIALIDADE EM DESENVOLVIMENTO DE SISTEMAS – MANHÃ                                     TIPO BRANCA – PÁGINA 2
+
+
+
+                                                                                                      www.pciconcursos.com.br
+pcimarkpci MjgwNDowN2YwOmI0NDE6YTJhYzplNWMxOmM4Y2Y6ZjNiZjo4NGNk:TW9uLCAyMyBOb3YgMjAyNiAyMDoyMTo1NSAtMDMwMA==
+
+
+
+  TCERR – TRIBUNAL DE CONTAS DO ESTADO DE RORAIMA                                                                     FGV CONHECIMENTO
+
+
+                                                                        15
+  Raciocínio Lógico-matemático
+                                                                        Os números 1, 2, 3 e 4 devem ser colocados cada um em um dos
+                                                                        quadradinhos da figura abaixo (permanecendo dois quadradinhos
+  11
+                                                                        vazios) de forma que, da esquerda para a direita, mantenham a
+  O quadrado ABCD da figura abaixo tem 8 cm de lado. O ponto P          ordem crescente.
+  move-se sobre o contorno do quadrado, em sentido anti-horário,
+  com velocidade de 1 cm por segundo. O ponto P iniciou seu
+  movimento no ponto A.
+
+                                                                        O número de maneiras diferentes em que os quatro números
+                                                                        podem ser colocados da forma descrita acima é
+                                                                        (A) 10.
+                                                                        (B) 12.
+                                                                        (C) 15.
+                                                                        (D) 20.
+  A partir do início do movimento, após 5 minutos, o ponto P estará     (E) 30.
+  (A) no interior do lado AB.
+                                                                        16
+  (B) no interior do lado BC.
+  (C) no interior do lado CD.                                           No exterior de um quadrado de lado igual a 6 cm, construa quatro
+  (D) no interior do lado DA.                                           semicírculos com os quatro lados do quadrado como seus
+                                                                        diâmetros. Outro quadrado, ABCD, tem seus lados paralelos aos
+  (E) sobre um dos vértices do quadrado.
+                                                                        lados correspondentes do quadrado original, e cada lado de ABCD
+  12                                                                    é tangente a um dos semicírculos.
+  As pessoas A, B, C e D estão, nessa ordem, em uma fila. Considere     A área do quadrado ABCD, em centímetros quadrados é igual a
+  as informações:                                                       (A) 144.
+  • Há 7 pessoas entre A e B.                                           (B) 100.
+  • Há 4 pessoas entre B e C.                                           (C) 81.
+  • Há tantas pessoas entre A e C quantas entre C e D.                  (D) 64.
+  • A pessoa A ocupa o 5º lugar da fila.                                (E) 36.
+  O lugar na fila ocupado pela pessoa D é o                             17
+  (A) 27º.
+                                                                        Uma máquina de vender chicletes contém 12 chicletes verdes,
+  (B) 28º.                                                              10 brancos e sete azuis. A cada venda, a máquina escolhe
+  (C) 29º.                                                              aleatoriamente o chiclete a ser vendido.
+  (D) 30º.                                                              O menor número de chicletes que uma pessoa deve comprar para
+  (E) 31º.                                                              ter certeza de obter cinco chicletes da mesma cor é
+  13                                                                    (A) 5.
+                                                                        (B) 7.
+  As grandezas 𝑋, 𝐴 e 𝐵 são tais que 𝑋 é diretamente proporcional
+                                                                        (C) 9.
+  a 𝐴 e inversamente proporcional a 𝐵.
+                                                                        (D) 11.
+  Sabe-se que quando 𝐴 = 12 e 𝐵 = 30 tem-se 𝑋 = 240.
+                                                                        (E) 13.
+  Quando 𝐴 = 15 e 𝐵 = 36 o valor de 𝑋 será
+  (A) 250.                                                              18
+  (B) 270.                                                              Em uma boutique, uma jaqueta é vendida por R$ 360,00 e uma
+  (C) 300.                                                              blusa, por R$ 240,00. Em uma liquidação dessa boutique, Joana
+  (D) 320.                                                              comprou a jaqueta com 30% de desconto e a blusa com 40% de
+  (E) 360.                                                              desconto.
+                                                                        Em relação ao valor total original, o desconto total conseguido por
+  14                                                                    Joana representa um percentual de
+  Certo país, isolado do mundo real, resolveu adotar mais um dia de     (A) 33%.
+  trabalho na semana criando a 7ª feira, entre a 6ª feira e o sábado.   (B) 34%.
+  Assim, nesse país, a semana passou a ter 8 dias.                      (C) 35%.
+  O primeiro dia de janeiro de 2025 caiu em uma 4ª feira.
+                                                                        (D) 36%.
+  Nesse país, o último dia do ano de 2025 será                          (E) 37%.
+  (A) uma 5ª feira.
+  (B) uma 6ª feira.
+  (C) uma 7ª feira.
+  (D) um sábado.
+  (E) um domingo.
+
+
+
+
+       TECNOLOGIA COM ESPECIALIDADE EM DESENVOLVIMENTO DE SISTEMAS – MANHÃ                                        TIPO BRANCA – PÁGINA 3
+
+
+
+                                                                                                          www.pciconcursos.com.br
+pcimarkpci MjgwNDowN2YwOmI0NDE6YTJhYzplNWMxOmM4Y2Y6ZjNiZjo4NGNk:TW9uLCAyMyBOb3YgMjAyNiAyMDoyMTo1NSAtMDMwMA==
+
+
+
+  TCERR – TRIBUNAL DE CONTAS DO ESTADO DE RORAIMA                                                                    FGV CONHECIMENTO
+
+
+  19
+                                                                      Legislação Específica
+  Considere um dado cúbico, com as faces numeradas de 1 a 6, e que
+  cada face tem a mesma probabilidade de ficar voltada para cima
+                                                                      21
+  quando o dado é lançado. Davi e Golias lançam esse dado uma vez
+  cada um.                                                            Diversos segmentos da sociedade civil organizada formularam
+  Sabendo que o número obtido no lançamento de Golias é um            requerimento ao Governador do Estado de Roraima solicitando
+  número par, a probabilidade de que Davi obtenha um número           que, em determinada área pertencente a esse ente federativo,
+  maior do que o de Golias é igual a                                  fosse criada uma unidade de preservação ambiental.
+                                                                      O requerimento estava lastreado na importância intergeracional
+        1                                                             do meio ambiente e no dever de os poderes públicos zelarem pela
+  (A) .
+        4                                                             sua preservação.
+         7                                                            Sensível à relevância da matéria, o Chefe do Poder Executivo
+  (B)           .
+        36                                                            solicitou que sua assessoria se pronunciasse a respeito dos
+        1                                                             requisitos estabelecidos pela Constituição do Estado de Roraima
+  (C) .                                                               para que seja promovida a criação da referida unidade.
+        6
+                                                                      Foi corretamente esclarecido que a criação, em relação à forma e
+         5
+  (D)           .                                                     sem prejuízo da manifestação de outras estruturas orgânicas
+        36
+                                                                      (A) exige a edição de lei, de iniciativa privativa do Chefe do Poder
+        1                                                                 Executivo.
+  (E)       .
+        9                                                             (B) exige prévia autorização legislativa, pelo voto favorável de dois
+  20                                                                      terços dos Deputados Estaduais.
+                                                                      (C) depende apenas do juízo de valor do Governador do Estado,
+  Os ônibus de uma certa companhia que saem do Rio de Janeiro
+                                                                          sendo promovida por meio de decreto.
+  com destino a São Paulo partem de hora em hora, com saídas nas
+                                                                      (D) exige a edição de lei complementar, não sendo hipótese de
+  horas “cheias”, isto é, meia-noite, 1h, 2h, 3h, etc. Os ônibus da
+                                                                          iniciativa privativa do Chefe do Poder Executivo.
+  mesma companhia que saem de São Paulo com destino ao Rio de
+  Janeiro partem de hora em hora, com saídas nas “meia-horas”, isto   (E) exige decreto do Governador do Estado e referendo da
+  é, meia-noite e meia, 1h30min, 2h30min, 3h30min, etc.                   Assembleia Legislativa, pelo voto favorável de dois terços dos
+                                                                          Deputados Estaduais.
+  Suponha que os trajetos Rio-São Paulo e São Paulo-Rio sejam
+  exatamente os mesmos e que cada viagem dure exatamente              22
+  4h30min.
+                                                                      No âmbito de um processo administrativo regular, no qual ocorreu
+  O número de ônibus São Paulo-Rio que um ônibus Rio-São Paulo        a estrita observância das garantias do contraditório e da ampla
+  encontra na rodovia (exceto os encontros nas estações do Rio e de   defesa, o Tribunal de Contas do Estado de Roraima (TCERR)
+  São Paulo) é igual                                                  designou a data de julgamento, tendo o corrido a respectiva
+  (A) 5.                                                              publicação.
+  (B) 6.                                                              Em razão das provas carreadas aos autos, Antônio deduziu que
+  (C) 7.                                                              provavelmente seria reconhecido que ele aplicara irregularmente
+  (D) 8.                                                              recursos públicos quando atuara como ordenador de despesas no
+  (E) 9.                                                              Município Alfa. Por tal razão, ficou preocupado com a
+                                                                      possibilidade de que fosse impedido de aceitar o convite para ser
+                                                                      Secretário de Finanças do Estado Beta.
+                                                                      Após analisar a Lei Orgânica do Tribunal de Contas do Estado de
+                                                                      Roraima, Antônio concluiu corretamente que
+                                                                      (A) as sanções que venha a sofrer por atuar em determinado nível
+                                                                          federativo não podem se estender a outro.
+                                                                      (B) a aplicação irregular de recursos públicos acarreta a
+                                                                          inabilitação para o exercício de outra função pública por cinco
+                                                                          anos.
+                                                                      (C) a inabilitação pelo prazo de 8 (oito) anos é efeito necessário
+                                                                          das condenações impostas pelo Pleno que acarretem
+                                                                          imputação de débito.
+                                                                      (D) pode ficar inabilitado para o cargo em comissão mesmo no
+                                                                          plano estadual caso o TCERR, pela maioria absoluta de seus
+                                                                          membros, considere grave a infração cometida.
+                                                                      (E) o Pleno do TCERR encaminhará peças ao Ministério Público ou
+                                                                          à procuradoria do ente lesado para que requeira em juízo a
+                                                                          inabilitação de João para o exercício de outra função.
+
+
+
+
+        TECNOLOGIA COM ESPECIALIDADE EM DESENVOLVIMENTO DE SISTEMAS – MANHÃ                                      TIPO BRANCA – PÁGINA 4
+
+
+
+                                                                                                         www.pciconcursos.com.br
+pcimarkpci MjgwNDowN2YwOmI0NDE6YTJhYzplNWMxOmM4Y2Y6ZjNiZjo4NGNk:TW9uLCAyMyBOb3YgMjAyNiAyMDoyMTo1NSAtMDMwMA==
+
+
+
+  TCERR – TRIBUNAL DE CONTAS DO ESTADO DE RORAIMA                                                                    FGV CONHECIMENTO
+
+
+  23                                                                    26
+  No curso de um processo administrativo, o Tribunal de Contas do       A autoridade administrativa competente do Município Beta
+  Estado de Roraima constatou a existência de lacunas nas               constatou que Pedro, ordenador de despesas, teria realizado
+  informações apresentadas pelo Presidente de determinado ente          pagamentos aparentemente não amparados por documentos
+  da administração pública indireta, que dificultavam a formação de     idôneos, o que pode ter redundado em desvio de dinheiro público.
+  um juízo de valor a respeito da matéria a ser apreciada.              Embora tenha sido instado a apresentar contas, Pedro não o fez.
+  De acordo com o Regimento Interno do Tribunal de Contas do            Considerando os balizamentos estabelecidos pelo Regimento
+  Estado de Roraima, para suprir as referidas lacunas é cabível         Interno do Tribunal de Contas do Estado de Roraima (TCERR), é
+  (A) a auditoria.                                                      correto afirmar que a referida autoridade deve
+  (B) a inspeção.                                                       (A) instaurar o processo de Tomada de Contas Especial para
+  (C) a correição.                                                          apuração dos fatos.
+  (D) o levantamento.                                                   (B) instaurar e decidir o processo de Tomada de Contas Especial
+  (E) o monitoramento.                                                      para apuração dos fatos, cabendo recurso para o TCERR.
+                                                                        (C) comunicar a omissão ao TCERR para que o Tribunal avalie a
+  24                                                                        conveniência, ou não, de instaurar o processo de Tomada de
+  Alguns grupos políticos do Município Alfa, do Estado de Roraima,          Contas Especial.
+  iniciaram uma campanha para a alteração da denominação desse          (D) comunicar a omissão ao TCERR, que deve instaurar o processo
+  ente federativo, que passaria a ser denominado de Sigma.                  de Tomada de Contas Especial no prazo de 24 (vinte e quatro)
+  Em uma análise preliminar da Constituição do Estado de Roraima,           horas.
+  alguns afirmaram que a alteração alvitrada dependeria, entre          (E) comunicar a omissão ao TCERR, que deve instaurar
+  outros requisitos, de                                                     imediatamente a Tomada de Contas Especial, por meio da
+                                                                            Secretaria de Controle Externo, cabendo a decisão ao Pleno.
+  I. lei complementar de Alfa;
+  II. consulta prévia, mediante plebiscito, apenas à população de       27
+       Alfa;
+                                                                        No âmbito do Tribunal de Contas do Estado de Roraima, durante
+  III. lei ordinária do Estado de Roraima.
+                                                                        apuração deflagrada a partir de representação indicando que um
+  Ao fim dos debates, concluíram corretamente, em relação aos           agente público do Município Alfa causara danos ao erário, foi
+  requisitos indicados, que                                             cogitada a conveniência de afastar temporariamente o referido
+  (A) todos estão corretos.                                             agente de suas atividades regulares.
+  (B) apenas o requisito I está correto.                                À luz da Lei Orgânica do Tribunal de Contas do Estado de Roraima,
+  (C) apenas o requisito III está correto.                              é correto afirmar que o referido afastamento
+  (D) apenas os requisitos I e II estão corretos.                       (A) não pode ser promovido, por violar a presunção de inocência.
+  (E) apenas os requisitos II e III estão corretos.                     (B) está limitado ao prazo máximo de noventa dias, desde que
+                                                                            presentes as situações regimentais que o autorizem.
+  25
+                                                                        (C) caracteriza um provimento cautelar que somente pode ser
+  Em dado processo em tramitação no âmbito do Tribunal de Contas            determinado caso seja demonstrado o risco de que novos
+  do Estado de Roraima, o Ministério Público de Contas suscitou a           danos sejam causados.
+  existência de divergência entre duas deliberações anteriores do       (D) somente pode ser determinado se o referido agente exercer
+  Tribunal a respeito da mesma temática de direito.                         funções de direção ou chefia, sendo ainda necessário à
+  Nesse caso, à luz do Regimento Interno do Tribunal de Contas do           preservação do resultado útil do processo.
+  Estado de Roraima, é correto afirmar que o colegiado                  (E) decorre de determinação do Tribunal, mas é executado pela
+  (A) pode decidir pela apreciação preliminar da controvérsia,              autoridade superior competente, que será solidariamente
+      apenso aos autos principais, retirando a matéria de pauta.            responsável caso não a cumpra no prazo estabelecido.
+  (B) deve formar autos autônomos, de caráter principal, para
+      dirimir a controvérsia, designando no mínimo uma audiência
+      pública para a sua instrução.
+  (C) deve apreciar o mérito do processo administrativo, caso
+      reconheça a existência da controvérsia, de modo que o novo
+      entendimento superará os anteriores.
+  (D) deve aplicar os comandos do Código de Processo Civil a
+      respeito do incidente de uniformização de jurisprudência,
+      considerando a ausência de previsão regimental.
+  (E) caso identifique a existência da controvérsia, deve uniformizar
+      o seu entendimento, daí resultando a desconstituição das
+      decisões anteriores em sentido diverso.
+
+
+
+
+       TECNOLOGIA COM ESPECIALIDADE EM DESENVOLVIMENTO DE SISTEMAS – MANHÃ                                      TIPO BRANCA – PÁGINA 5
+
+
+
+                                                                                                         www.pciconcursos.com.br
+pcimarkpci MjgwNDowN2YwOmI0NDE6YTJhYzplNWMxOmM4Y2Y6ZjNiZjo4NGNk:TW9uLCAyMyBOb3YgMjAyNiAyMDoyMTo1NSAtMDMwMA==
+
+
+
+  TCERR – TRIBUNAL DE CONTAS DO ESTADO DE RORAIMA                                                                   FGV CONHECIMENTO
+
+
+  28                                                                   30
+  O Tribunal de Contas do Estado de Roraima, ao apreciar a             Após a regular tramitação de processo administrativo no âmbito
+  prestação das contas de gestão apresentadas por Joana, concluiu      do Tribunal de Contas do Estado de Roraima, foi realizada
+  que os elementos carreados aos autos tornavam materialmente          imputação de débito e aplicada sanção de multa a Jonas, dirigente
+  impossível o julgamento do mérito.                                   de uma autarquia estadual.
+  Nessa situação, considerando os balizamentos estabelecidos pelo      Cerca de 18 meses pós a decisão se tornar definitiva, com a
+  Regimento Interno do Tribunal de Contas do Estado do Roraima, é      correlata formação do título executivo, Jonas localizou
+  correto afirmar que                                                  documentos, não anexados ao processo, que, ao seu ver, seriam
+  (A) as contas de Joana devem ser rejeitadas, com a correlata         suficientes para elidir a sua responsabilidade.
+      aplicação de multa no mínimo legal.                              Ao analisar o Regimento Interno do Tribunal de Contas do Estado
+  (B) os fatos devem ser comunicados ao Ministério Público, sem        de Roraima (TCERR), em relação à possibilidade de a matéria voltar
+      prejuízo da realização de inspeção pela unidade competente       a ser apreciada por esse Tribunal, Jonas concluiu corretamente
+      de controle externo.                                             que
+  (C) caso a referida situação tenha decorrido de caso fortuito ou     (A) somente é cabível o recurso rescisório, cuja fundamentação é
+      força maior, alheio à vontade de Joana, deve ser ordenado o          vinculada.
+      trancamento das contas.                                          (B) somente é cabível o pedido de reexame, sem efeito
+  (D) o processo deve ser suspenso pelo prazo máximo de 5 (cinco)          suspensivo.
+      anos, de modo que possam ser considerados novos elementos        (C) somente é cabível o pedido de rescisão, com efeito suspensivo.
+      que autorizem o julgamento de mérito.                            (D) ocorreu o trânsito em julgado administrativo, de modo que a
+  (E) caso a referida situação decorra de circunstâncias objetivas,        decisão proferida é imodificável.
+      deve ser determinado o encerramento das contas, com a            (E) somente é cabível a reabertura de instância, o que pressupõe
+      correlata realização de Tomada de Contas Especial.                   o acolhimento das razões de Jonas por um dos membros do
+                                                                           TCERR.
+  29
+  Em determinado processo em tramitação no âmbito do Tribunal
+  de Contas do Estado de Roraima, era analisada a juridicidade de      MÓDULO II - CONHECIMENTOS
+  processo licitatório em vias de ser homologado pela estrutura de
+  poder competente do Município Alfa.                                  ESPECÍFICOS
+  A sociedade empresária Beta, que não fora considerada habilitada     Noções de Direito
+  a realizar o objeto da licitação, isto por não apresentar
+  documentos necessários e suficientes para demonstrar a sua
+  capacidade, almejava intervir nesse processo, isto por entender      31
+  que a decisão administrativa tomada em relação a ela não estava      Pedro entendia que sua esfera jurídica estava protegida por um
+  amparada pela ordem jurídica, estando abrangida por um               direito fundamental de estatura constitucional. No entanto, estava
+  contexto mais amplo de fraudes do processo licitatório.              preocupado com a possibilidade desse direito fundamental sofrer
+  Após analisar o Regimento do Tribunal de Contas do Estado de         algum tipo de restrição, o que acarretaria a redução do potencial
+  Roraima, o sócio-gerente de Beta concluiu corretamente em            expansivo da sua esfera jurídica.
+  relação à referida intervenção que                                   Ao consultar um especialista, foi corretamente esclarecido que os
+  (A) pode ser requerida até a prolação de decisão pelo Tribunal,      direitos fundamentais
+      não na fase recursal.                                            (A) somente podem sofrer as restrições estabelecidas em lei.
+  (B) pode ser requerida, mas somente após o seu deferimento           (B) somente podem ser restringidos se isto for necessário para a
+      pode ser pleiteada a juntada de documentos.                          continuidade do Estado.
+  (C) é admitida na situação descrita, desde que o interessado tenha   (C) somente podem ser restringidos se houver anuência expressa
+      reconhecida a presença de razão legítima.                            do seu beneficiário, in casu, de Pedro.
+  (D) é expressamente vedada nos processos em geral, pois              (D) podem sofrer restrições de acordo com as circunstâncias
+      somente o denominado responsável pode figurar como parte             fáticas e jurídicas de uma situação concreta.
+      no processo.                                                     (E) asseguram posições absolutas à pessoa humana, sendo
+  (E) apesar de prevista no regimento interno, não é admitida nos          insuscetíveis de sofrer a restrição cogitada por Pedro.
+      processos de verificação de juridicidade do processo
+      licitatório, o que decorre do seu caráter preparatório.
+
+
+
+
+       TECNOLOGIA COM ESPECIALIDADE EM DESENVOLVIMENTO DE SISTEMAS – MANHÃ                                      TIPO BRANCA – PÁGINA 6
+
+
+
+                                                                                                         www.pciconcursos.com.br
+pcimarkpci MjgwNDowN2YwOmI0NDE6YTJhYzplNWMxOmM4Y2Y6ZjNiZjo4NGNk:TW9uLCAyMyBOb3YgMjAyNiAyMDoyMTo1NSAtMDMwMA==
+
+
+
+  TCERR – TRIBUNAL DE CONTAS DO ESTADO DE RORAIMA                                                                         FGV CONHECIMENTO
+
+
+  32                                                                   35
+  Maria é servidora pública no âmbito do Município Delta, ente         Foi divulgado em diversos meios de comunicação social que o
+  federativo que não possui regime próprio de previdência social.      estado Alfa não tinha repassado aos municípios situados em seu
+  Após preencher os requisitos exigidos para a aposentadoria           território, no prazo devido, 50% do produto da arrecadação do
+  voluntária, requereu a concessão do respectivo benefício             imposto sobre a propriedade de veículos automotores licenciados
+  previdenciário, o que foi deferido pelo órgão competente.            em seus territórios, receita que, por imperativo constitucional,
+  Após completar um ano recebendo o seu benefício previdenciário,      pertence aos municípios.
+  Maria consultou um especialista em relação à necessidade, ou não,    Essa situação gerou grande insatisfação junto às lideranças
+  de a sua aposentadoria ser objeto de registro no âmbito do           partidárias e foi iniciado um movimento de âmbito nacional para
+  Tribunal de Contas.                                                  que fosse decretada a intervenção da União em Alfa.
+  O especialista então esclareceu, corretamente, que                   Nesse caso é correto afirmar que a situação descrita
+  (A) apenas se Maria tiver ocupado cargo em comissão o registro       (A) configura hipótese de intervenção espontânea, cabendo ao
+      será necessário.                                                     Congresso Nacional apreciar o respetivo decreto após a sua
+  (B) em razão da autonomia política dos Municípios, o registro não        edição.
+      é necessário.                                                    (B) configura hipótese de intervenção provocada, cabendo ao
+  (C) apenas se Maria tiver ocupado cargo de provimento efetivo o          Congresso Nacional autorizar a expedição do respectivo
+      registro será necessário.                                            decreto.
+  (D) o registro não é necessário, considerando a natureza do          (C) não pode acarretar a decretação de intervenção federal,
+      regime previdenciário pelo qual Maria se aposentou.                  considerando tratar-se de mero descumprimento de
+  (E) o registro, como forma de controle da despesa pública, deve          obrigação financeira.
+      ser realizado, independente da natureza do cargo ocupado por     (D) pode acarretar a intervenção, o que pressupõe o ajuizamento
+      Maria.                                                               de ação direta interventiva e o seu correlato provimento pelo
+                                                                           Supremo Tribunal Federal.
+  33                                                                   (E) configura hipótese de intervenção solicitada, exigindo a
+  Com o objetivo de reduzir os grandes impactos ao meio-ambiente           provocação de um dos municípios afetados pela ausência de
+  ocasionados pela exploração de recursos minerais, o Município            repasse das receitas tributárias.
+  Beta, ao aprovar o seu plano diretor, veiculado pela Lei municipal
+  nº X, definiu as áreas do seu território em que essa exploração      36
+  seria permitida.                                                     Rafael, servidor público do Estado de Roraima, foi designado para
+  A medida, apesar de muito comemorada pela coletividade, foi          a função de agente de contratação. No exercício de tal atribuição,
+  duramente criticada pelas sociedades empresárias que exploram        Rafael foi questionado sobre a necessidade de realização de
+  essa atividade econômica, o que redundou em discussões a             licitação e qual seria, eventualmente, a modalidade cabível ou,
+  respeito da conformidade constitucional do referido diploma          alternativamente, se seria possível a contratação direta, à luz da
+  normativo.                                                           Lei nº 14.133/2021, nas seguintes situações:
+  À luz da sistemática constitucional, é correto afirmar que a Lei     I. contratação de cantor consagrado pela crítica e pela opinião
+  municipal nº X é                                                          pública para a festa de determinado Município, que atrai
+  (A) constitucional, pois se trata de típico interesse local.              investimentos para a cidade;
+  (B) inconstitucional, pois compete privativamente à União legislar   II. contratação de serviços de limpeza e manutenção das
+      sobre a matéria.                                                      instalações da prefeitura, considerados serviços contínuos e
+                                                                            comuns, para o qual existem várias empresas interessadas,
+  (C) constitucional, pois todos os entes federativos têm
+                                                                            tornando viável a competição;
+      competência concorrente para proteger o meio ambiente.
+                                                                       III. celebração de contrato de programa com ente federativo ou
+  (D) inconstitucional, pois o Estado em que Beta está localizado
+                                                                            com entidade de sua Administração Pública indireta que
+      possui competência residual para legislar sobre a matéria.
+                                                                            envolva prestação de serviços públicos de forma associada nos
+  (E) inconstitucional, pois a matéria já é disciplinada pela ordem
+                                                                            termos autorizados em contrato de consórcio público ou em
+      constitucional, não havendo a possibilidade de incursão
+                                                                            convênio de cooperação.
+      legislativa por nenhum ente federativo.
+                                                                       Rafael respondeu, corretamente, que, nos casos I, II e III, o mais
+  34                                                                   adequado seria
+  O conselho de administração da sociedade de economia mista X,        (A) (I) licitação dispensável; (II) licitação dispensável; (III) licitação
+  que integra a administração pública indireta do Município Sigma,          dispensável.
+  deliberou que seria positiva para as suas operações a criação de     (B) (I) licitação na modalidade pregão; (II) licitação na modalidade
+  uma subsidiária, sob a forma de sociedade anônima.                        pregão; (III) licitação na modalidade pregão.
+  Ao tomar conhecimento dessa deliberação, o secretário municipal      (C) (I) licitação inexigível; (II) licitação na modalidade pregão;
+  responsável pela supervisão da sociedade de economia mista                (III) licitação dispensável.
+  concluiu corretamente que a referida criação                         (D) (I) licitação na modalidade pregão; (II) licitação na modalidade
+  (A) é vedada.                                                             pregão; (III) licitação na modalidade concorrência.
+  (B) é realizada por lei.                                             (E) (I) licitação dispensável; (II) licitação na modalidade
+                                                                            concorrência; (III) licitação inexigível.
+  (C) é autorizada por lei.
+  (D) é realizada conforme a lei civil, não dependendo de previsão
+      legal.
+  (E) é autorizada por decreto do prefeito municipal, sendo
+      realizada conforme a lei civil.
+
+
+       TECNOLOGIA COM ESPECIALIDADE EM DESENVOLVIMENTO DE SISTEMAS – MANHÃ                                           TIPO BRANCA – PÁGINA 7
+
+
+
+                                                                                                             www.pciconcursos.com.br
+pcimarkpci MjgwNDowN2YwOmI0NDE6YTJhYzplNWMxOmM4Y2Y6ZjNiZjo4NGNk:TW9uLCAyMyBOb3YgMjAyNiAyMDoyMTo1NSAtMDMwMA==
+
+
+
+  TCERR – TRIBUNAL DE CONTAS DO ESTADO DE RORAIMA                                                                     FGV CONHECIMENTO
+
+
+  37                                                                     40
+  Após compreender a distinção entre a anulação e a revogação dos        No âmbito dos atributos dos atos administrativos existe aquele
+  atos administrativos e verificar as peculiaridades atinentes ao        que costuma ser indicado como fundamento para a inversão do
+  controle exercido pelos Tribunais de Contas sobre os atos              ônus da prova, no sentido de que caberá ao administrado
+  discricionários realizados pelo Poder Executivo, Maristela verificou   demonstrar a ilegalidade do ato administrativo.
+  corretamente que                                                       Nesse contexto, o mencionado atributo é a
+  (A) deve o Tribunal de Contas revogar tais atos administrativos,       (A) presunção de veracidade, em razão do qual se presumem
+      caso verifique a existência de qualquer vício na sua                   verdadeiros os fatos alegados pela Administração.
+      formalização.                                                      (B) autoexecutoriedade, que é condizente com a noção de que há
+  (B) cabe ao Tribunal de Contas tanto a anulação quanto a                   conformidade do ato editado com os parâmetros
+      revogação de tais atos administrativos, sempre com efeitos             estabelecidos em lei.
+      retroativos.                                                       (C) imperatividade, segundo o qual a Administração pode levar a
+  (C) cumpre ao Tribunal de Contas anular tais atos administrativos          efeito as suas determinações sem a intervenção do Poder
+      nas situações que não mais atenderem ao interesse público.             Judiciário.
+  (D) não compete ao Tribunal de Contas revogar tais atos                (D) vinculação, considerando os parâmetros estabelecidos em lei
+      administrativos, pois não é o órgão competente para o                  para a definição do mérito administrativo.
+      exercício da discricionariedade.                                   (E) supremacia do interesse público, que, consoante explícito na
+  (E) não incumbe ao Tribunal de Contas a anulação dos atos                  Constituição, determina que a vontade da Administração deve
+      administrativos eivados de vícios insanáveis, notadamente em           prevalecer sobre a do administrado.
+      relação ao motivo e à finalidade.
+
+  38                                                                     Administração Pública
+  Diante da necessidade de aprofundar os seus conhecimentos
+  acerca da responsabilidade civil do Estado, Briana passou a estudar    41
+  a orientação dos Tribunais Superiores acerca do tema,
+  notadamente em relação ao disposto no Art. 37, §6º, da                 Além do Estado Neoweberiano, outros paradigmas pós-
+  Constituição Federal de 1988, vindo a concluir corretamente que        burocráticos também procuram preservar elementos centrais da
+  o aludido dispositivo                                                  New Public Management (NPM).
+  (A) abarca a responsabilização do Estado por danos ambientais,         Um paradigma pós-burocrático que busca incorporar lições
+      devendo ser aplicada, nesse caso, a teoria do risco                aprendidas da NPM, com foco em aspectos como valor e
+      administrativo.                                                    coordenação é a
+  (B) não é aplicável em nenhuma hipótese de omissão do Estado,          (A) Gestão de Qualidade Total (TQM).
+      situação em que não é cabível a teoria do risco administrativo,    (B) Administração Pública Tradicional (APT).
+      ainda que caracterizada violação a específico dever de agir.       (C) Nova Governança Pública (NPG).
+  (C) alberga ataques terroristas a bordo de aeronaves com               (D) Economia Comportamental na Administração Pública.
+      matrícula brasileira operadas por empresa brasileira, em           (E) Gestão Privada Integrada (GPI).
+      relação a qual deve ser aplicada a teoria do risco
+      administrativo.                                                    42
+  (D) não alcança a responsabilização em decorrência de atividades       O ciclo de políticas públicas é um modelo de visualização e
+      nucleares, que se submete à regramento específico, hipótese        interpretação que organiza o desenvolvimento de uma política
+      em que é aplicável a teoria do risco integral.                     pública em etapas sequenciais e interdependentes. Um problema
+  (E) consagra a reponsabilidade das concessionárias de serviços         público é a diferença entre o que é e aquilo que se gostaria que
+      públicos apenas em relação aos terceiros usuários dos              fosse a realidade pública.
+      respectivos serviços, com base na teoria do risco integral, a      Nesse contexto, o problema público se materializa, por exemplo,
+      qual não alcança os danos provocados a terceiros não               na
+      usuários.                                                          (A) diferença entre a realidade ideal e os recursos disponíveis.
+  39                                                                     (B) disparidade entre o status quo e uma situação pública
+                                                                             desejada.
+  Ao consultar a Lei Complementar Estadual nº 53/2001 (Dispõe
+                                                                         (C) ausência de políticas públicas para atender demandas sociais.
+  sobre o Regime Jurídico dos Servidores Públicos Civis do Estado de
+                                                                         (D) falta de consenso entre os gestores públicos sobre soluções
+  Roraima), Constância observou que o retorno à atividade de
+                                                                             adequadas.
+  servidor em disponibilidade far-se-á mediante determinado
+  provimento derivado em cargo de atribuições e vencimentos              (E) discrepância entre a legislação vigente e as necessidades
+  compatíveis com o anteriormente ocupado.                                   sociais.
+  O mencionado provimento é
+  (A) a readaptação.
+  (B) o aproveitamento.
+  (C) a reversão.
+  (D) a recondução.
+  (E) a reintegração.
+
+
+
+
+       TECNOLOGIA COM ESPECIALIDADE EM DESENVOLVIMENTO DE SISTEMAS – MANHÃ                                       TIPO BRANCA – PÁGINA 8
+
+
+
+                                                                                                          www.pciconcursos.com.br
+pcimarkpci MjgwNDowN2YwOmI0NDE6YTJhYzplNWMxOmM4Y2Y6ZjNiZjo4NGNk:TW9uLCAyMyBOb3YgMjAyNiAyMDoyMTo1NSAtMDMwMA==
+
+
+
+  TCERR – TRIBUNAL DE CONTAS DO ESTADO DE RORAIMA                                                                   FGV CONHECIMENTO
+
+
+  43                                                                   46
+  A parceria entre governo e sociedade é baseada em cooperação         O Decreto nº 9.203/2017 define os princípios da governança
+  mútua na qual o governo desempenha o papel de regulador e            pública com vistas à condução de políticas públicas e à prestação
+  executor de ações, enquanto a sociedade contribui com                de serviços de interesse da sociedade.
+  conhecimento local, participação ativa e controle social.            Os princípios de governança pública
+  Assinale a afirmativa correta a respeito das relações entre o        (A) incluem ações voltadas à sustentabilidade, preservação
+  governo e as Organizações da Sociedade Civil (OSCs).                     ambiental e direitos humanos, alinhando-se às discussões
+  (A) Quanto maior o campo de atuação do Estado, menor será a              contemporâneas sobre governança.
+      possibilidade de desenvolvimento da Sociedade Civil.             (B) incorporam exclusivamente princípios relacionados à
+  (B) As OSCs atuam de forma totalmente independente, sem                  integridade, confiabilidade e prestação de contas, ignorando
+      receber financiamento do Estado para suas atividades.                questões regulatórias.
+  (C) As parcerias entre OSCs e governos são homogêneas, com           (C) destacam-se pela capacidade de resposta, integridade,
+      resultados semelhantes em todo o país.                               confiabilidade, melhoria regulatória, prestação de contas e
+  (D) As parcerias entre OSCs e governos limita-se ao                      responsabilidade.
+      aprimoramento econômico, sem impacto na democracia.              (D) enfatizam o desenvolvimento de políticas sociais e ambientais
+  (E) As OSCs mais bem estruturadas podem sugerir propostas de             como parte central da governança pública.
+      ação a governos locais e desempenham papel relevante no          (E) apresentam uma visão ampla de governança, abrangendo
+      monitoramento governamental.                                         tanto os princípios administrativos quanto as questões sociais
+                                                                           e ambientais.
+  44
+  O governo eletrônico (e-gov) utiliza tecnologia da informação e      47
+  comunicação (TICs) e mudanças organizacionais para aprimorar         A descentralização é um mecanismo que pode fortalecer a
+  estruturas governamentais, melhorar a qualidade e acessibilidade     democracia ao aproximar as decisões do nível local, promover
+  dos serviços, aumentar a eficiência e reduzir custos e tempos de     maior participação cidadã e adaptar políticas públicas às
+  atendimento.                                                         necessidades específicas de diferentes comunidades.
+  Uma medida que pode ser adotada para promover o uso dos              Assinale a afirmativa correta sobre o modo como as tendências
+  sistemas e-gov pelos cidadãos é                                      socioeconômicas influenciam a descentralização em contextos
+  (A) publicar selos de segurança e privacidade, além de divulgar      democráticos.
+      estatísticas positivas e históricos de serviços bem-sucedidos.   (A) A modernização, incluindo mudanças tecnológicas e
+  (B) incentivar os cidadãos a realizarem transações eletrônicas           integração de mercados, favorece a descentralização ao
+      exclusivamente por meio de plataformas privadas e não                reduzir a dependência das unidades constituintes em relação
+      governamentais.                                                      ao governo central.
+  (C) substituir os mecanismos tradicionais de segurança por           (B) As mudanças tecnológicas e o aumento da mobilidade,
+      sistemas baseados apenas na assinatura digital dos usuários.         associados à modernização, atuam como catalisadores da
+  (D) priorizar a implementação de sistemas e-gov sem considerar           centralização, dificultando a autonomia das unidades
+      percepções de risco dos cidadãos.                                    constituintes.
+  (E) restringir o acesso ao e-gov apenas para cidadãos que não        (C) A globalização, especialmente após a Segunda Guerra
+      utilizam serviços presenciais.                                       Mundial, fortaleceu a descentralização ao limitar a
+                                                                           interferência do governo central nas unidades constituintes
+  45                                                                       por meio de acordos internacionais.
+  A Gestão por Competências fomenta análises abrangentes que           (D) A integração de mercados e a globalização geraram pressões
+  engajam todos os níveis da organização, com o objetivo de                igualitárias entre unidades constituintes, promovendo maior
+  alcançar produtividade e efetividade de maneira sustentável.             descentralização nas democracias modernas.
+  Assinale a opção que apresenta um indicador associado à              (E) A descentralização se intensificou após a Segunda Guerra
+  competência “Autodesenvolvimento”.                                       Mundial devido ao enfraquecimento das unidades centrais
+                                                                           frente às demandas socioeconômicas globais.
+  (A) Organiza suas atividades e administra os recursos disponíveis
+      com eficácia.
+  (B) Concilia conflitos entre pessoas e grupos por meio do diálogo
+      e da transparência na avaliação de fatos.
+  (C) Distingue e prioriza o que é importante e urgente.
+  (D) Analisa e avalia fontes confiáveis e busca informações que
+      favoreçam a realização das suas atribuições.
+  (E) É eficaz na resolução de conflitos com os membros da equipe,
+      mantendo o vínculo de confiança entre todos.
+
+
+
+
+       TECNOLOGIA COM ESPECIALIDADE EM DESENVOLVIMENTO DE SISTEMAS – MANHÃ                                      TIPO BRANCA – PÁGINA 9
+
+
+
+                                                                                                         www.pciconcursos.com.br
+pcimarkpci MjgwNDowN2YwOmI0NDE6YTJhYzplNWMxOmM4Y2Y6ZjNiZjo4NGNk:TW9uLCAyMyBOb3YgMjAyNiAyMDoyMTo1NSAtMDMwMA==
+
+
+
+  TCERR – TRIBUNAL DE CONTAS DO ESTADO DE RORAIMA                                                                    FGV CONHECIMENTO
+
+
+  48                                                                    50
+  A administração pública, ao promover a participação cidadã por        As práticas corruptas resultam no desvio e no desperdício de
+  meio de mecanismos que estimulem a motivação, fortalece a             recursos públicos, enfraquecem o Estado, dificultam a
+  tomada de decisões mais democráticas, inclusivas e legitimadas        implementação de políticas públicas e comprometem a
+  pela sociedade.                                                       legitimidade das instituições públicas.
+  Assinale a afirmativa correta acerca da relação entre participação,   Nesse contexto, uma abordagem ideal para estratégias de
+  atores sociais e controle social.                                     enfrentamento à corrupção deve
+  (A) A participação cidadã depende exclusivamente de políticas         (A) basear-se majoritariamente no endurecimento das leis e no
+      públicas coercitivas que obriguem os indivíduos a tomar parte         fortalecimento dos órgãos de repressão, para aumentar os
+      nas decisões públicas.                                                custos da conduta corrupta.
+  (B) A motivação para a participação cidadã é irrelevante no           (B) priorizar as análises comportamentais, desconsiderando as
+      contexto do controle social, pois os cidadãos tendem a se             reformas legais e institucionais no combate à corrupção.
+      envolver espontaneamente em processos decisórios.                 (C) utilizar os nudges como substitutos das reformas legais e
+  (C) A criação de mecanismos que motivem os cidadãos é                     institucionais, já que modificam a arquitetura das escolhas
+      fundamental para aumentar o engajamento e assegurar a                 individuais.
+      legitimidade dos processos participativos no setor público.       (D) combinar reformas legais e institucionais com estratégias
+  (D) O controle social é garantido apenas pela participação de             baseadas em análises comportamentais que considerem
+      atores sociais que possuem acesso direto às estruturas de             heurísticas e vieses.
+      poder.                                                            (E) implementar políticas públicas que negligenciem aspectos
+  (E) A gestão do setor público deve focar exclusivamente em                psicológicos e confiem primordialmente na dissuasão punitiva.
+      resultados e não em estimular o envolvimento dos cidadãos
+      nos processos participativos.
+                                                                        MÓDULO III - CONHECIMENTOS
+  49
+  A gestão local atua como mediadora entre o exercício da cidadania     ESPECÍFICOS AVANÇADOS
+  e a busca por equidade social, criando condições para que a
+  população participe ativamente da vida pública e garantindo que       51
+  políticas públicas sejam orientadas para a justiça social e o bem
+                                                                        A modalidade de auditoria realizada para avaliar se atividades,
+  comum.
+                                                                        transações financeiras e informações cumprem, em todos os
+  Um fator essencial para a efetividade das instituições                aspectos relevantes, as normas que regem a entidade auditada é
+  participativas nos municípios é                                       denominada
+  (A) a dependência exclusiva do desenho institucional, uma vez         (A) auditoria operacional.
+      que outros fatores possuem influência marginal nos
+                                                                        (B) auditoria de inspeção.
+      resultados.
+                                                                        (C) auditoria de conformidade.
+  (B) a presença de vontade política por parte das lideranças locais,
+                                                                        (D) auditoria de levantamento.
+      que é suficiente, por si só, para garantir o sucesso das
+      instituições participativas.                                      (E) auditoria Interna.
+  (C) o fortalecimento da cultura política local, que elimina a         52
+      necessidade de recursos administrativos e financeiros para as
+      instituições participativas.                                      Sobre as auditorias de conformidade, analise as afirmativas a
+                                                                        seguir.
+  (D) a inexistência de correlação entre a capacidade administrativa
+      e o desempenho das instituições participativas em nível           I. Tem por objetivo permitir que as EFS avaliem se as atividades
+      municipal.                                                             das entidades do setor público estão de acordo com as normas
+  (E) a interação entre vontade política, desenho institucional,             que as regem.
+      cultura política ou associativismo local e capacidade             II. Pode ser relacionada com a legalidade, mas não com
+      administrativa e financeira.                                           legitimidade.
+                                                                        III. As auditorias de conformidade podem ser trabalhos de
+                                                                             certificação ou de relatório direto, ou ambos ao mesmo
+                                                                             tempo.
+                                                                        Está correto o que se afirma em
+                                                                        (A) I e III, apenas.
+                                                                        (B) I, II e III.
+                                                                        (C) II e III, apenas.
+                                                                        (D) I e II, apenas.
+                                                                        (E) III, apenas.
+
+
+
+
+       TECNOLOGIA COM ESPECIALIDADE EM DESENVOLVIMENTO DE SISTEMAS – MANHÃ                                     TIPO BRANCA – PÁGINA 10
+
+
+
+                                                                                                         www.pciconcursos.com.br
+pcimarkpci MjgwNDowN2YwOmI0NDE6YTJhYzplNWMxOmM4Y2Y6ZjNiZjo4NGNk:TW9uLCAyMyBOb3YgMjAyNiAyMDoyMTo1NSAtMDMwMA==
+
+
+
+  TCERR – TRIBUNAL DE CONTAS DO ESTADO DE RORAIMA                                                                    FGV CONHECIMENTO
+
+
+  53
+                                                                       57
+  Nas auditorias de conformidade, o nível de asseguração em que,
+                                                                       Acerca dos modelos de desenvolvimento de software, avalie as
+  na opinião do auditor, o objeto está ou não em conformidade, em
+                                                                       afirmativas a seguir.
+  todos os aspectos relevantes, com os critérios estabelecidos, é
+                                                                       I. O modelo em cascata apresenta o processo de
+  denominado asseguração
+                                                                            desenvolvimento de software como uma série de etapas
+  (A) limitada.                                                             simultâneas.
+  (B) indiferente.                                                     II. No modelo incremental, as fases de especificação,
+  (C) com abstenção de opinião.                                             desenvolvimento e validação são intercaladas.
+  (D) absoluta.                                                        III. O modelo ágil considera que os requisitos e o projeto (design)
+  (E) razoável.                                                             são desenvolvidos juntos.
+                                                                       Está correto o que se afirma em
+  54                                                                   (A) II, apenas.
+  O auditor que aplica treinamentos, conhecimentos e experiências,     (B) I e II, apenas.
+  no contexto fornecido pelas normas de auditoria, de modo que         (C) I e III, apenas.
+  decisões informadas sobre os cursos de ação apropriados possam       (D) II e III, apenas.
+  ser tomadas, dadas as circunstâncias da auditoria, está              (E) I, II e III.
+  observando o princípio denominado
+                                                                       58
+  (A) ceticismo profissional.
+  (B) eficiência.                                                      No contexto da análise de requisitos para o desenvolvimento de
+  (C) julgamento profissional.                                         sistemas, o diagrama UML (Unified Modeling Language) é usado
+                                                                       na modelagem de sistemas de software.
+  (D) objetividade.
+  (E) controle de qualidade.                                           Quando se deseja mostrar as interações entre os atores e o
+                                                                       sistema e as interações entre seus componentes, deve-se utilizar
+  55                                                                   diagramas de
+  Sobre as auditorias operacionais, analise as afirmativas a seguir.   (A) objetos.
+  I. Pode adotar uma abordagem orientada a problemas, que              (B) classes.
+       avalia se os objetivos de impactos ou de produtos foram         (C) sequência.
+       atingidos como planejados ou se os programas e serviços estão   (D) atividades.
+       funcionando como pretendido.                                    (E) estados.
+  II. O objetivo de uma auditoria operacional determina a
+                                                                       59
+       abordagem e o desenho do trabalho e corresponder a
+       simplesmente descrever uma situação.                            Em relação à metodologia de gerência de projetos Scrum, analise
+  III. Muitos objetivos de auditoria operacional podem ser             as afirmativas a seguir.
+       enquadrados como uma questão geral de auditoria que pode        I. O time de desenvolvimento é responsável por garantir a
+       ser desdobrada em subquestões mais precisas.                         realização das tarefas do Sprint Backlog.
+  Está correto o que se afirma em                                      II. O Product Backlog é gerenciado pelo Product Owner, contendo
+                                                                            itens priorizados de acordo com o valor para o cliente.
+  (A) II, apenas.
+                                                                       III. A Definition of Done é um artefato utilizado pelo Scrum Master
+  (B) II e III, apenas.                                                     para controlar a qualidade do trabalho.
+  (C) I e III, apenas.                                                 Está correto o que se afirma em
+  (D) I e II, apenas.                                                  (A) I, apenas.
+  (E) I, II e III.                                                     (B) II, apenas.
+                                                                       (C) III, apenas.
+  56                                                                   (D) I e II, apenas.
+  Nos termos da NBASP 400, que estabelece os princípios de             (E) I e III, apenas.
+  auditoria de conformidade, o relatório de auditoria deve incluir
+                                                                       60
+  (A) a matriz de planejamento.
+  (B) a descrição dos agentes responsáveis.                            Apache Kafka e RabbitMQ são duas tecnologias importantes no
+  (C) a autorização do dirigente da EFS.                               contexto de desenvolvimento de aplicações modernas quando se
+  (D) a portaria de autorização da fiscalização.                       trata de pipeline de dados de streaming e mensageria.
+  (E) a descrição dos critérios identificados.                         A respeito dessas ferramentas, julgue as seguintes afirmativas:
+                                                                       I. O Kafka emprega um modelo de log particionado, o qual reúne
+                                                                            abordagens de fila de mensagens e assinatura de publicação.
+                                                                       II. O RabbitMQ utiliza um protocolo binário via TCP.
+                                                                       III. O Kafka não permite que variados consumidores recebam a
+                                                                            mesma mensagem, uma vez que são excluídas após consumo.
+                                                                       Está correto o que se afirma em
+                                                                       (A) I, apenas.
+                                                                       (B) II, apenas.
+                                                                       (C) I e II, apenas.
+                                                                       (D) II e III, apenas.
+                                                                       (E) I, II e III.
+
+
+       TECNOLOGIA COM ESPECIALIDADE EM DESENVOLVIMENTO DE SISTEMAS – MANHÃ                                      TIPO BRANCA – PÁGINA 11
+
+
+
+                                                                                                         www.pciconcursos.com.br
+pcimarkpci MjgwNDowN2YwOmI0NDE6YTJhYzplNWMxOmM4Y2Y6ZjNiZjo4NGNk:TW9uLCAyMyBOb3YgMjAyNiAyMDoyMTo1NSAtMDMwMA==
+
+
+
+  TCERR – TRIBUNAL DE CONTAS DO ESTADO DE RORAIMA                                                                     FGV CONHECIMENTO
+
+
+  61                                                                   66
+  Assinale a opção que representa uma tecnologia com as seguintes      No contexto de Sistemas de Controle Interno em Sistemas de
+  características: arquitetura formada por recursos, servidores e      Informação, é fundamental alinhar a implementação de controles
+  clientes, comunicação stateless, armazenamento em cache,             automatizados (logs de auditoria, permissões, autenticação entre
+  uniformidade de interface e código sob demanda.                      outros) às normas reconhecidas, como COSO (Committee of
+  (A) Kubernetes                                                       Sponsoring Organizations of the Treadway Commission) e COBIT
+  (B) SOAP                                                             (Control Objectives for Information and Related Technologies),
+  (C) Gatsby                                                           para garantir a eficácia e a conformidade das operações.
+  (D) REST                                                             Assinale a afirmativa correta acerca da aplicação desses controles
+  (E) WebP                                                             segundo as normas mencionadas.
+                                                                       (A) COSO enfatiza exclusivamente controles financeiros, não
+  62                                                                       abordando aspectos relacionados à tecnologia da informação,
+  No framework Laravel, há uma ferramenta que é uma                        o que torna desnecessária a integração com COBIT para
+  implementação mínima e simples de diversos recursos de                   sistemas de informação.
+  autenticação, tais como login, cadastro, redefinição de senha e      (B) Permissões baseadas em função (RBAC), conforme
+  verificação de e-mail. Além disso, a camada de visualização é, por       recomendado pelo COBIT, permitem que usuários tenham
+  padrão, composta de simples templates Blade estilizados com              acesso apenas aos recursos necessários para suas funções,
+  Tailwind CSS.                                                            reforçando a segurança e facilitando a conformidade com os
+  O recurso do Laravel descrito acima é o                                  princípios de segregação de tarefas do COSO.
+                                                                       (C) Logs de auditoria são considerados desnecessários segundo as
+  (A) Livewire.
+                                                                           diretrizes do COSO, uma vez que a confiabilidade dos dados é
+  (B) Jetstream.
+                                                                           garantida apenas por meio de validações automatizadas.
+  (C) Breeze.                                                          (D) A autenticação multifator é uma prática recomendada pelo
+  (D) Eloquent.                                                            COBIT para aumentar a segurança, porém, não possui relação
+  (E) Sanctum.                                                             com os componentes de controle interno definidos pelo COSO.
+                                                                       (E) Validações de dados automatizadas são recomendadas tanto
+  63
+                                                                           pelo COSO quanto pelo COBIT, mas são apenas relevantes para
+  Relacione as etapas de modelagem lógica e física de banco de             a prevenção de fraudes financeiras, não impactando a
+  dados às afirmativas a elas associadas                                   segurança geral dos sistemas de informação.
+  1. Modelagem Lógica.
+  2. Modelagem Física.                                                 67
+  ( ) É dependente do SGBD.                                            No contexto de auditoria e compliance, a pilha ELK Stack
+  ( ) Tem foco maior nas entidades e relacionamentos.                  (Elasticsearch, Logstash e Kibana) é amplamente usada para
+  ( ) Utiliza tipos de dados genéricos ou abstratos.                   analisar e monitorar atividades nos sistemas, especialmente no
+  ( ) Considera itens de desempenho tais como índices,                 que se refere à integridade e à segurança de dados.
+      particionamento, etc.                                            Sobre as funcionalidades dessa pilha, assinale a afirmativa correta.
+  A relação correta, na ordem apresentada, é                           (A) O Elasticsearch é o componente responsável pela coleta de
+  (A) 1 – 2 – 2 – 2.                                                       logs em tempo real, permitindo que os dados sejam enviados
+  (B) 2 – 2 – 1 – 1.                                                       diretamente para o Kibana para análise visual.
+  (C) 2 – 1 – 1 – 2.                                                   (B) O Logstash é responsável por realizar a visualização de dados
+  (D) 1 – 2 – 2 – 1.                                                       e criação de dashboards interativos a partir dos logs coletados.
+  (E) 2 – 1 – 1 – 1.                                                   (C) A pilha ELK Stack é limitada à análise de logs de bancos de
+                                                                           dados e não é adequada para sistemas de monitoramento de
+  64
+                                                                           redes ou aplicativos.
+  Assinale a opção que contém apenas comandos da linguagem de          (D) O Logstash coleta, processa e armazena dados, mas não
+  criação de dados (DDL – Data Definition Language).                       permite que transformações sejam aplicadas aos logs antes de
+  (A) INSERT, DROP, ALTER.                                                 serem enviados para o Elasticsearch.
+  (B) ALTER, CREATE e DROP.                                            (E) O Kibana oferece uma interface gráfica para análise e
+  (C) INSERT, UPDATE e DROP.                                               visualização dos dados processados pelo Logstash e
+  (D) CREATE, ALTER e DELETE.                                              armazenados no Elasticsearch.
+  (E) ALTER, UPDATE e DELETE.                                          68
+  65                                                                   O Zabbix é uma solução open source de monitoramento
+                                                                       distribuído. É um software que monitora vários parâmetros de
+  Alguns Sistemas de Gerenciamento de Bancos de Dados (SGBDs)
+                                                                       dispositivos de rede e a saúde e integridade de servidores,
+  mais antigos ou especializados não suportam múltiplos valores
+                                                                       sistemas e aplicações. A arquitetura Zabbix possui diversos
+  diretamente no INSERT e requerem abordagens alternativas como
+                                                                       componentes, cada um com uma função específica.
+  loops ou vários comandos separados.
+                                                                       O componente responsável por fazer a coleta de dados sobre
+  Dos SGBDs listados a seguir, o que suporta múltiplos valores no
+                                                                       disponibilidade e integridade de sistemas de TI em clientes em
+  INSERT desde suas versões iniciais é o
+                                                                       uma rede remota é o
+  (A) DB2.
+                                                                       (A) Zabbix Proxy.
+  (B) PostgreSQL.
+                                                                       (B) Zabbix Agent.
+  (C) SQL Server.
+                                                                       (C) Zabbix Agent 2.
+  (D) MySQL.
+                                                                       (D) Zabbix Java Gateway.
+  (E) Oracle.
+                                                                       (E) Zabbix Sender.
+
+       TECNOLOGIA COM ESPECIALIDADE EM DESENVOLVIMENTO DE SISTEMAS – MANHÃ                                      TIPO BRANCA – PÁGINA 12
+
+
+
+                                                                                                          www.pciconcursos.com.br
+pcimarkpci MjgwNDowN2YwOmI0NDE6YTJhYzplNWMxOmM4Y2Y6ZjNiZjo4NGNk:TW9uLCAyMyBOb3YgMjAyNiAyMDoyMTo1NSAtMDMwMA==
+
+
+
+  TCERR – TRIBUNAL DE CONTAS DO ESTADO DE RORAIMA                                                                     FGV CONHECIMENTO
+
+
+  69                                                                    71
+  Angular, React e Vue.js são poderosas ferramentas para o              No ecossistema JavaScript existe uma ferramenta que atua como
+  desenvolvimento de interfaces de usuários Single Page                 um compilador, permitindo utilizar funcionalidades recentes da
+  Applications e sistemas robustos. Elas apresentam, porém,             linguagem (ex: async/await, classes, arrow functions e JSX),
+  diferentes abordagens.                                                convertendo código ECMAScript 2015+ em uma versão compatível
+  Diante desse cenário, avalie as afirmativas a seguir e assinale (V)   com navegadores mais antigos.
+  para a verdadeira e (F) para a falsa.                                 Tal ferramenta é denominada
+  ( ) Nuxt é um dos principais frameworks baseados em Angular.          (A) Express.js.
+  ( ) Uma característica do React é o emprego de JSX - extensão de      (B) npm.
+      sintaxe que permite escrever marcações semelhantes à HTML         (C) Gulp.
+      em um arquivo JavaScript.                                         (D) webpack.
+  ( ) Mantido pelo Google, o Vue.js é baseado em TypeScript e no        (E) Babel.
+      padrão MVC.
+  As afirmativas são, respectivamente,                                  72
+  (A) F – F – F.                                                        Analistas do TCE-RR utilizavam uma plataforma web interna para
+  (B) F – V – V.                                                        registrar auditorias. Durante a análise de segurança, foi detectado
+  (C) F – V – F.                                                        que áreas de entrada de texto na plataforma, usadas para registrar
+  (D) V – F – V.                                                        observações em relatórios, continham código malicioso
+                                                                        armazenado no servidor.
+  (E) V – V – F.
+                                                                        Esse código era executado automaticamente no navegador de
+  70                                                                    qualquer funcionário que visualizasse os relatórios,
+  Um bom desenvolvedor de sistemas deve ter conhecimento sobre          redirecionando-os para sites fraudulentos.
+  refatoração, padrões de arquitetura e de projeto, princípios SOLID    Nesse contexto, o ataque foi identificado como
+  e outros tópicos importantes sobre programação.                       (A) injeção de código em XML (XML Injection).
+  Em relação a padrões de projeto, considere o seguinte trecho de       (B) injeção de código por buffer overflow.
+  código:                                                               (C) Cross-Site Scripting (XSS) persistente.
+  public interface Heroi {                                              (D) Cross-Site Scripting (XSS) refletido.
+      void falar();                                                     (E) Cross-Site Scripting (XSS) baseado em DOM.
+  }
+                                                                        73
+  public class HomemDeFerro implements Heroi {
+      public void falar() {                                             A Lei Geral de Proteção de Dados (LGPD) estabelece uma série de
+          System.out.println("Eu sou o Homem de Ferro, da               princípios a ser observados durante o desenvolvimento de
+  Marvel!");                                                            sistemas que tratam dados pessoais. Esses princípios têm como
+      }                                                                 objetivo garantir a proteção e a privacidade dos dados, assim
+  }                                                                     como a transparência no seu tratamento.
+  public class SuperHomem implements Heroi {                            Nesse sentido, de acordo com os princípios da LGPD aplicados ao
+      public void falar() {                                             desenvolvimento de sistemas, é correto afirmar que
+          System.out.println("Eu sou o Super Homem, da                  (A) atendendo ao princípio da adequação, o sistema pode tratar
+  DC!");                                                                    dados pessoais de forma ampla, de acordo com contexto do
+      }                                                                     tratamento e com as finalidades informadas ao controlador.
+  }                                                                     (B) o princípio da responsabilização e prestação de contas exige
+  public class MarvelOuDC {                                                 que o agente demonstre que adotou medidas adequadas para
+      public static Heroi getHeroi(String nome) {                           cumprir a LGPD, incluindo evidências de que os procedimentos
+          if (nome.equalsIgnoreCase("HomemDeFerro")) {                      adotados foram eficazes.
+              return new HomemDeFerro();                                (C) o desenvolvimento do sistema deve garantir que os dados
+          } else if (nome.equalsIgnoreCase("SuperHomem"))                   pessoais sejam tratados de maneira transparente, permitindo
+  {
+                                                                            ao titular acesso restrito às informações sobre a duração do
+              return new SuperHomem();
+                                                                            tratamento, sobre seus dados pessoais e sobre os responsáveis
+          }                                                                 por sua utilização.
+      }
+                                                                        (D) durante o desenvolvimento de sistemas, o tratamento de
+  }
+                                                                            dados sensíveis sem o consentimento do titular pode ser
+  Marque a opção que corresponde ao padrão de projeto                       realizado para testes de funcionalidades futuras não definidas,
+  implementado no código acima.                                             desde que sejam aplicadas medidas técnicas de segurança.
+  (A) Singleton                                                         (E) no desenvolvimento de sistemas, o princípio da necessidade é
+  (B) Factory                                                               respeitado quando todos os dados pessoais disponíveis são
+  (C) Observer                                                              coletados preventivamente, para garantir que o sistema tenha
+  (D) Flyweight                                                             funcionalidades amplas no futuro.
+  (E) Builder
+
+
+
+
+       TECNOLOGIA COM ESPECIALIDADE EM DESENVOLVIMENTO DE SISTEMAS – MANHÃ                                       TIPO BRANCA – PÁGINA 13
+
+
+
+                                                                                                          www.pciconcursos.com.br
+pcimarkpci MjgwNDowN2YwOmI0NDE6YTJhYzplNWMxOmM4Y2Y6ZjNiZjo4NGNk:TW9uLCAyMyBOb3YgMjAyNiAyMDoyMTo1NSAtMDMwMA==
+
+
+
+  TCERR – TRIBUNAL DE CONTAS DO ESTADO DE RORAIMA                                                                   FGV CONHECIMENTO
+
+
+  74                                                                   76
+  Durante uma auditoria no setor de TI de TCE-RR, foi constatado       O Burp Suite é uma ferramenta amplamente utilizada para testes
+  que os analistas estavam utilizando criptografia por chave pública   de segurança em aplicações web, oferecendo funcionalidades
+  para o envio de informações confidenciais. Para garantir que os      como interceptação de tráfego, análise de vulnerabilidades e
+  dados sejam protegidos contra acessos não autorizados, cada          automação de ataques.
+  servidor precisa configurar corretamente as chaves de criptografia   Em relação às ferramentas presentes na ferramenta Burp Suite,
+  antes de iniciar a troca de mensagens.                               analise as afirmativas a seguir.
+  Com base no funcionamento da criptografia assimétrica, sobre o       I. O proxy do Burp Suite pode interceptar o tráfego HTTP e HTTPS
+  processo de envio de uma mensagem criptografada é correto                 entre o cliente e o servidor, permitindo analisar e manipular
+  afirmar que                                                               requisições em tempo real; ele é essencial para identificar
+  (A) o remetente deve gerar um par de chaves, enviar sua chave             vulnerabilidades em parâmetros, cabeçalhos e cookies.
+      privada ao destinatário e encriptar os dados usando sua          II. O Repeater é uma ferramenta do Burp Suite para realizar
+      própria chave pública.                                                ataques automatizados, como brute force e fuzzing,
+  (B) o remetente deve encriptar a mensagem utilizando a chave              permitindo testar vulnerabilidades em parâmetros de entrada.
+      pública do destinatário e manter sua chave privada protegida     III. O Intruder é usado para enviar requisições manualmente,
+      para garantir a segurança na decriptação.                             permitindo ajustar parâmetros e repetir testes de
+  (C) o destinatário deve compartilhar sua chave privada com o              vulnerabilidades com base em respostas anteriores; sua
+      remetente para que este possa utilizá-la no processo de               interface exibe claramente a requisição enviada e a resposta
+      encriptação e garantir a confidencialidade da mensagem.               recebida, facilitando a análise e a validação de falhas.
+  (D) o remetente e o destinatário devem compartilhar uma chave        Está correto o que se afirma em
+      pública comum e utilizá-la tanto para encriptar quanto para      (A) I, apenas.
+      descriptografar as mensagens.                                    (B) I e II, apenas.
+  (E) o remetente deve encriptar a mensagem utilizando a chave         (C) II, apenas.
+      privada do destinatário e manter sua chave pública protegida
+                                                                       (D) II e III, apenas.
+      para garantir a segurança na decriptação.
+                                                                       (E) III, apenas.
+  75
+                                                                       77
+  A página web da sociedade empresária Exemplo1234, disponível
+                                                                       No planejamento e ao controle de projetos, uma prática avançada
+  na internet, permite que internautas acessem o edital de uma vaga
+                                                                       para garantir o alinhamento entre a execução do projeto e os
+  de     trabalho       por    meio    do     endereço    eletrônico
+                                                                       objetivos estratégicos da organização é
+  http://empresa1234.com/vaga.php?file=vaga.pdf.
+                                                                       (A) a criação de um cronograma baseado em prazos fixos e
+  Durante a verificação de vulnerabilidades contratada por essa
+                                                                           recursos alocados garante maior flexibilidade para ajustes
+  empresa, foi observado que o servidor da página web da
+                                                                           durante a execução do projeto, reduzindo a necessidade de
+  Empresa1234 processava o valor fornecido no parâmetro file sem
+                                                                           monitoramento constante.
+  realizar validação ou sanitização adequada.
+                                                                       (B) a análise de valor agregado (Earned Value Management - EVM)
+  Como resultado, foi possível incluir e executar no servidor o
+                                                                           combina informações sobre custo, cronograma e desempenho
+  conteúdo de um arquivo malicioso hospedado no endereço
+                                                                           para medir o progresso do projeto, mas não permite identificar
+  http://testevulnerabilidade.com/badpage.php
+                                                                           desvios em relação ao escopo planejado.
+  O teste foi realizado utilizando o seguinte endereço:                (C) a utilização de ferramentas como o método do caminho crítico
+  http://empresa1234.com/vaga.php?file=http://testevulnerabilida           (CPM) ajuda a identificar as atividades que possuem maior
+  de.com/badpage.php                                                       folga no cronograma, permitindo priorizar essas atividades
+  Ao acessar essa URL, o conteúdo do arquivo badpage.php foi               para evitar atrasos no projeto.
+  carregado e executado diretamente pelo servidor da                   (D) a definição de marcos (milestones) claros no planejamento do
+  Empresa1234, comprometendo sua segurança.                                projeto é uma técnica essencial para monitorar o progresso,
+  O tipo de vulnerabilidade presente no servidor de página da              mas deve ser aplicada apenas em projetos de longa duração
+  Empresa1234 é o                                                          com alto nível de complexidade.
+  (A) LFI – Local File Inclusion.                                      (E) a integração entre um Plano de Gerenciamento do Projeto e
+  (B) XSS – Cross-Site Scripting.                                          ferramentas de Business Intelligence (BI) permite monitorar
+  (C) SQL Injection.                                                       indicadores em tempo real, promovendo ajustes ágeis para
+                                                                           manter o projeto alinhado aos objetivos estratégicos.
+  (D) RFI – Remote File Inclusion.
+  (E) FPD – Full Path Disclosure.
+
+
+
+
+       TECNOLOGIA COM ESPECIALIDADE EM DESENVOLVIMENTO DE SISTEMAS – MANHÃ                                     TIPO BRANCA – PÁGINA 14
+
+
+
+                                                                                                         www.pciconcursos.com.br
+pcimarkpci MjgwNDowN2YwOmI0NDE6YTJhYzplNWMxOmM4Y2Y6ZjNiZjo4NGNk:TW9uLCAyMyBOb3YgMjAyNiAyMDoyMTo1NSAtMDMwMA==
+
+
+
+  TCERR – TRIBUNAL DE CONTAS DO ESTADO DE RORAIMA                                                                   FGV CONHECIMENTO
+
+
+  78                                                                  79
+  As metodologias ágeis promovem flexibilidade, colaboração e         No contexto da gestão de serviços de TI, analise as afirmativas a
+  entrega incremental, adaptando-se rapidamente às mudanças em        seguir.
+  diversos tipos de trabalho. Elas utilizam práticas para organizar   I. Em ambientes que seguem frameworks como ITIL, práticas de
+  tarefas, visualizar o fluxo de trabalho e garantir qualidade             compliance devem ser tratadas separadamente dos processos
+  contínua.                                                                de gerenciamento de serviços, para evitar atrasos nas
+  Nesse sentido, correlacione as metodologias ágeis apresentadas a         auditorias internas e externas.
+  seguir com suas respectivas descrições.                             II. Auditorias de TI devem ser realizadas exclusivamente para
+  1. Scrum                                                                 verificar a conformidade com normas e regulamentações, sem
+  2. Kanban                                                                impacto direto na melhoria dos processos de gerenciamento
+  3. XP(Extreme Programming)                                               de incidentes e mudanças.
+  ( ) Método focado na gestão do fluxo contínuo de trabalho,          III. A realização de auditorias sistemáticas pode reduzir falhas de
+      utilizando um quadro visual para representar as etapas do            conformidade ao identificar e monitorar indicadores críticos
+      trabalho, promovendo a visualização das tarefas em diferentes        em tempo real, permitindo ações corretivas alinhadas a
+      estágios e a limitação do trabalho em andamento.                     padrões regulatórios.
+  ( ) Metodologia que enfatiza a excelência técnica através da        Está correto o que se afirma em
+      adoção de práticas específicas que visam a alta qualidade do    (A) I, apenas.
+      processo de trabalho e do produto final, como revisões          (B) II, apenas.
+      frequentes, feedback constante e foco na melhoria contínua      (C) III, apenas.
+      do processo.                                                    (D) II e III, apenas.
+  ( ) Framework que define papéis e eventos específicos para a        (E) I e III, apenas.
+      gestão do trabalho em equipe, estruturado em iterações
+      curtas (sprints) com objetivos definidos, buscando entregas     80
+      incrementais de valor e a adaptação contínua ao contexto,       Os princípios de governança de TI envolvem a definição de
+      com foco na gestão do projeto como um todo.                     processos e estruturas para garantir que a tecnologia da
+  Assinale a opção que indica a relação correta, na ordem             informação seja usada de forma eficiente, alinhada aos objetivos
+  apresentada.                                                        de negócios e à gestão adequada de riscos.
+  (A) 1 – 2 – 3.                                                      Com relação ao assunto analise as afirmativas a seguir:
+  (B) 1 – 3 – 2.                                                      I. O COBIT é um framework de governança de TI que foca no
+  (C) 2 – 3 – 1.                                                           alinhamento de TI com os objetivos de negócios, garantindo a
+  (D) 2 – 1 – 3.                                                           entrega de valor e a mitigação de riscos.
+  (E) 3 – 1 – 2.                                                      II. O ITIL é uma metodologia que descreve práticas de
+                                                                           gerenciamento de serviços de TI, com ênfase na entrega
+                                                                           eficiente e eficaz de serviços ao cliente, sem considerar a
+                                                                           gestão de riscos.
+                                                                      III. O COBIT e o ITIL são frameworks complementares, ambos
+                                                                           focados na governança de TI, sendo o COBIT mais voltado para
+                                                                           o controle e o ITIL, para a gestão de serviços.
+                                                                      Está correto o que se afirma em
+                                                                      (A) I e II, apenas.
+                                                                      (B) I e III, apenas.
+                                                                      (C) II e III, apenas.
+                                                                      (D) II, apenas.
+                                                                      (E) I, II e III.
+
+
+
+
+       TECNOLOGIA COM ESPECIALIDADE EM DESENVOLVIMENTO DE SISTEMAS – MANHÃ                                     TIPO BRANCA – PÁGINA 15
+
+
+
+                                                                                                        www.pciconcursos.com.br
+pcimarkpci MjgwNDowN2YwOmI0NDE6YTJhYzplNWMxOmM4Y2Y6ZjNiZjo4NGNk:TW9uLCAyMyBOb3YgMjAyNiAyMDoyMTo1NSAtMDMwMA==
+
+
+
+
+                                                  Realização
+
+
+
+
+                                                                                   www.pciconcursos.com.br
+

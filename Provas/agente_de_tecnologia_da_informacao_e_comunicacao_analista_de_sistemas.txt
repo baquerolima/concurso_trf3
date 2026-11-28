@@ -1,0 +1,875 @@
+pcimarkpci MjgwNDowN2YwOmI0NDE6YTJhYzplNWMxOmM4Y2Y6ZjNiZjo4NGNk:TW9uLCAyMyBOb3YgMjAyNiAyMDoyMDo0NCAtMDMwMA==
+
+
+
+
+   Empresa de Pesquisa Agropecuária e
+   Extensão Rural de Santa Catarina (EPAGRI)
+                                                              CADERNO
+   Concurso Público • Edital 001/2022
+       http://2022epagri.fepese.org.br                        D E P R O VA
+      S201
+                           AGENTE DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO –
+
+                           Analista de Sistemas                                        cód. vaga: (16)
+
+
+
+
+   Instruções
+            Confira o número que você obteve no ato da
+            inscrição com o que está indicado no cartão-
+                                                                                CONCURSO
+            resposta.                                                           PÚBLICO
+   * A duração da prova inclui o tempo para o preenchimento
+   da folha de resposta e do cartão-resposta.
+   Para fazer a prova você usará esse caderno de prova,
+   um cartão-resposta que contém o seu nome, número
+   de inscrição e espaço para assinatura e uma folha de
+   resposta identificada com um código alfanumérico.
+   Verifique, no caderno de prova, se:
+    faltam folhas e a sequência de questões está correta.
+    há imperfeições gráficas que possam causar dúvidas.
+
+   Comunique imediatamente ao
+   fiscal qualquer irregularidade!
+
+   Atenção!
+    Não é permitido qualquer tipo de consulta durante
+     a realização da prova.
+    Para cada questão são apresentadas 5 alternativas
+     diferentes de respostas (a, b, c, d, e). Apenas uma
+     delas constitui a resposta correta em relação ao
+     enunciado da questão.
+    A interpretação das questões é parte integrante da
+     prova, não sendo permitidas perguntas aos fiscais.
+    Não destaque folhas da prova.
+   Ao terminar a prova, entregue ao fiscal o caderno
+   de prova completo e o cartão-resposta devidamente
+   preenchido e assinado.
+
+
+
+                                         50 Objetivas
+             29 de janeiro
+                                         01 Redação
+
+             15 às 19h                   4h de duração*
+
+
+
+
+                                                                                 www.pciconcursos.com.br
+pcimarkpci MjgwNDowN2YwOmI0NDE6YTJhYzplNWMxOmM4Y2Y6ZjNiZjo4NGNk:TW9uLCAyMyBOb3YgMjAyNiAyMDoyMDo0NCAtMDMwMA==
+
+
+
+
+   .
+
+
+
+
+                                                                                www.pciconcursos.com.br
+pcimarkpci MjgwNDowN2YwOmI0NDE6YTJhYzplNWMxOmM4Y2Y6ZjNiZjo4NGNk:TW9uLCAyMyBOb3YgMjAyNiAyMDoyMDo0NCAtMDMwMA==
+
+
+   Empresa de Pesquisa Agropecuária e Extensão Rural de Santa Catarina (EPAGRI)                  Concurso Público • Edital 001/2022
+   S201 Agente de Tecnologia da Informação e Comunicação – Analista de Sistemas                                       cód. vaga: (16)
+
+
+
+   Língua Portuguesa                                  10 questões      1. Considerando o texto 1, é correto o que se afirma
+                                                                       em:
+    Texto 1                                                            a. SQUARE No trimestre móvel terminado em outubro
+                                                                                       de 2022, Santa Catarina apresentou uma das
+   Taxa de desemprego fica em 8,3% no trimestre até                                    menores taxas de desemprego, ficando atrás
+   outubro, afirma IBGE                                                                apenas de Rondônia e Mato Grosso.
+   A taxa de desocupação no Brasil ficou em 8,3% no tri-               b. SQUARE Nas 27 unidades da Federação, estatistica-
+   mestre móvel terminado em outubro, de acordo com                                    mente a taxa de desemprego diminuiu forte-
+   os dados mensais da Pesquisa Nacional por Amostra                                   mente na passagem do segundo para o terceiro
+   de Domicílios Contínua (Pnad Contínua) divulgados                                   trimestre de 2022.
+   na manhã desta quarta-feira (30) pelo Instituto Bra-                c. SQUARE No período de outubro de 2021 a outubro de
+   sileiro de Geografia e Estatística (IBGE). O resultado                              2022, houve aumento significativo de empre-
+   ficou abaixo da mediana de 8,5% das expectativas na                                 gados, mas a renda média real do trabalhador
+   pesquisa do Projeções Broadcast, cujo intervalo ia de                               ficou menor.
+   8,4% a 8,7%.                                                        d. Check-square De acordo com dados divulgados pelo IBGE,
+                                                                                       a taxa de desemprego no Brasil apresentou
+   Em igual período de 2021, a taxa de desemprego                                      decréscimo de 3,8% no período de outubro de
+   medida pela Pnad Contínua estava em 12,1%. No                                       2021 a outubro de 2022.
+   terceiro trimestre, encerrado em setembro, a taxa de                e. SQUARE A massa de renda real habitual paga aos ocupa-
+   desocupação estava em 8,7%.                                                         dos no período de agosto a outubro de 2021 foi
+   A renda média real do trabalhador foi de R$ 2.754 no                                de 230,5 bilhões de reais, o que corresponde a
+   trimestre móvel encerrado em outubro. O resultado                                   11,5% menos do que foi pago em igual período
+   representa alta de 4,7% em relação a igual trimestre                                de 2022.
+   móvel de 2021. A massa de renda real habitual paga
+   aos ocupados somou R$ 269,5 bilhões no período de                   2. Assinale a frase retirada do texto 1 na qual a coesão
+   agosto a outubro, alta de 11,5% ante igual período do               é feita por meio de um pronome relativo.
+   ano passado.
+                                                                       a. SQUARE “O resultado significa que a oscilação ficou
+   A taxa de desemprego ficou estatisticamente estável                                 dentro da margem de erro da pesquisa.”
+   em 21 das 27 unidades da Federação na passagem do                   b. Check-square “O resultado ficou abaixo da mediana de 8,5%
+   segundo trimestre de 2022 para o terceiro trimestre,                                das expectativas na pesquisa do Projeções
+   segundo os dados da Pesquisa Nacional por Amostra                                   Broadcast, cujo intervalo ia de 8,4% a 8,7%.”
+   de Domicílios Contínua (Pnad Contínua) divulgados                   c. SQUARE “A massa de renda real habitual paga aos ocu-
+   pelo Instituto Brasileiro de Geografia e Estatística                                pados somou R$ 269,5 bilhões no período de
+   (IBGE). O resultado significa que a oscilação ficou den-                            agosto a outubro, alta de 11,5% ante igual
+   tro da margem de erro da pesquisa.                                                  período do ano passado.”
+   As menores taxas ocorreram em Rondônia (3,9%),                      d. SQUARE “Na média nacional, a taxa de desemprego des-
+   Mato Grosso (3,8%) e Santa Catarina (3,8%). Na média                                ceu de 9,3% no segundo trimestre para 8,7% no
+   nacional, a taxa de desemprego desceu de 9,3% no                                    terceiro trimestre deste ano.”
+   segundo trimestre para 8,7% no terceiro trimestre                   e. SQUARE “Em São Paulo, o resultado diminuiu de 9,2%
+   deste ano. Em São Paulo, o resultado diminuiu de 9,2%                               para 8,6%, movimento considerado estável
+   para 8,6%, movimento considerado estável dentro da                                  dentro da margem de erro.”
+   margem de erro.
+   Disponível em: https://epocanegocios.globo.com/economia/
+   noticia/2022/11/taxa-de-desemprego-fica-estavel-em-21-das-27-u-
+   nidades-da-federacao-no-3-tri.ghtml. Acesso em: 05 de dez. 2022.
+   Publicado em 30 de nov. 2022. Fragmento adaptado.
+
+
+
+
+                                                                                                                          Página 3
+
+                                                                                                       www.pciconcursos.com.br
+pcimarkpci MjgwNDowN2YwOmI0NDE6YTJhYzplNWMxOmM4Y2Y6ZjNiZjo4NGNk:TW9uLCAyMyBOb3YgMjAyNiAyMDoyMDo0NCAtMDMwMA==
+
+
+   Empresa de Pesquisa Agropecuária e Extensão Rural de Santa Catarina (EPAGRI)                     Concurso Público • Edital 001/2022
+   S201 Agente de Tecnologia da Informação e Comunicação – Analista de Sistemas                                           cód. vaga: (16)
+
+
+
+   3. O texto 1 caracteriza-se como tipologia:                         6. Assinale a alternativa em que o “se” é pronome
+                                                                       apassivador.
+   a. Check-square expositiva (exposição): apresenta um conceito,
+                   uma ideia, ou informa sobre algo.                   a. SQUARE Para realizar uma copa do mundo de futebol,
+   b. SQUARE injuntiva (injunção): ensina ou instrui sobre                             confia-se no que o país sede prometeu e vai
+                   algo com o objetivo de levar a uma ação.                            fazer.
+   c. SQUARE descritiva (descrição): descreve uma pessoa,              b. SQUARE Depois de brigar com o cachorro da vizinha,
+                   um objeto, um local, um acontecimento.                              o filhote do gato ficou se lambendo durante
+   d. SQUARE dissertativa (dissertação): defende uma ideia e                           alguns minutos, deitado na calçada.
+                   expõe uma opinião através de argumentos.            c. SQUARE Ontem combinamos que, se não chover nova-
+   e. SQUARE narrativa (narração): conta uma história,                                 mente, faremos uma confraternização no pró-
+                   incluindo tempo, espaço e personagens                               ximo domingo.
+                   envolvidos.                                         d. SQUARE Desconfiado de que tinha sido enganado, foi
+                                                                                       até o caixa da loja verificar se a nota fiscal fora
+                                                                                       preenchida corretamente.
+   4. Assinale a frase em que ocorre uma relação de
+                                                                       e. Check-square Assim que os passageiros desembarcaram no
+   causa e efeito.
+                                                                                       aeroporto de Madri, iniciaram-se as revistas em
+   a. SQUARE Tinham que construir estádios de futebol num                              todas as bagagens.
+                   país onde ninguém joga futebol.
+   b. SQUARE Pessoal, se alguém quiser mais alguma informa-
+                                                                       7. Assinale a alternativa correta quanto à regência
+                   ção, fique à vontade para perguntar.
+                                                                       nominal e verbal.
+   c. SQUARE Mas me conforta a ideia de que possam se
+                   reproduzir nos rios e de que alguém os pesque       a. Check-square No início da reunião, dirigiu a palavra à vice-
+                   para se alimentar.                                                  -presidente da fundação e relacionou os pro-
+   d. Check-square Visto que ainda chove forte em toda a região,                        dutos de que precisará para concluir o experi-
+                   o trecho da BR-376, onde houve deslizamento                          mento clínico.
+                   terra, continua interditado.                        b. SQUARE Os jogadores da Coreia chegaram no Catar
+   e. SQUARE Durante o tempo em que permaneceu na                                       confiantes de seu potencial, mas perderam do
+                   diocese de Mira, o bispo já fazia doações aos                        Brasil por 4 × 1 e saíram do estádio às pressas,
+                   pobres.                                                              sem dar entrevistas a televisão de seu país.
+                                                                       c. SQUARE De acordo com o relatório técnico do corpo de
+                                                                                        bombeiros, as necessidades que se referem são
+   5. Assinale a frase com predicado verbo-nominal e
+                                                                                        urgentes e, por isso, serão providenciadas hoje
+   predicativo do objeto direto.
+                                                                                        a tarde.
+   a. SQUARE Diga aos vendedores que eles foram muito                  d. SQUARE A regata de remo que assisti, de quarta à sexta-
+                   competentes e que superaram a meta previa-                          -feira, revelou grandes valores os quais muito se
+                   mente estabelecida.                                                  pode esperar nas competições internacionais.
+   b. SQUARE Parece que o diretor do hospital está final-              e. SQUARE “Saber avaliar as oportunidades, implica em
+                   mente decidido a investir na ampliação do                            habilitar-se a ter sucesso na vida” – disse o
+                   ambulatório central.                                                 palestrante aqueles que lhe ouviam.
+   c. Check-square Apesar dos processos e condenações por cor-
+                   rupção e lavagem de dinheiro, elegeram-no
+                   deputado federal para um quarto mandato.
+   d. SQUARE O herói e sua façanha de salvar a criança afo-
+                   gada estavam nas páginas de todos os jornais e
+                   nas redes sociais.
+   e. SQUARE Fique certo, nobre colega deputado, que entre
+                   mim e o prefeito não existem nem existirão
+                   questões e desavenças pessoais.
+
+
+
+
+   Página 4
+
+                                                                                                          www.pciconcursos.com.br
+pcimarkpci MjgwNDowN2YwOmI0NDE6YTJhYzplNWMxOmM4Y2Y6ZjNiZjo4NGNk:TW9uLCAyMyBOb3YgMjAyNiAyMDoyMDo0NCAtMDMwMA==
+
+
+   Empresa de Pesquisa Agropecuária e Extensão Rural de Santa Catarina (EPAGRI)                          Concurso Público • Edital 001/2022
+   S201 Agente de Tecnologia da Informação e Comunicação – Analista de Sistemas                                              cód. vaga: (16)
+
+
+
+   8. Assinale a alternativa correta quanto à pontuação.               Raciocínio Lógico e Matemático                           5 questões
+   a. SQUARE O presidente da Câmara Arthur Lira (PP-AL), disse
+                   ter “tempo exíguo” para tratar do tema no Con-      11. Considere a equação x2 – 15x + c = 0.
+                   gresso, e defendeu o uso das emendas de relator.
+                                                                       Se uma das raízes desta equação é o dobro da outra,
+   b. SQUARE São Nicolau faleceu no ano de 324, e após a sua
+                                                                       então o valor de c é:
+                   morte a cada ano há o costume de deixar doces
+                   e guloseimas em botas para alegrar as crianças.     a. SQUARE         Menor que 34.
+   c. SQUARE Data venia caro amigo, concordo com muito do              b. SQUARE         Maior que 34 e menor que 39.
+                   que está colocado, mas se o deputado do teu         c. SQUARE         Maior que 39 e menor que 44.
+                   partido está falando mal já começo a duvidar        d. SQUARE         Maior que 44 e menor que 49.
+                   de tudo.                                            e. Check-square   Maior que 49.
+   d. SQUARE César, bissexual convicto punha um manto
+                   vermelho, montava seu cavalo branco e assim
+                                                                       12. Um grupo de pessoas janta junto e divide o valor
+                   paramentado ia para a frente da batalha,
+                                                                       da refeição. Se cada um paga R$ 32 sobram R$ 15, e se
+                   pedindo aos soldados veteranos que ferissem
+                                                                       cada um paga R$ 25 faltam R$ 111.
+                   os jovens soldados.
+   e. Check-square Anteriormente, a cerimônia estava prevista          Logo, o número de pessoas no referido grupo é:
+                   para ocorrer no teatro Pedro Calmon, que fica       a. SQUARE         Menor ou igual a 17.
+                   no Quartel General do Exército, no Setor Militar    b. Check-square   Maior que 17 e menor ou igual a 19.
+                   Urbano de Brasília.                                 c. SQUARE         Maior que 19 e menor ou igual a 21.
+                                                                       d. SQUARE         Maior que 21 e menor ou igual a 24.
+   9. Assinale a frase correta quanto à concordância                   e. SQUARE         Maior que 24.
+   verbal.
+   a. Check-square Mal se distinguiam, em meio ao nevoeiro, os         13. Dois carros serão sorteados entre 80 pessoas, das
+                   carros e caminhões acidentados.                     quais 30% não sabem dirigir. Cada pessoa só pode ser
+   b. SQUARE Se as coisas continuarem desse jeito, irão haver          sorteada uma vez.
+                   muitas decepções em futuro próximo.                 Logo, a probabilidade de as duas pessoas sorteadas
+   c. SQUARE No dia seguinte, tu disse: – Nunca se viu por             saberem dirigir é:
+                   aqui tantos peregrinos como neste ano.
+   d. SQUARE Sabe-se que existe, nesse ecossistema, muitos             a. SQUARE         Menor que 47%.
+                   animais e pássaros exóticos.                        b. SQUARE         Maior que 47% e menor que 48%.
+   e. SQUARE Neste mês de outubro estão fazendo dez anos               c. Check-square   Maior que 48% e menor que 49%.
+                   que nós viemos morar aqui em Florianópolis.         d. SQUARE         Maior que 49% e menor que 50%.
+                                                                       e. SQUARE         Maior que 50%.
+   10. Assinale a frase em que os verbos estão de acordo
+   com as normas da língua padrão.                                     14. Um número foi dividido em três partes proporcio-
+                                                                       nais a 2, 6 e 8, de maneira que a soma das duas meno-
+   a. SQUARE Se ele querer um salário maior, dize a ele que            res partes é igual a 440.
+                   devem haver outros interessados no emprego.
+   b. Check-square Assim que fizer o teste, saberá se há frutas e      Logo, esse número é:
+                   legumes contaminados.                               a. SQUARE         Menor que 700.
+   c. SQUARE Quando veres as andorinhas voltando, saiba                b. SQUARE         Maior que 700 e menor que 800.
+                   que o verão este próximo.                           c. SQUARE         Maior que 800 e menor que 900.
+   d. SQUARE Se não concordas com o que lhe digo, propo-               d. Check-square   Maior que 900 e menor que 1000.
+                   nha uma alternativa ou traze o meu saxofone         e. SQUARE         Maior que 1000.
+                   de volta.
+   e. SQUARE No dia em que meu pai obter as certidões
+                   negativas, trazerá os demais documen-
+                   tos necessários para que se dê entrada da
+                   usucapião.
+
+
+
+
+                                                                                                                                 Página 5
+
+                                                                                                              www.pciconcursos.com.br
+pcimarkpci MjgwNDowN2YwOmI0NDE6YTJhYzplNWMxOmM4Y2Y6ZjNiZjo4NGNk:TW9uLCAyMyBOb3YgMjAyNiAyMDoyMDo0NCAtMDMwMA==
+
+
+   Empresa de Pesquisa Agropecuária e Extensão Rural de Santa Catarina (EPAGRI)                             Concurso Público • Edital 001/2022
+   S201 Agente de Tecnologia da Informação e Comunicação – Analista de Sistemas                                                 cód. vaga: (16)
+
+
+
+   15. Em uma escola, 20% dos alunos sabem inglês.                     18. A combinação de teclas necessárias para habilitar
+                                                                       a caixa de digitação por voz no Google Documentos
+   Se 3 entre cada 8 alunos que não sabem inglês apren-
+                                                                       (editor de texto do Google Workspace) é:
+   derem inglês, a escola terá 610 alunos que sabem
+   inglês.                                                             a. SQUARE          CTRL + SHIFT + D
+                                                                       b. SQUARE          CTRL + SHIFT + J
+   Portanto, o número total de alunos nesta escola é:
+                                                                       c. Check-square    CTRL + SHIFT + S
+   a. SQUARE         Menor que 1150.                                   d. SQUARE          CTRL + SHIFT + T
+   b. SQUARE         Maior que 1150 e menor que 1200.                  e. SQUARE          CTRL + SHIFT + V
+   c. Check-square   Maior que 1200 e menor que 1250.
+   d. SQUARE         Maior que 1250 e menor que 1300.
+                                                                       19. No Google Chrome os dados armazenados no
+   e. SQUARE         Maior que 1300.
+                                                                       storage, na forma de chave (key) - valor (value), per-
+                                                                       manecerão armazenados, mesmo após fechar o brow-
+                                                                       ser, se estiverem registrados em:
+   Informática                                          5 questões
+                                                                       a. SQUARE          WebDB.
+   16. A técnica aplicada em uma CPU, com o objetivo                   b. SQUARE          web SQL.
+   de aumentar o desempenho, buscando fazer para-                      c. SQUARE          indexedDB.
+   lelismo em nível de instrução, dividindo a tarefa em                d. Check-square    local storage.
+   vários estágios, executando as tarefas em paralelo,                 e. SQUARE          session storage.
+   uma em cada passo, recebe o nome de:
+                                                                       20. Considere os dados referentes aos dois arrays
+   a. Check-square   pipeline.
+                                                                       apresentados na figura abaixo:
+   b. SQUARE         overclock.
+   c. SQUARE         override.
+   d. SQUARE         threading.
+   e. SQUARE         fetching.
+
+   17. No Windows 10, temos a opção de configurar
+   ações de recuperação, quando um serviço falha.
+   Assinale a alternativa que indica corretamente as                   Aplicando a seguinte fórmula:
+   opções de configuração que podemos selecionar caso
+                                                                                          =SOMAXMY2(A2:A4;B2:B4)
+   um serviço falhe, seja na primeira falha, segunda falha
+   ou em falhas posteriores.                                           O resultado será:
+   a. SQUARE reiniciar o serviço • desligar o computador •             a. SQUARE          10.
+                   executar um programa • reiniciar o computador       b. Check-square    20.
+   b. SQUARE reiniciar o serviço • parar o serviço • desligar o        c. SQUARE          30.
+                   computador • exibir mensagem                        d. SQUARE          40.
+   c. SQUARE Não executar nenhuma ação • parar o serviço •             e. SQUARE          80.
+                   executar um programa • desligar o computador
+   d. SQUARE Não executar nenhuma ação • reiniciar o
+                   serviço • executar um programa • desligar o
+                   computador
+   e. Check-square Não executar nenhuma ação • reiniciar o
+                   serviço • executar um programa • reiniciar o
+                   computador
+
+
+
+
+   Página 6
+
+                                                                                                                 www.pciconcursos.com.br
+pcimarkpci MjgwNDowN2YwOmI0NDE6YTJhYzplNWMxOmM4Y2Y6ZjNiZjo4NGNk:TW9uLCAyMyBOb3YgMjAyNiAyMDoyMDo0NCAtMDMwMA==
+
+
+   Empresa de Pesquisa Agropecuária e Extensão Rural de Santa Catarina (EPAGRI)                          Concurso Público • Edital 001/2022
+   S201 Agente de Tecnologia da Informação e Comunicação – Analista de Sistemas                                              cód. vaga: (16)
+
+
+
+   Conhecimentos Específicos                          30 questões      24. No processo de qualidade de software, quando
+                                                                       queremos simular cenários de negócio e garantir que
+                                                                       os requisitos essenciais estejam implementados, exe-
+   21. Dentro do processo de Qualidade de Software,
+                                                                       cutamos testes:
+   com base no modelo de processo de qualidade de
+   software em “U”, temos duas fases consideradas muito                a. SQUARE         de Usabilidade.
+   importantes,a fase de testes de verificação e a fase de             b. SQUARE         de Volume.
+   testes de validação.                                                c. SQUARE         de Configuração.
+                                                                       d. SQUARE         de Carga.
+   Assinale a alternativa em que somente são aplicados
+                                                                       e. Check-square   de Funcionalidade.
+   testes de verificação.
+   a. SQUARE Modelo de negócios • sistema especificado •               25. Com base nos tipos de testes de qualidade de
+                   análise e modelagem • unidade especificada          software, assinale a alternativa que indica correta-
+   b. Check-square Modelo de negócios • especificação de requisi-      mente um dos testes que podem ser executados para
+                   tos • análise e modelagem • implementação           validar os procedimentos de contingência para um
+   c. SQUARE Modelo de negócios • especificação de                     software.
+                   requisitos • análise e modelagem • unidade
+                   especificada                                        a. SQUARE         Avaliar a facilidade de uso de cada tela.
+   d. SQUARE Modelo de negócios • sistema especificado •               b. Check-square   Instalação emergencial de uma aplicação.
+                   disponibilidade da solução • unidade                c. SQUARE         Simular comportamento/infecção por vírus.
+                   especificada                                        d. SQUARE         Realizar operações e depois desfazê-las.
+   e. SQUARE Especificação de requisitos • modelos de                  e. SQUARE         Validar os requisitos de segurança.
+                   negócios • disponibilidade de solução •
+                   implementação                                       26. Na tecnologia JSP temos objetos que são chama-
+                                                                       dos de objetos implícitos.
+   22. Para validar um software, é necessária a sua exe-               Assinale a alternativa em que temos somente objetos
+   cução total ou parcial. Neste processo de validação                 implícitos do JSP.
+   temos duas abordagens.
+                                                                       a. Check-square   request • response • out • session • config
+   Assinale a alternativa que indica corretamente estas                b. SQUARE         request • config • component • out • session
+   duas abordagens:                                                    c. SQUARE         request • out • session • response • component
+   a. SQUARE Estratégia agile experience e                             d. SQUARE         response • out • session • component • config
+                   estratégia caixa branca.                            e. SQUARE         response • config • session • autowired • out
+   b. SQUARE Estratégia caixa branca e estratégia recursiva.
+   c. SQUARE Estratégia agile experience e estratégia recursiva.       27. Em uma aplicação JSP é definido o uso de cookies
+   d. Check-square Estratégia caixa branca e estratégia caixa preta.   conforme a linha abaixo:
+   e. SQUARE Estratégia agile experience e
+                   estratégia crystal clear.                              Cookie testecookie = new Cookie(“nome”,”maria
+                                                                           cott”);
+   23. Quando queremos assegurar que modificações                      Assinale a alternativa que indica corretamente o
+   (por manutenção ou melhoria) feitas no código do                    método que pode definir se o cookie pode ou não ser
+   software não afete outras partes do sistema, aplica-                transferido pelo protocolo HTTP padrão.
+   mos testes que chamamos de:                                         a. SQUARE         testecookie.addCookie(Cookie e);
+   a. SQUARE         Testes Evolutivos.                                b. SQUARE         testecookie.setComment(String h);
+   b. SQUARE         Testes de Volume.                                 c. SQUARE         testecookie.setMaxAge(2*24*60*60);
+   c. Check-square   Testes Regressivos.                               d. Check-square   testecookie.setSecure(boolean b);
+   d. SQUARE         Testes Progressivos.                              e. SQUARE         testecookie.setVerify(boolean e);
+   e. SQUARE         Testes de Contingência.
+
+
+
+
+                                                                                                                                 Página 7
+
+                                                                                                              www.pciconcursos.com.br
+pcimarkpci MjgwNDowN2YwOmI0NDE6YTJhYzplNWMxOmM4Y2Y6ZjNiZjo4NGNk:TW9uLCAyMyBOb3YgMjAyNiAyMDoyMDo0NCAtMDMwMA==
+
+
+   Empresa de Pesquisa Agropecuária e Extensão Rural de Santa Catarina (EPAGRI)                          Concurso Público • Edital 001/2022
+   S201 Agente de Tecnologia da Informação e Comunicação – Analista de Sistemas                                               cód. vaga: (16)
+
+
+
+   28. O objeto implícito JSP, que permite o comparti-                 32. A Adaptative Software Development (ASD) é uma
+   lhamento e visibilidade de dados a todas as sessões                 metodologia para desenvolvimento de software ágil.
+   de um sistema, chama-se:
+                                                                       Assinale a alternativa que apresenta corretamente os
+   a. Check-square   APPLICATION.                                      itens que a ASD possui como ciclo de vida.
+   b. SQUARE         CONFIG.
+                                                                       a. SQUARE         desenvolver • prototipar • testes
+   c. SQUARE         OUT.
+                                                                       b. SQUARE         desenvolver • colaborar • entregar
+   d. SQUARE         RESPONSE.
+                                                                       c. SQUARE         desenvolver • colaborar • testes
+   e. SQUARE         PAGE.
+                                                                       d. Check-square   especular • colaborar • aprender
+                                                                       e. SQUARE         especular • desenvolver • colaborar
+   29. A biblioteca JSTL possui tags SQL, permitindo
+   a manipulação de comandos SQL em aplicações de
+                                                                       33. Qual metodologia tem foco em gestão de pes-
+   páginas JSP.
+                                                                       soas, talentos e comunicação e que caracteriza o
+   Assinale a alternativa que contém somente declarações               tamanho de suas equipes em yellow, orange e red?
+   que podem ser utilizadas na ACTION <SQL:UPDATE>.
+                                                                       a. SQUARE         XP
+   a. SQUARE         INSERT • ALTER • SELECT                           b. SQUARE         Kanban
+   b. SQUARE         INSERT • DELETE • SELECT                          c. Check-square   Crystal Clear
+   c. SQUARE         INSERT • CREATE • SELECT                          d. SQUARE         Scrum
+   d. SQUARE         INSERT • UPDATE • SELECT                          e. SQUARE         ASD
+   e. Check-square   INSERT • UPDATE • DELETE
+                                                                       34. Para dizermos que estamos utilizando por com-
+   30. A metodologia DSDM (Dynamic Systems Develo-                     pleto uma Metodologia X de desenvolvimento de
+   pment Methodology) possui alguns conceitos parti-                   software, devemos seguir à risca as suas diretrizes.
+   culares, entre eles aquele que prevê a priorização dos
+                                                                       Qual metodologia preza que cada funcionalidade de
+   requisitos.
+                                                                       um software tenha um teste automatizado implemen-
+   Assinale a alternativa que indica corretamente o                    tado, antes de ser codificado?
+   nome da técnica utilizada.
+                                                                       a. Check-square   XP
+   a. SQUARE         Backlog                                           b. SQUARE         Kanban
+   b. Check-square   MoSCoW                                            c. SQUARE         Crystal Clear
+   c. SQUARE         feedback                                          d. SQUARE         DSDM
+   d. SQUARE         Questions                                         e. SQUARE         ASD
+   e. SQUARE         Timeboxing
+                                                                       35. Qual metodologia de desenvolvimento de soft-
+   31. Em uma equipe de 15 pessoas, trabalhando                        ware é orientado a missões, tendo cada interação
+   em um projeto utilizando da metodologia DSDM                        justificada por uma missão, priorizando os itens de
+   (Dynamic Systems Development Methodology), sem                      alto risco?
+   acúmulos de papéis entre eles, o componente que é
+                                                                       a. SQUARE         Lean
+   responsável por garantir o projeto do ponto de vista
+                                                                       b. SQUARE         Kanban
+   empresarial, devendo conhecer todos os objetivos do
+                                                                       c. SQUARE         Crystal
+   negócio, recebe o nome de:
+                                                                       d. SQUARE         DSDM
+   a. Check-square   Usuário visionário.                               e. Check-square   ASD
+   b. SQUARE         Usuário conselheiro.
+   c. SQUARE         Usuário embaixador.
+   d. SQUARE         Analista conselheiro.
+   e. SQUARE         Patrocinador executivo.
+
+
+
+
+   Página 8
+
+                                                                                                              www.pciconcursos.com.br
+pcimarkpci MjgwNDowN2YwOmI0NDE6YTJhYzplNWMxOmM4Y2Y6ZjNiZjo4NGNk:TW9uLCAyMyBOb3YgMjAyNiAyMDoyMDo0NCAtMDMwMA==
+
+
+   Empresa de Pesquisa Agropecuária e Extensão Rural de Santa Catarina (EPAGRI)                           Concurso Público • Edital 001/2022
+   S201 Agente de Tecnologia da Informação e Comunicação – Analista de Sistemas                                               cód. vaga: (16)
+
+
+
+   36. Dentro da metodologia de desenvolvimento ágil                   40. Assinale a alternativa que indica corretamente
+   SCRUM temos os seguintes artefatos:                                 item indispensável no processo de desenvolvimento
+                                                                       ICONIX.
+   a. SQUARE sprint backlog • daily scrum • burndown chart
+   b. SQUARE sprint backlog • daily scrum • sprint review              a. SQUARE         testes
+   c. Check-square product backlog • sprint backlog •                  b. SQUARE         modelagem de domínio
+                   burndown chart                                      c. Check-square   rastreabilidade de requisitos
+   d. SQUARE product backlog • daily scrum •                           d. SQUARE         diagrama de objetos
+                   sprint retrospective                                e. SQUARE         diagrama de estado
+   e. SQUARE sprint planning meeting • daily scrum •
+                   sprint review
+                                                                       41. Ao utilizar o pipe | (pipe) em uma expressão
+                                                                       Angular, qual a função que este símbolo terá?
+   37. Assinale a alternativa que apresenta somente
+                                                                       a. SQUARE Direcionar o valor do objeto à direita e
+   metodologias tradicionais de desenvolvimento de
+                                                                                       direcionar como entrada para o da esquerda.
+   software.
+                                                                       b. SQUARE Direcionar o valor do objeto à esquerda e
+   a. SQUARE         clássico • prototipagem • asd • dsdm                              passar como referência para o da direita.
+   b. SQUARE         prototipagem • apso • espiral • dsdm              c. SQUARE Direcionar o valor do objeto à esquerda e
+   c. SQUARE         apso • espiral • sequencial linear • asd                          dividir com o valor do objeto da direita.
+   d. SQUARE         espiral • clássico • prototipagem • dsdm          d. SQUARE Direcionar o valor do objeto à esquerda e
+   e. Check-square   sequencial linear • prototipagem • clássico •                     passar como constante ao da direita.
+                     espiral                                           e. Check-square Direcionar o valor do objeto à esquerda e
+                                                                                       direcionar como entrada para o da direita.
+   38. Qual metodologia ágil tem como foco a excelên-
+   cia na qualidade e aumento da velocidade dos proces-                42. O Angular utiliza de TypeScript.
+   sos e eliminar o desbarato?
+                                                                       Assinale a alternativa que contém tipos de dados dis-
+   a. SQUARE         OpenUP                                            poníveis em TypeScript.
+   b. SQUARE         Pragmatic Programming
+                                                                       a. SQUARE         Float • Int • Char
+   c. SQUARE         Test Driven Development
+                                                                       b. SQUARE         String • Char • Long
+   d. Check-square   Lean Software Development
+                                                                       c. SQUARE         Integer • Char • Float
+   e. SQUARE         Microsoft Solutions Framework
+                                                                       d. SQUARE         Char • Number • Integer
+                                                                       e. Check-square   Number • String • Boolean
+   39. Em uma aplicação que faz conexão a um banco
+   de dados mysql utilizando de JDBC, executando ins-
+                                                                       43. Assinale a alternativa que contém um exemplo de
+   truções SQL padrão via ANSI SQL-2, temos três classes
+                                                                       declaração correta de função em TypeScript.
+   que permitem criar os objetos que servirão para a
+   passagem de declaração SQL.                                         a. SQUARE function SomarValores(valor1:
+                                                                                       Int, valor2: Number): Int.
+   Assinale a alternativa que contém somente classes
+                                                                       b. SQUARE function SomarValores(valor1:
+   derivadas.
+                                                                                       Float, valor2: Number): Float.
+   a. SQUARE         Prepared Statement • Service Statement            c. SQUARE function SomarValores(valor1:
+   b. Check-square   Prepared Statement • Callable Statement                           Int, valor2: Int): Number.
+   c. SQUARE         Prepared Statement • PrepareCallStatement         d. Check-square function SomarValores(valor1:
+   d. SQUARE         PrepareCallStatement • Callable Statement                         Number, valor2: Number): Number.
+   e. SQUARE         Connection Statement • Callable Statement         e. SQUARE function SomarValores(valor1:
+                                                                                       Int, valor2: Number).
+
+
+
+
+                                                                                                                                  Página 9
+
+                                                                                                               www.pciconcursos.com.br
+pcimarkpci MjgwNDowN2YwOmI0NDE6YTJhYzplNWMxOmM4Y2Y6ZjNiZjo4NGNk:TW9uLCAyMyBOb3YgMjAyNiAyMDoyMDo0NCAtMDMwMA==
+
+
+   Empresa de Pesquisa Agropecuária e Extensão Rural de Santa Catarina (EPAGRI)                      Concurso Público • Edital 001/2022
+   S201 Agente de Tecnologia da Informação e Comunicação – Analista de Sistemas                                          cód. vaga: (16)
+
+
+
+   44. Considere um Servlet java, que obtenha o locale                   48. Uma das vantagens da POO é a reutilização de
+   conforme código abaixo:                                               código.
+                      Locale locale = request.getLocale();              Assinale a alternativa que exemplifica de forma cor-
+                                                                         reta a assinatura inicial da criação de uma subclasse
+   Para recuperar a localidade em que a aplicação está
+                                                                         em ORACLE(versão de base: 9i).
+   sendo utilizada, precisará chamar qual método das
+   opções disponíveis para retornar o código do país/                    a. SQUARE create or replace type Aluno_t ext Pessoa_t().
+   região em letras maiúsculas para esta localidade no                   b. Check-square
+                                                                                   create or replace type Aluno_t under Pessoa_t ().
+   formato ISO3166 de 2 letras?                                          c. SQUARE create or replace type Aluno_t upper Pessoa_t().
+                                                                         d. SQUARE create or replace type Aluno_t implement
+   a. SQUARE          localte.getDisplayCountry().
+                                                                                   Pessoa_t().
+   b. SQUARE          locale.getISO03Country().
+                                                                         e. SQUARE create or replace type Aluno_t extended
+   c. Check-square    locale.getCountry().
+                                                                                   Pessoa_t().
+   d. SQUARE          locale.getISO02Country()
+   e. SQUARE          locale.getDiaplayLanguage().
+                                                                         49. Em ORACLE (versão de referência: 9i), temos dois
+                                                                         tipos de cursores (implícito e explícito). Para ambos os
+   45. Ao executar o sql:
+                                                                         tipos há quatro atributos que podem ser utilizados em
+                      select * from v$dbfile order by file#             código pl/sql, que são:
+   em um banco de dados ORACLE versão 9i, teremos                        a. Check-square sql%rowcount • sql%found •
+   como retorno uma lista de arquivos:                                                   sql%notfound • sql%isopen
+                                                                         b. SQUARE sql%countline • sql%find •
+   a. Check-square    que contém os dados.
+                                                                                         sql%notfound • sql%isopen
+   b. SQUARE          de controle do sistema.
+                                                                         c. SQUARE sql%rowcount • sql%find •
+   c. SQUARE          de parâmetros do sistema.
+                                                                                         sql%notopen • sql%isopen
+   d. SQUARE          com as transações efetuadas.
+                                                                         d. SQUARE sql%rowcount • sql%found •
+   e. SQUARE          que guarda a estrutura do banco.
+                                                                                         sql%clear • sql%open
+                                                                         e. SQUARE sql%count • sql%found •
+   46. Os pequenos arquivos binários, atualizados cons-                                  sql%is • sql%open
+   tantemente pelo Oracle, que guardam a estrutura do
+   banco e são responsáveis pelo sincronismo entre os
+                                                                         50. Quando desenvolvemos código baseado em
+   arquivos, são chamados de:
+                                                                         uma arquitetura limpa, logo pensamos em princípios
+   a. SQUARE          init.ora.                                          SOLID.
+   b. Check-square    control files.
+                                                                         Assinale a alternativa que exemplifica corretamente o
+   c. SQUARE          redo log files.
+                                                                         OCP (princípio de Aberto/Fechado) em SOLID.
+   d. SQUARE          spfile.ora.
+   e. SQUARE          data files.                                        a. SQUARE Cada módulo de software deve ter uma, e ape-
+                                                                                         nas uma, razão para mudar.
+   47. Em pl/sql podemos utilizar de processamento                       b. SQUARE Partes intercambiáveis , devem aderir a um con-
+   condicional.                                                                          trato que permita substituir as partes.
+                                                                         c. Check-square Projetar sistemas que permitam mudança pela
+   Assinale a alternativa que está escrita de forma correta.                             adição de um novo código.
+   a. SQUARE          if (v_total < 10000) then return ‘barato’; if;     d. SQUARE O código de alto nível não deve depender dos
+   b. SQUARE          if v_total < 10000 then ‘barato’; end if;                          detalhes do código de baixo nível.
+   c. SQUARE          if v_total < 10000 return ‘barato’; end if;        e. SQUARE Os projetistas devem evitar depender de coisas
+   d. Check-square    if v_total < 10000 then return ‘barato’; end if;                   que não usam.
+   e. SQUARE          if (v_total < 10000) then return ‘barato’; end;
+
+
+
+
+   Página 10
+
+                                                                                                          www.pciconcursos.com.br
+pcimarkpci MjgwNDowN2YwOmI0NDE6YTJhYzplNWMxOmM4Y2Y6ZjNiZjo4NGNk:TW9uLCAyMyBOb3YgMjAyNiAyMDoyMDo0NCAtMDMwMA==
+
+
+   Empresa de Pesquisa Agropecuária e Extensão Rural de Santa Catarina (EPAGRI)                     Concurso Público • Edital 001/2022
+   S201 Agente de Tecnologia da Informação e Comunicação – Analista de Sistemas                                         cód. vaga: (16)
+
+
+
+   Redação
+   A Folha de Resposta será numerada com código alfanumérico, impedindo a identificação
+   dos candidatos. Não poderá ser assinada e conter qualquer palavra, letra ou desenho que
+   possa identificar o autor.
+   O texto definitivo deverá ser transcrito para a Folha de Resposta com caneta de tinta indelé-
+   vel, de cores azul ou preta, e será corrigida unicamente pelo texto transcrito, não sendo váli-
+   das quaisquer anotações eventualmente feitas no caderno de questões e/ou rascunho.
+   Não são permitidas consultas a qualquer publicação, texto ou apontamentos.
+   Somente serão avaliados os textos transcritos de forma legível no espaço das 30 linhas deli-
+   mitadas na Folha de Resposta. Texto escrito no verso ou nas margens da Folha de Resposta
+   não será avaliado.
+
+
+    Tema da Redação
+
+   Considerando os textos 1 e 2 a seguir, e outras informações sobre as ati-
+   vidades agropecuárias, escreva uma dissertação de 30 linhas sobre os
+   objetivos e a importância da extensão rural e da assistência técnica para o
+   desenvolvimento de novos conhecimentos ou tecnologias e apoio às famí-
+   lias e produtores rurais.
+
+    Texto 1
+
+   “Extensão Rural é um processo cooperativo, baseado em princípios educa-
+    cionais, que tem por finalidade levar, diretamente, aos adultos e jovens do
+    meio rural, ensinamentos sobre a agricultura, pecuária e economia domés-
+    tica, visando modificar hábitos e atitudes da família, nos aspectos técnico,
+    econômico e social, possibilitando-lhe maior produção e melhorar a pro-
+    dutividade, elevando-lhe a renda e melhorando seu nível de vida.”
+   https://www.scotconsultoria.com.br/noticias/artigos/21318/
+
+
+    Texto 2
+
+   “Produção de alimentos com tecnologia e sustentabilidade, famílias rurais e
+    pesqueiras com mais qualidade de vida e maior renda, novas gerações per-
+    manecendo na propriedade rural e assumindo o empreendimento familiar
+    por opção. Há anos essas transformações vêm acontecendo no campo e
+    no litoral brasileiro em grande parte devido à atuação de um profissional
+    que o meio urbano ainda conhece pouco: o extensionista rural.”
+   https://www.epagri.sc.gov.br/index.php/2020/12/04/extensionista-rural-agente-de-
+   transformacao-no-campo-e-nas-comunidades-pesqueiras/
+
+
+
+
+                                                                                                                           Página 11
+
+                                                                                                         www.pciconcursos.com.br
+     pcimarkpci MjgwNDowN2YwOmI0NDE6YTJhYzplNWMxOmM4Y2Y6ZjNiZjo4NGNk:TW9uLCAyMyBOb3YgMjAyNiAyMDoyMDo0NCAtMDMwMA==
+
+
+                    Empresa de Pesquisa Agropecuária e Extensão Rural de Santa Catarina (EPAGRI)   Concurso Público • Edital 001/2022
+                    S201 Agente de Tecnologia da Informação e Comunicação – Analista de Sistemas                       cód. vaga: (16)
+R ASCUNHO REDAÇÃO
+
+                        1
+
+                        2
+
+                        3
+
+                        4
+
+                        5
+
+                        6
+
+                        7
+
+                        8
+
+                        9
+
+                       10
+
+                       11
+
+                       12
+
+
+
+
+                                                                        o)
+                       13
+
+
+
+
+                                                                    n h
+                       14
+
+
+
+
+                                       (ra                     sc u
+                       15
+
+                       16
+
+                       17
+
+                       18
+
+                       19
+
+                       20
+
+                       21
+
+                       22
+
+                       23
+
+                       24
+
+                       25
+
+                       26
+
+                       27
+
+                       28
+
+                       29
+
+                       30
+
+
+
+
+                    Página 12
+
+                                                                                                        www.pciconcursos.com.br
+pcimarkpci MjgwNDowN2YwOmI0NDE6YTJhYzplNWMxOmM4Y2Y6ZjNiZjo4NGNk:TW9uLCAyMyBOb3YgMjAyNiAyMDoyMDo0NCAtMDMwMA==
+
+
+
+
+                     g i n a e m
+                   á
+                  P anco
+                    br        h o)
+                  (ra s c u n
+
+
+
+                                                                                www.pciconcursos.com.br
+pcimarkpci MjgwNDowN2YwOmI0NDE6YTJhYzplNWMxOmM4Y2Y6ZjNiZjo4NGNk:TW9uLCAyMyBOb3YgMjAyNiAyMDoyMDo0NCAtMDMwMA==
+
+
+
+
+                     g i n a e m
+                   á
+                  P anco
+                    br        h o)
+                  (ra s c u n
+
+
+
+                                                                                www.pciconcursos.com.br
+  pcimarkpci MjgwNDowN2YwOmI0NDE6YTJhYzplNWMxOmM4Y2Y6ZjNiZjo4NGNk:TW9uLCAyMyBOb3YgMjAyNiAyMDoyMDo0NCAtMDMwMA==
+
+
+
+
+                                                             G R A D E D E R E S P O S TA S
+
+
+
+
+                                                                                    S201 Agente de Tecnologia da Informação e Comunicação – Analista de Sistemas
+                                                                  1                                                                                                 26
+Utilize a grade ao lado para anotar as suas respostas.
+                                                                  2                                                                                                 27
+       Não destaque esta folha. Ao entregar sua prova,
+  o fiscal irá destacar e entregar esta grade de respostas        3                                                                                                 28
+        que você poderá levar para posterior conferência.
+                                                                  4                                                                                                 29
+                                                                  5                                                                                                 30
+                                                                  6                                                                                                 31
+                                                                  7                                                                                                 32
+                                                                  8                                                                                                 33
+                                                                  9                                                                                                 34
+                                                                 10                                                                                                 35
+                                                                 11                                                                                                 36
+                                                                 12                                                                                                 37
+                                                                 13                                                                                                 38
+                                                                 14                                                                                                 39
+                                                                 15                                                                                                 40
+                                                                 16                                                                                                 41
+                                                                 17                                                                                                 42
+                                                                 18                                                                                                 43
+                                                                 19                                                                                                 44
+                                                                 20                                                                                                 45
+                                                                 21                                                                                                 46
+                                                                 22                                                                                                 47
+                                                                 23                                                                                                 48
+                                                                                    cód. vaga: (16)
+
+
+
+
+                                                                 24                                                                                                 49
+                                                                 25                                                                                                 50
+
+
+
+
+                                                                                 CONCURSO
+                                                                                 PÚBLICO
+
+
+
+       .
+
+
+
+
+                                                                                  www.pciconcursos.com.br
+pcimarkpci MjgwNDowN2YwOmI0NDE6YTJhYzplNWMxOmM4Y2Y6ZjNiZjo4NGNk:TW9uLCAyMyBOb3YgMjAyNiAyMDoyMDo0NCAtMDMwMA==
+
+
+
+
+                Campus Universitário • UFSC
+                88040-900 • Florianópolis • SC
+                Fone/Fax: (48) 3953-1000
+                http://www.fepese.org.br
+
+
+
+
+                                                                                www.pciconcursos.com.br
+

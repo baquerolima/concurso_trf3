@@ -1,0 +1,792 @@
+pcimarkpci MjgwNDowN2YwOmI0NDE6YTJhYzplNWMxOmM4Y2Y6ZjNiZjo4NGNk:TW9uLCAyMyBOb3YgMjAyNiAyMDoyNzo0OCAtMDMwMA==
+
+
+
+
+                                                                   reitoria
+
+
+
+
+                                                             concurso público
+
+
+
+                                                   002. Prova Objetiva
+
+                                                analista de informática II
+                        área de atuação: desenvolvimento de sistemas institucionais
+
+
+� Você recebeu sua folha de respostas, este caderno, contendo 40 questões objetivas, e o caderno de prova dissertativa.
+� Confira seus dados impressos na capa deste caderno e na folha de respostas.
+� Quando for permitido abrir o caderno, verifique se está completo ou se apresenta imperfeições. Caso haja algum
+   problema, informe ao fiscal da sala para a devida substituição desse caderno.
+� Leia cuidadosamente todas as questões e escolha a resposta que você considera correta.
+� Marque, na folha de respostas, com caneta de tinta preta, a letra correspondente à alternativa que você escolheu.
+� A duração das provas objetiva e dissertativa é de 4 horas, já incluído o tempo para o preenchimento da folha de
+  respostas e para a transcrição das respostas definitivas.
+� Só será permitida a saída definitiva da sala e do prédio após transcorridas 3 horas do início das provas.
+� Deverão permanecer em cada uma das salas de prova os 3 últimos candidatos, até que o último deles entregue suas
+  provas, assinando termo respectivo.
+� Ao sair, você entregará ao fiscal o caderno de prova dissertativa, a folha de respostas e este caderno.
+� Até que você saia do prédio, todas as proibições e orientações continuam válidas.
+
+
+
+
+                                           Aguarde a ordem do fiscal para abrir este caderno.
+
+
+
+
+             Nome do candidato
+
+
+
+
+              RG                                       Inscrição                Prédio           Sala          Carteira
+
+
+
+
+Confidencial até o momento da aplicação.
+
+                                                                                                www.pciconcursos.com.br
+pcimarkpci MjgwNDowN2YwOmI0NDE6YTJhYzplNWMxOmM4Y2Y6ZjNiZjo4NGNk:TW9uLCAyMyBOb3YgMjAyNiAyMDoyNzo0OCAtMDMwMA==
+
+
+                     Conhecimentos Gerais                                              Leia o texto a seguir para responder às questões de 02 a 04:
+
+
+                                                                                                             Fábrica de rostos
+                              Língua Portuguesa
+                                                                                            As opções são muitas: toxina botulínica, preenchimento
+                                                                                       facial, fios de ouro, russos ou búlgaros. Esses últimos são
+01. Leia a tira.
+                                                                                       fios de sustentação, mas a questão é que nem todos sus-
+                                                                                       tentam, alguns têm a finalidade de dar suporte ao colágeno,
+                                                                                       e outros, de preenchimento. “Já me apelidaram de Enel, de
+                                                                                       tantos fios que pus no rosto”, confessou um amigo. “Tenho
+                                                                                       mais fios que a rede elétrica.” Olhei para ele. Constatei que
+                                                                                       ele parecia mais com algumas celebridades que tenho visto
+                                                                                       por aí do que com ele mesmo. Há um fio tênue, digo, uma
+                                                                                       linha tênue que separa os resultados incríveis sem perder a
+                                                                                       naturalidade de um rosto pasteurizado.
+                                                                                            Um amigo ator, na casa dos 20 anos, ganhou uma per-
+                                                                                       muta com um dermatologista que o convenceu a aplicar
+                                                                                       Botox. Garantiu que era o momento certo para prevenir as
+                                                                                       rugas. Como de graça se aceita até injeção na testa, ele não
+                                                                                       fez por menos. Pôs no rosto todo. Poucos dias depois, não
+                                                                                       conseguia mexer nem o nariz. Com muito esforço, franziu a
+                                                                                       testa em formato de M. Queixou-se ao dermatologista — e
+                                                                                       dá-lhe mais injeção. Nem o M conseguiu fazer mais. Como
+                                                                                       ator, foi terrível. Para expressão de alegria, arregalava os
+                                                                                       olhos. De tristeza, abria a boca… e por aí foi até passar o
+                                                                                       efeito, depois de alguns meses. Harmonização facial está em
+                                                                                       moda. O problema é que todos ficam com a mesma cara. No
+                                                                                       Carnaval, estive em um camarote da Sapucaí. Olhei em volta
+                                                                                       e pareciam todos irmãos, filhos do mesmo dermatologista.
+                                                                                       Amanheceu, colocaram óculos escuros e ficou ainda mais
+                                                                                       difícil distinguir um do outro, porque os sorrisos vinham da
+                          (Laerte. Disponível em: https://x.com/LaerteCoutinho1/
+                                                                                       mesma forma, com lentes de contato.
+                                                 status/2003781823256801323)                Fui a um profissional que me propôs uma plástica. Puxar
+                                                                                       tudo pra cima e rejuvenescer bem uns vinte anos. Mas para
+     Considerando a relação entre os elementos verbais e                               que eu precisaria parecer tão mais jovem? Minha vida é
+     não verbais, é correto afirmar que a tira                                         minha vida, é minha vida. Estou com outras prioridades. Meu
+                                                                                       método de não envelhecer é não perder a curiosidade.
+     (A) critica a substituição de profissões tradicionais por
+                                                                                                        (Walcyr Carrasco. Revista Veja. 31.03.2024. Adaptado)
+         cargos no mercado financeiro ou tecnológico, consi-
+         derados menos relevantes.
+
+     (B) ironiza a ascensão profissional associada a grandes                           02. De acordo com o autor do texto, os procedimentos esté-
+         empresas, ao apresentá-la como algo socialmente                                   ticos atuais
+         menos valorizado.                                                                 (A) representam um avanço tecnológico que, apesar
+     (C) evidencia a perda de sensibilidade social provocada                                   de excessos pontuais, amplia as possibilidades de
+         pela inserção em cargos de prestígio econômico.                                       expressão individual.
+
+     (D) subverte a lógica meritocrática ao mostrar que, ape-                              (B) manifestam-se como algo praticado com certa recor-
+         sar do sucesso na carreira, o personagem mantém                                       rência e priorizam a aparência em vez da singulari-
+         sua posição social.                                                                   dade e experiência de vida.
+
+     (E) denuncia a exploração do trabalho animal ao asso-                                 (C) decorrem principalmente da pressão exercida por
+         ciar diferentes funções humanas a um cão, incapaz                                     profissionais da área da estética sobre seus clientes.
+         de performá-las.                                                                  (D) podem ser justificados como uma forma de garantir
+                                                                                               maior versatilidade a profissionais das artes, desde
+                                                                                               que sejam feitos comedidamente.
+
+                                                                                           (E) configuram uma escolha pessoal desvinculada de
+                                                                                               valores culturais ou expectativas sociais, apesar de
+                                                                                               rejeitados pelo autor.
+
+
+
+
+VNSP2511/002-AnInfor-II-DesenvSistemasInstitucionais                               2                                         Confidencial até o momento da aplicação.
+
+                                                                                                                        www.pciconcursos.com.br
+pcimarkpci MjgwNDowN2YwOmI0NDE6YTJhYzplNWMxOmM4Y2Y6ZjNiZjo4NGNk:TW9uLCAyMyBOb3YgMjAyNiAyMDoyNzo0OCAtMDMwMA==
+
+
+03. Assinale a alternativa em que a palavra destacada foi                   Cunha afirma que a maior quantidade de problemas foi
+    empregada em sentido figurado.                                     identificada em empreendimentos nos quais as cozinhas
+                                                                       estão no espaço doméstico. Entre os episódios que mais
+      (A) “... alguns têm a finalidade de dar suporte ao coláge-
+                                                                       chamaram a atenção, ele destaca casos em que os alimen-
+          no, e outros, de preenchimento.” (1o parágrafo)
+                                                                       tos eram preparados na mesma mesa em que a família fazia
+      (B) “... separa os resultados incríveis sem perder a natu-       as refeições, assadeiras de bolo colocadas no chão para
+          ralidade de um rosto pasteurizado.” (1o parágrafo)           esfriar e até um papagaio que ficava solto no mesmo ambien-
+                                                                       te. Outro fator comum eram os casos de empreendedores
+      (C) “Um amigo ator, na casa dos 20 anos, ganhou uma              que dividiam a rotina do negócio com as tarefas de casa, sem
+          permuta com um dermatologista que o convenceu a              a devida higiene das mãos. “São pessoas que não enxergam
+          aplicar Botox.” (2o parágrafo)                               essas questões como problemas, porque tratam-se de práti-
+      (D) “Amanheceu, colocaram óculos escuros e ficou ainda           cas que existem na vida doméstica”, ressalta o pesquisador,
+          mais difícil distinguir um do outro...” (2o parágrafo)       argumentando que muitos veem as normas de segurança
+                                                                       dos alimentos como valores morais, não legais.
+      (E) “Minha vida é minha vida, é minha vida. Estou com                 A pesquisa contou com questionários aplicados junto a
+          outras prioridades.” (3o parágrafo)                          443 fiscais sanitários, que relataram a dificuldade de fisca-
+                                                                       lizar esses estabelecimentos por serem cozinhas que não
+                                                                       ficam expostas ao público. Os questionários também foram
+04. Considere os trechos:                                              aplicados a 441 consumidores, que revelaram um aspecto
+      • Esses últimos são fios de sustentação, mas a questão          cultural interessante: a crença de que, se um restaurante está
+         é que nem todos sustentam... (1o parágrafo)                   nos aplicativos de entrega, a segurança dos alimentos está
+                                                                       garantida.
+      • Como de graça se aceita até injeção na testa, ele não
+         fez por menos. (2o parágrafo)                                                    (Felipe Mateus. Jornal da UNICAMP. 24 de novembro
+                                                                                                         a 14 de dezembro de 2025. Adaptado)
+      No contexto em que foram empregadas, as palavras
+      destacadas estabelecem, respectivamente, relações de
+      sentido de                                                       05. De acordo com o texto, alguns empreendedores de dark
+      (A) consequência e causa.                                            kitchens não reconhecem determinadas condutas como
+                                                                           problemáticas. Essa postura decorre, sobretudo, da
+      (B) oposição e comparação.
+                                                                           (A) confusão entre práticas domésticas cotidianas e exi-
+      (C) concessão e consequência.                                            gências legais de segurança alimentar.
+      (D) oposição e causa.                                                (B) ausência de normas sanitárias específicas para
+                                                                               pequenos negócios alimentícios.
+      (E) concessão e comparação.
+                                                                           (C) fiscalização excessiva que penaliza injustamente
+                                                                               cozinhas de pequeno porte.
+Leia o texto a seguir para responder às questões de 05 a 09:
+                                                                           (D) crença de que a rapidez na produção impede riscos
+                                                                               à saúde dos consumidores.
+       ‘Dark kitchens’ desafiam a segurança de alimentos
+                                                                           (E) percepção de que os aplicativos de entrega assu-
+     O ambiente das chamadas dark kitchens – negócios
+                                                                               mem a responsabilidade sanitária.
+alimentícios voltados apenas para entregas, sem a opção
+de consumo no local – pode ser bastante problemático do
+ponto de vista da segurança dos alimentos. “A alimentação
+é um caminho seguro para o empreendedorismo porque exi-                06. A partir da leitura do texto, é correto concluir que a legi-
+ge pouco capital inicial e a produção precisa ser escoada de               timação social do modelo de negócio das dark kitchens
+forma rápida, não há possibilidade de acúmulo de estoque”,                 está ligada
+explica Diogo Thimoteo da Cunha, professor da Faculdade
+                                                                           (A) à ausência de critérios regulatórios específicos para
+de Ciências Aplicadas da Unicamp.
+                                                                               empreendimentos digitais, o que permite sua prolife-
+     Em 2023, um estudo do grupo mapeou a prevalência de
+                                                                               ração indiscriminada.
+estabelecimentos do tipo nos aplicativos de entregas e cons-
+tatou que, num universo de 22.520 restaurantes nas regiões                 (B) à adaptação espontânea de práticas domésticas às
+de Campinas, Limeira e São Paulo, cerca de 30% eram dark                       exigências do mercado alimentício contemporâneo.
+kitchens. Os pesquisadores entraram em contato com
+                                                                           (C) à crença de que a presença do estabelecimento ali-
+empreendedores para conhecer suas condições de trabalho
+                                                                               mentício em plataformas digitais equivale a algum
+e práticas de segurança dos alimentos. A taxa de rejeição
+                                                                               tipo de certificação implícita.
+foi um dos primeiros entraves: mais de 95% das cerca de
+300 dark kitchens contatadas não quiseram receber a visita                 (D) ao aumento exponencial na quantidade de estabele-
+dos pesquisadores. “Justamente por serem pequenos negó-                        cimentos, que os torna socialmente aceitáveis inde-
+cios, a maioria apresenta receio em mostrar suas limitações”,                  pendentemente de controle sanitário.
+lembra o docente. Nas visitas, eram avaliados fatores como
+documentação adequada, higiene dos funcionários, adequa-                   (E) à formalização progressiva do setor, impulsionada por
+ção da estrutura física e da produção e manipulação de ali-                    pesquisas acadêmicas e pela atuação dos fiscais.
+mentos e a limpeza geral dos locais.
+Confidencial até o momento da aplicação.                           3                              VNSP2511/002-AnInfor-II-DesenvSistemasInstitucionais
+
+                                                                                                         www.pciconcursos.com.br
+pcimarkpci MjgwNDowN2YwOmI0NDE6YTJhYzplNWMxOmM4Y2Y6ZjNiZjo4NGNk:TW9uLCAyMyBOb3YgMjAyNiAyMDoyNzo0OCAtMDMwMA==
+
+
+07. A vírgula acrescentada ao trecho original manteve a               09. Assinale a alternativa em que a expressão destacada
+    norma-padrão do emprego desse sinal de pontuação em:                  pode ser substituída por aquela entre colchetes, sem pre-
+                                                                          juízo da norma-padrão de regência e de emprego dos
+     (A) A alimentação é um caminho seguro para o empreen­                pronomes.
+         dedorismo porque exige, pouco capital inicial e a pro-
+         dução precisa ser escoada de forma rápida… (1o pa-               (A) ... os alimentos eram preparados na mesma mesa
+         rágrafo)                                                             em que [onde] a família fazia as refeições... (3o pa-
+                                                                              rágrafo)
+     (B) … um estudo do grupo mapeou a prevalência de
+         estabelecimentos, do tipo nos aplicativos de entre-              (B) Outro fator comum eram os casos de empreendedo-
+         gas… (2o parágrafo)                                                  res que [nos quais] dividiam a rotina do negócio com
+                                                                              as tarefas de casa... (3o parágrafo)
+     (C) Cunha afirma que a maior quantidade de problemas,
+         foi identificada em empreendimentos nos quais as                 (C) São pessoas que não enxergam essas questões
+         cozinhas estão no espaço doméstico. (3o parágrafo)                   como problemas, porque tratam-se de práticas que
+                                                                              [onde] existem na vida doméstica... (3o parágrafo)
+     (D) Outro fator comum eram os casos de empreendedo-
+         res que, dividiam a rotina do negócio com as tarefas             (D) A pesquisa contou com questionários aplicados jun-
+         de casa… (3o parágrafo)                                              to a 443 fiscais sanitários, que [dos quais] relataram
+                                                                              a dificuldade de fiscalizar esses estabelecimentos...
+     (E) … relataram a dificuldade de fiscalizar esses esta-                  (4o parágrafo)
+         belecimentos, por serem cozinhas que não ficam
+         expostas ao público… (4o parágrafo)                              (E) ... por se tratarem de cozinhas que [cujas quais]
+                                                                              não ficam expostas ao público e também porque
+                                                                              os aplicativos de entrega não exigem cadastros...
+                                                                              (4o parágrafo)
+08. Assinale a alternativa em que o trecho foi reescrito em
+    conformidade com a norma-padrão de concordância.
+
+     (A) De acordo com um estudo de 2023, a prevalência de            10. Ainda que tenha havido muitas iniciativas de restau-
+         estabelecimentos do tipo nos aplicativos de entregas             rantes nas últimas décadas, elas não são comparáveis
+         são de 22.520 restaurantes.                                           que surgiram após a pandemia de covid-19,
+                                                                          pelo seu número expressivo e modelo de negócio que tem
+     (B) As ditas dark kitchens podem apresentar bastante                 se mostrado imune      tentativas de fiscalização,
+         problemas quando o assunto é a segurança dos ali-                representando assim uma inovação, mas também um
+         mentos que produzem.                                             risco      saúde da população brasileira.
+
+     (C) Houve certa rejeição à pesquisa por parte dos em-                As lacunas do texto são completadas, correta e respec-
+         preendedores, o que foi considerado um dos primei-               tivamente, por:
+         ros obstáculos do estudo.
+                                                                          (A) a ... à ... a
+     (D) Avaliou-se na pesquisa fatores como documentação
+                                                                          (B) à ... às ... à
+         adequada, higiene dos funcionários, adequação da
+         estrutura física entre outros.
+                                                                          (C) às ... à ... a
+     (E) Os empreendedores acabam trabalhando no próprio
+                                                                          (D) as ... às ... à
+         espaço doméstico, já que os consideram adequados
+         para o manuseio de alimentos.                                    (E) às ... a ... à
+
+
+
+
+VNSP2511/002-AnInfor-II-DesenvSistemasInstitucionais              4                                      Confidencial até o momento da aplicação.
+
+                                                                                                     www.pciconcursos.com.br
+pcimarkpci MjgwNDowN2YwOmI0NDE6YTJhYzplNWMxOmM4Y2Y6ZjNiZjo4NGNk:TW9uLCAyMyBOb3YgMjAyNiAyMDoyNzo0OCAtMDMwMA==
+
+
+                    Matemática e Raciocínio Lógico                    RASCUNHO
+
+
+
+11. Jamily tem algumas moedas de R$ 0,05 e algumas notas
+    de R$ 2,00. Ao dividir a sua quantidade total de dinhei-
+    ro, expressa em moedas, pela sua quantidade total de
+    dinheiro, expressa em notas, ela obteve o número deci-
+    mal 0,25. Isso significa que, para cada nota de R$ 2,00,
+    Jamily possui
+
+      (A) 4 moedas de R$ 0,05.
+
+      (B) 8 moedas de R$ 0,05.
+
+      (C) 10 moedas de R$ 0,05.
+
+      (D) 15 moedas de R$ 0,05.
+
+      (E) 20 moedas de R$ 0,05.
+
+
+
+12. Um grupo de n pessoas se reuniu com o objetivo de
+    criar um fundo de caridade, por meio de contribuições
+    mensais, até que fosse atingido, nesse fundo, certo valor
+    X, em reais, que eles definiram de comum acordo. Se
+    contribuírem, todos, com R$ 400,00 por mês cada um,
+    eles atingirão o valor X pretendido em 10 meses. Porém,
+    se 4 dessas pessoas desistirem, as demais pessoas pre-
+    cisarão contribuir com R$ 500,00 por mês cada uma, e
+    durante 16 meses, a fim de atingir o valor X pretendido.
+    A partir dessas informações, é correto concluir que X é
+    igual a
+
+      (A) R$ 25.000,00.
+
+      (B) R$ 30.000,00.
+
+      (C) R$ 32.000,00.
+
+      (D) R$ 36.000,00.
+
+      (E) R$ 40.000,00.
+
+
+
+13. Um frasco de perfume de 100 mL, completamente cheio,
+    tem massa total (frasco mais perfume) de 245 g. Outra
+    versão desse mesmo perfume, em frasco de 80 mL,
+    completamente cheio, tem massa total (frasco mais per-
+    fume) de 208 g. Sabendo que a massa do frasco vazio de
+    80 mL corresponde a 87,5% da massa do frasco vazio de
+    100 mL, é correto concluir que a massa, em gramas, de
+    cada mL do líquido desse perfume é igual a
+
+      (A) 0,98 g.
+
+      (B) 0,95 g.
+
+      (C) 0,90 g.
+
+      (D) 0,85 g.
+
+      (E) 0,82 g.
+
+
+
+
+Confidencial até o momento da aplicação.                        5              VNSP2511/002-AnInfor-II-DesenvSistemasInstitucionais
+
+                                                                                      www.pciconcursos.com.br
+pcimarkpci MjgwNDowN2YwOmI0NDE6YTJhYzplNWMxOmM4Y2Y6ZjNiZjo4NGNk:TW9uLCAyMyBOb3YgMjAyNiAyMDoyNzo0OCAtMDMwMA==
+
+
+14. A massa corporal de Bernardo é 6 kg maior do que a                RASCUNHO
+    massa corporal de André, e a massa corporal de Carlos
+    é 25% maior do que a massa corporal de André. Foi cal-
+    culada, então, a média aritmética simples das massas
+    corporais dessas 3 pessoas, sendo obtido o valor M.
+    Depois, foi acrescentado, ao grupo, Diego, cuja massa
+    corporal é de 97 kg, e a média aritmética simples das
+    massas corporais dessas 4 pessoas ficou uma unidade
+    maior do que M. Com base nessas informações, é cor-
+    reto concluir que a massa corporal de Diego ultrapassa
+    a massa corporal de André em
+
+     (A) 9 kg.
+
+     (B) 10 kg.
+
+     (C) 11 kg.
+
+     (D) 12 kg.
+
+     (E) 13 kg.
+
+
+
+15. Uma escola entrevistou N candidatos a fim de selecio-
+    nar um deles para uma vaga de professor na área de
+    Ciências Exatas. Todos esses candidatos têm formação
+    em, pelo menos, uma das seguintes áreas: Matemática,
+    Física e Química.
+     Sobre esses candidatos, são verdadeiras as seguintes
+     assertivas:
+
+        I. O número de candidatos com formação em Mate-
+           mática e Física, apenas, é 1 unidade maior do que o
+           número de candidatos com as 3 formações.
+       II. O número de candidatos formados em Química, ape-
+           nas, é igual ao triplo do número de candidatos com
+           as 3 formações.
+      III. O número de candidatos formados em Matemática,
+           apenas, é 5 unidades maior do que o número de can-
+           didatos com formação em Matemática e Química,
+           apenas.
+      IV. O número de candidatos formados em Física, mas
+          não em Matemática, é 2 unidades maior do que o nú-
+          mero de candidatos com formação em Matemática,
+          apenas.
+       V. Os números totais de candidatos formados em Ma-
+          temática e em Física são respectivamente iguais a
+          12 e 13.
+
+     A partir dessas informações, é correto concluir que N é
+     igual a
+
+     (A) 26.
+
+     (B) 27.
+
+     (C) 28.
+
+     (D) 30.
+
+     (E) 31.
+
+
+
+
+VNSP2511/002-AnInfor-II-DesenvSistemasInstitucionais             6                     Confidencial até o momento da aplicação.
+
+                                                                                    www.pciconcursos.com.br
+pcimarkpci MjgwNDowN2YwOmI0NDE6YTJhYzplNWMxOmM4Y2Y6ZjNiZjo4NGNk:TW9uLCAyMyBOb3YgMjAyNiAyMDoyNzo0OCAtMDMwMA==
+
+
+                                     Legislação                       17. Considere que, para efeitos administrativos, a União
+                                                                          deseja articular sua ação em um mesmo complexo geoe-
+                                                                          conômico, visando o seu desenvolvimento e a redução
+16. Suponha que uma determinada Câmara Municipal                          de desigualdades regionais. Para tanto, editou uma lei
+    deseja realizar simultaneamente às eleições municipais                complementar dispondo sobre as condições para a inte-
+    uma consulta popular sobre a mudança da bandeira da                   gração das regiões em desenvolvimento, e previu isen-
+    cidade, que é um assunto de grande divergência entre                  ções de tributos federais devidos por pessoas físicas e
+    os candidatos à eleição. Com base na situação hipoté-                 jurídicas, prioridade para o aproveitamento econômico e
+    tica apresentada e no disposto na Constituição Federal,               social dos rios e das massas de água represadas nas
+    é correto afirmar que                                                 regiões de baixa renda sujeitas a secas periódicas e, por
+                                                                          fim, a igualdade de tarifas, fretes, seguros e preços de
+      (A) a consulta popular depende de prévio requeri-                   responsabilidade do Poder Público.
+          mento do prefeito do Município e de aprovação de
+          pelo menos dois terços dos integrantes da Câmara                Com base na situação hipotética apresentada e no dis-
+          Municipal.                                                      posto na Constituição Federal, é correto afirmar que
+
+      (B) para que ocorra a consulta popular, é preciso que               (A) a União não precisava editar uma lei complementar,
+          a Câmara Municipal a encaminhe para o Tribunal                      sendo suficiente a aprovação de uma lei ordinária ou
+          Superior Eleitoral até 30 (trinta) dias antes da data               até mesmo de um decreto legislativo.
+          das eleições.                                                   (B) é ilegal a isenção de tributos federais para pessoas
+                                                                              físicas, pois a legislação restringe tal benefício para
+      (C) se admite a realização da consulta popular, se obser-
+                                                                              as pessoas jurídicas.
+          vados os requisitos legais, e as manifestações favo-
+          ráveis e contrárias à mudança da bandeira ocorrerão             (C) se admite a igualdade de tarifas, mas não de fre-
+          durante as campanhas eleitorais, sem a utilização de                tes, seguros e preços de responsabilidade do Poder
+          propaganda gratuita no rádio e na televisão.                        Público, sob pena de violação ao princípio de igual-
+                                                                              dade entre os estados.
+      (D) a consulta popular depende da aprovação de pelo
+          menos metade dos vereadores da Câmara Munici-                   (D) é ilegal a previsão de aproveitamento econômico dos
+          pal, bem como do encaminhamento à Justiça Elei-                     rios, pois não cabe à União incentivar a recupera-
+          toral até 120 (cento e vinte) dias antes da data das                ção de terras áridas e cooperar com os proprietários
+          eleições.                                                           rurais para o estabelecimento, em suas glebas, de
+                                                                              fontes de água e de pequena irrigação.
+      (E) se admite a realização da consulta popular se obser-
+          vados os requisitos legais, e as manifestações favo-            (E) se for possível, a concessão de isenções de tribu-
+          ráveis e contrárias ocorrerão durante a campanha                    tos federais considerará critérios de sustentabilidade
+          eleitoral, utilizando-se da propaganda gratuita no                  ambiental e redução das emissões de carbono.
+          rádio e na internet.
+
+                                                                      18. Suponha que João é empregado de uma sociedade de
+                                                                          economia mista no âmbito do estado ABC, em breve com-
+                                                                          pletará 75 (setenta e cinco) anos e está com receio de ser
+                                                                          aposentado compulsoriamente, já que no referido ente
+                                                                          federativo foi editada a Lei Complementar no 1.234/2022
+                                                                          estabelecendo que a aposentadoria compulsória se dará
+                                                                          aos 75 (setenta e cinco) anos de idade.
+                                                                          Com base na situação hipotética apresentada e no dis-
+                                                                          posto na Constituição Federal, é correto afirmar que
+
+                                                                          (A) a aposentadoria compulsória foi excluída do orde-
+                                                                              namento jurídico brasileiro com a promulgação do
+                                                                              Estatuto da Pessoa Idosa.
+
+                                                                          (B) ainda que João seja empregado de sociedade de
+                                                                              economia mista, será aposentado compulsoria-
+                                                                              mente, observado o cumprimento do tempo mínimo
+                                                                              de contribuição.
+
+                                                                          (C) João só seria aposentado compulsoriamente se fos-
+                                                                              se empregado de empresa pública.
+
+                                                                          (D) a aposentadoria compulsória foi remodelada e não é
+                                                                              mais automática, devendo ser comprovado que não
+                                                                              há mais aptidão física ou mental.
+
+                                                                          (E) João só seria aposentado compulsoriamente se
+                                                                              fosse empregado de consórcio público ou da admi-
+                                                                              nistração direta.
+Confidencial até o momento da aplicação.                          7                             VNSP2511/002-AnInfor-II-DesenvSistemasInstitucionais
+
+                                                                                                       www.pciconcursos.com.br
+pcimarkpci MjgwNDowN2YwOmI0NDE6YTJhYzplNWMxOmM4Y2Y6ZjNiZjo4NGNk:TW9uLCAyMyBOb3YgMjAyNiAyMDoyNzo0OCAtMDMwMA==
+
+
+19. Considere que Humberto é aluno do curso de veteriná-                         Conhecimentos Específicos
+    ria na Unesp – Campus Botucatu. Na última sexta-feira,
+    poucos minutos antes de começar as aulas, na porta
+    da classe, ele começou a fazer propaganda de caráter              21. Na linguagem Java, vetores (arrays) permitem armazenar
+    político-partidário e a incitar seus colegas a faltarem aos           múltiplos elementos em uma única variável. Considerando
+    trabalhos escolares na próxima segunda-feira, como uma                uma variável arr do tipo vetor, assinale a alternativa que
+    forma de protesto pela aprovação de uma lei municipal                 apresenta corretamente um trecho de código que retorna
+    que aumentou o preço das passagens de ônibus.                         a quantidade de elementos da variável.
+     Com base na situação hipotética apresentada e no dis-                (A) arr.length
+     posto no Regimento Geral da Unesp, é correto afirmar
+     que                                                                  (B) arr.length()
+
+     (A) como a propaganda de caráter político-partidário                 (C) arr.size
+         ocorreu antes de as aulas começarem, não é consi-
+         derada infração disciplinar.                                     (D) arr.size()
+
+     (B) se a Humberto for aplicada alguma pena disciplinar,              (E) len(arr)
+         ela constará de seu histórico escolar por dois anos.
+
+     (C) se a Humberto for aplicada a pena de suspensão,              22. Assinale a alternativa que apresenta uma afirmação
+         caberá ao Chefe de Departamento aplicá-la em até                 correta sobre interfaces na linguagem Java.
+         trinta dias.
+                                                                          (A) O vínculo entre uma classe e uma interface que
+     (D) Humberto não cometeu qualquer infração disciplinar,                  ela deverá implementar ocorre por meio da palavra
+         pois todos os alunos têm assegurada a total liber-                   reservada extends.
+         dade de manifestação.
+                                                                          (B) Uma classe pode implementar múltiplas interfaces.
+     (E) se a Humberto for aplicada pena disciplinar, dela
+         caberá recurso ao órgão colegiado superior compe-                (C) Interfaces devem apresentar a implementação dos
+         tente no prazo de 10 (dez) dias da sua ciência ou da                 seus métodos.
+         publicação da decisão.
+                                                                          (D) Interfaces não podem apresentar atributos.
+
+                                                                          (E) Interfaces podem ter construtores.
+
+20. De acordo com o Regimento Geral da Unesp, em relação
+    aos diretórios acadêmicos, o representante estudantil
+    somente terá sua designação efetivada se, além de estar
+    regularmente matriculado,
+
+     (A) tiver cursado mais de um terço da carga horária pre-
+         vista para o curso.
+
+     (B) estiver cursando, pelo menos, 3 (três) disciplinas no
+         período letivo.
+
+     (C) comprovar a quitação com as obrigações eleitorais.
+
+     (D) pagar a taxa simbólica de R$ 100,00 (cem) reais.
+
+     (E) comprovar que não recebeu nenhuma pena discipli-
+         nar no último ano letivo.
+
+
+
+
+VNSP2511/002-AnInfor-II-DesenvSistemasInstitucionais              8                                      Confidencial até o momento da aplicação.
+
+                                                                                                     www.pciconcursos.com.br
+pcimarkpci MjgwNDowN2YwOmI0NDE6YTJhYzplNWMxOmM4Y2Y6ZjNiZjo4NGNk:TW9uLCAyMyBOb3YgMjAyNiAyMDoyNzo0OCAtMDMwMA==
+
+
+23. Considere o seguinte código JavaScript, o qual é exe-         25. No contexto de APIs do tipo REST, o conceito de idem-
+    cutado dentro de uma página no navegador:                         potência de métodos HTTP
+
+      const m = new Map([                                            (A) consiste em uma recomendação para que sejam
+                                                                         utilizadas requisições POST no lugar de GET,
+         [ tomates , 900],
+                                                                         ocultando-se, assim, a passagem de parâmetros
+         [ cenouras , 830],
+                                                                         pela URL.
+         [ bananas , 728]
+      ]);                                                            (B) refere-se à característica de que, quando uma
+      let t =    ;                                                       mesma requisição é enviada múltiplas vezes a um
+                                                                         endpoint, o resultado é o mesmo daquele obtido
+      m.forEach (function(v, k) {
+                                                                         com uma única requisição.
+         t += k + : + v + <br>
+      })                                                             (C) representa o conceito de “somente leitura”, ou seja,
+      document.getElementById( e ).innerHTML = t;                        somente métodos que fazem consultas ao servidor
+                                                                         são considerados idempotentes.
+      Após ser executado, o elemento da página identificado          (D) está associado aos métodos que trabalham com
+      por e apresentará o texto:                                         cache, isto é, são idempotentes exclusivamente
+      (A) tomates                                                        aqueles métodos que podem consultar o resultado
+            cenouras                                                     de requisições anteriores na memória RAM do ser-
+            bananas                                                      vidor, economizando tempo de resposta.
+
+      (B) 900                                                        (E) representa a capacidade de um método devolver
+            830                                                          respostas a requisições em múltiplos formatos,
+            820                                                          usualmente JSON, XML e YAML.
+
+      (C) tomates:900
+            cenouras:830                                          26. JasperReports é uma ferramenta de relatórios para a
+            bananas:728                                               linguagem Java. No contexto dessa ferramenta, um
+                                                                      arquivo .jrxml representa
+      (D) [tomates, 900]
+            [cenouras, 830]                                          (A) o template do relatório.
+            [bananas, 728]
+                                                                     (B) o arquivo PDF gerado.
+      (E) 900:tomates
+                                                                     (C) o relatório compilado e preenchido.
+            830:cenouras
+            728:bananas                                              (D) as classes que serão importadas no Java.
+
+                                                                     (E) as interfaces do JasperReports.
+
+24. Considere o seguinte trecho de um XML Schema:
+                                                                  27. Em sistemas operacionais Linux, o comando top apre-
+      <xs:element name= myelement >                                   senta uma visão interativa dos processos ativos no
+        <xs:simpleType>                                               sistema.
+          <xs:restriction base= xs:string >                          O parâmetro -n utilizado juntamente com o top (top -n)
+            <xs:pattern value= ([a-z][A-Z])+ />                      tem como propósito configurar
+          </xs:restriction>
+                                                                     (A) a quantidade de interações monitoradas.
+        </xs:simpleType>
+      </xs:element>                                                  (B) a quantidade de processos monitorados.
+
+                                                                     (C) a faixa de PIDs monitorados.
+      Assinale a alternativa que apresenta um valor aceito
+      para o elemento myelement em um arquivo XML que                (D) o delay entre as interações monitoradas.
+      respeita esse schema.
+                                                                     (E) os processos monitorados que foram encerrados.
+      (A) azAZ
+
+      (B) xy
+
+      (C) XXXX
+
+      (D) xYxY
+
+      (E) a-z A-Z
+
+
+
+
+Confidencial até o momento da aplicação.                      9                            VNSP2511/002-AnInfor-II-DesenvSistemasInstitucionais
+
+                                                                                                  www.pciconcursos.com.br
+pcimarkpci MjgwNDowN2YwOmI0NDE6YTJhYzplNWMxOmM4Y2Y6ZjNiZjo4NGNk:TW9uLCAyMyBOb3YgMjAyNiAyMDoyNzo0OCAtMDMwMA==
+
+
+28. Considere a seguinte linha de código escrita em shell              32. Considerando o modelo entidade-relacionamento de
+    script:                                                                bancos de dados, um conjunto de relacionamento
+                                                                           binário
+        if [ -s $file ]; then
+                                                                          (A) possui dois atributos descritivos.
+     Sabendo-se que a variável $file armazena o nome
+     de um arquivo, é correto afirmar que essa linha está                 (B) interliga entidades que possuem o mesmo número
+     verificando se o arquivo                                                 de atributos.
+     (A) está criptografado.                                              (C) interliga entidades que possuem chaves primárias
+                                                                              compostas por dois atributos.
+     (B) pode ser editado.
+                                                                          (D) possui os domínios de seus atributos descritivos
+     (C) pode ser executado.
+                                                                              como sendo do tipo booleano.
+     (D) pode ser lido.
+                                                                          (E) interliga dois conjuntos de entidades.
+     (E) tem conteúdo não nulo.
+
+                                                                       33. O modelo dimensional de dados é utilizado para modelar
+29. Em encriptação de dados assimétrica, no cenário em
+                                                                           um data warehouse.
+    que o participante A envia uma mensagem encriptada
+    para o participante B, denotando-se a mensagem antes                  Sobre esse tipo de modelo, é correto afirmar que
+    da encriptação por M, é correto afirmar que
+                                                                          (A) suas tabelas não utilizam chaves primárias.
+     (A) M é encriptada pela chave privada de A e decriptada
+                                                                          (B) o número de tabelas dimensão desse tipo de modelo
+         pela chave privada de B.
+                                                                              deve ser, obrigatoriamente, igual a 6.
+     (B) M é encriptada pela chave privada de B e decriptada
+                                                                          (C) os atributos da tabela fato não podem ser numéricos.
+         pela chave privada de A e, para isso, os participantes
+         devem trocar suas chaves privadas previamente.                   (D) os atributos das tabelas dimensão podem ser dos
+                                                                              tipos literal ou numérico.
+     (C) M é encriptada pela chave pública de A e decriptada
+         pela chave pública de B.                                         (E) o número de atributos de cada uma das tabelas
+                                                                              dimensão deve ser igual.
+     (D) M é encriptada pela chave pública de B e decriptada
+         pela chave privada de B.
+
+     (E) M é encriptada pela chave privada de A e decriptada           34. Considere as seguintes duas tabelas de um banco de
+         pela chave pública de B.                                          dados relacional: Cliente (ID, Nome) e Fornecedor (ID,
+                                                                           Nome).
+                                                                          Qual é o comando SQL para criar uma visão de nome
+30. Em um arquivo crontab de um usuário em um servidor
+                                                                          Tudo, que englobe os Nomes contidos nessas duas
+    Linux, foi encontrada a seguinte linha, a qual contém
+                                                                          tabelas?
+    referência a um shell script de backup:
+        10 12 10 06 * /home/john/backup.sh                                (A) CREATE VIEW Tudo AS
+                                                                              (UNION Nome FROM Cliente)
+     É correto concluir que esse script é executado em                        AND
+     (A) 10 de dezembro, às 10h06.                                            (UNION Nome FROM Fornecedor);
+
+     (B) 12 de outubro, às 10h06.                                         (B) CREATE VIEW Tudo AS
+                                                                              (SELECT Nome FROM Cliente)
+     (C) 12 de outubro, às 06h10.                                             PLUS
+                                                                              (SELECT Nome FROM Fornecedor);
+     (D) 6 de outubro, às 12h10.
+                                                                          (C) CREATE VIEW Tudo AS
+     (E) 10 de junho, às 12h10.
+                                                                              (INCLUDE Nome FROM Cliente)
+                                                                              UNION
+                                                                              (INCLUDE Nome FROM Fornecedor);
+31. No modelo relacional de dados, as relações são com-
+    postas por atributos, sendo que esses atributos podem                 (D) CREATE VIEW Tudo AS
+    possuir o chamado valor nulo.                                             (SELECT Nome FROM Cliente)
+     É correto afirmar que o valor nulo                                       JOIN ALL
+                                                                              (SELECT Nome FROM Fornecedor);
+     (A) é igual a zero.
+                                                                          (E) CREATE VIEW Tudo AS
+     (B) é desconhecido ou inexistente.                                       (SELECT Nome FROM Cliente)
+                                                                              UNION
+     (C) corresponde à tecla espaço.
+                                                                              (SELECT Nome FROM Fornecedor);
+     (D) corresponde à tecla Esc.
+
+     (E) é uma sequência de três pontos.
+VNSP2511/002-AnInfor-II-DesenvSistemasInstitucionais              10                                     Confidencial até o momento da aplicação.
+
+                                                                                                      www.pciconcursos.com.br
+pcimarkpci MjgwNDowN2YwOmI0NDE6YTJhYzplNWMxOmM4Y2Y6ZjNiZjo4NGNk:TW9uLCAyMyBOb3YgMjAyNiAyMDoyNzo0OCAtMDMwMA==
+
+
+35. Considere a seguinte tabela de um banco de dados                    38. Considerando o modelo ágil de desenvolvimento de
+    relacional: Produto (ID, Nome, Fabricante, Peso).                       software Scrum, o elemento da equipe responsá-
+                                                                            vel pela implementação geral do Scrum, segundo a
+      Qual é o comando da álgebra relacional para obter Nome
+                                                                            nomenclatura própria do modelo, é o Scrum
+      e Peso dos Produtos, cujo fabricante é ‘Alfa’?
+                                                                           (A) Leader.
+      (A) pNome. Peso (σfabricante=’Alfa’ (Produto))
+                                                                           (B) Senior.
+      (B) πfabricante=’Alfa’ (Produto (Nome, Peso))
+                                                                           (C) Master.
+      (C) πNome, Peso (Fabricante=’Alfa’) (Produto))
+                                                                           (D) Guide.
+      (D) σfabricante=’Alfa’ (Produto (Nome, Peso))
+                                                                           (E) Chief.
+      (E) σNome. Peso (πfabricante=’Alfa’ (Produto))
+
+
+
+
+36. Considerando os requisitos funcionais e não funcionais              39. Testes unitários têm como objetivo validar componentes
+    utilizados no desenvolvimento de software, é correto                    individuais de um sistema.
+    afirmar que                                                            Um framework Java utilizado para realizar testes uni-
+                                                                           tários é
+      (A) requisitos não funcionais descrevem, por exemplo,
+          como o sistema deve reagir a entradas particulares.              (A) Hibernate.
+
+      (B) requisitos funcionais não se aplicam ao desenvolvi-              (B) JavaFX.
+          mento de software de grande porte.
+                                                                           (C) JDBC.
+      (C) requisitos não funcionais determinam restrições nos
+          serviços ou nas funções oferecidas pelo sistema.                 (D) JUnit.
+
+      (D) a existência de requisitos funcionais elimina a neces-           (E) Swing.
+          sidade de requisitos não funcionais.
+
+      (E) não há distinção entre requisitos funcionais e não
+          funcionais, pois ambos cobrem as mesmas necessi-
+          dades do desenvolvimento de software.                         40. No versionamento de software com Git, é usual a pre-
+                                                                            sença de um arquivo denominado .gitignore.
+                                                                           A função desse arquivo é
+
+37. No modelo relacional de banco de dados, quando se diz                  (A) ignorar commits que não atendam às condições
+    que há um determinado conjunto de valores permitidos                       estabelecidas.
+    para um atributo, está-se especificando seu
+                                                                           (B) impedir usuários de acessarem o repositório.
+      (A) índice.
+                                                                           (C) indicar quais arquivos não devem ser rastreados.
+      (B) domínio.
+                                                                           (D) proteger arquivos com criptografia.
+      (C) gatilho.
+                                                                           (E) remover arquivos do diretório.
+      (D) nível de redundância.
+
+      (E) fluxo de dados.
+
+
+
+
+Confidencial até o momento da aplicação.                           11                           VNSP2511/002-AnInfor-II-DesenvSistemasInstitucionais
+
+                                                                                                       www.pciconcursos.com.br
+pcimarkpci MjgwNDowN2YwOmI0NDE6YTJhYzplNWMxOmM4Y2Y6ZjNiZjo4NGNk:TW9uLCAyMyBOb3YgMjAyNiAyMDoyNzo0OCAtMDMwMA==
+
+
+
+
+                                                                                       Confidencial até o momento da aplicação.
+
+                                                                                    www.pciconcursos.com.br
+
