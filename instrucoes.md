@@ -145,7 +145,7 @@ Atenção às atualizações recentes: A banca colocou explicitamente PMBOK 7ª 
 - [ ] [Lei nº 12.187/2009](https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/lei/l12187.htm) (Política Nacional sobre Mudança do Clima) e [Lei nº 14.133/2021](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm) — Na Lei 14.133/21: foco em contratações sustentáveis e planejamento de TI (ETP/TR).
 
 ### Conhecimentos Gerais: Normativos CNJ, CJF e TRF3
-- [ ] [Resolução CJF nº 147/2011](https://www.cjf.jus.br/cjf/unidades/estrategia-e-governanca/Res_CJF_147_2011.pdf) (Código de Conduta da Justiça Federal) — Deveres éticos, vedações e conflito de interesses na Justiça Federal.
+- [x] [Resolução CJF nº 147/2011](https://www.cjf.jus.br/cjf/unidades/estrategia-e-governanca/Res_CJF_147_2011.pdf) (Código de Conduta da Justiça Federal) — Deveres éticos, vedações e conflito de interesses na Justiça Federal.
 - [ ] [Portaria CJF nº 116/2012](https://www.cjf.jus.br/cjf/documentos/PPR-20116-2012.pdf/view) e [Portaria PRES nº 4.657/2026 (TRF3)](https://web.trf3.jus.br/atos-normativos/Atos-Normativos-dir/Presid%C3%AAncia/Portarias/2026/Portaria4657.htm) — Atuação e composição do Comitê Gestor do Código de Conduta da JF3R.
 - [ ] [Resolução CNJ nº 410/2021](https://atos.cnj.jus.br/atos/detalhar/4073) (Sistemas de Integridade do Poder Judiciário) — Diretrizes de integridade, gestão de riscos éticos e canais de denúncia.
 - [ ] [Resolução PRES nº 426/2021](https://web.trf3.jus.br/atos-normativos/atos-normativos-dir/Presid%C3%AAncia/Resolu%C3%A7%C3%B5es/2021/Resolu%C3%A7%C3%A3o0426.htm) (TRF3 - Governança Colaborativa na JF3R) — Estrutura e instâncias de governança interna da 3ª Região.
